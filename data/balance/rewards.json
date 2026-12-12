@@ -1,0 +1,1197 @@
+{
+ "_doc": "M06 rewards. PT-17 (decisions #67–#69): the run starts with the player's pick of 1 of the 3 spells; every level.spell_every levels a pick of a new spell or the next step of a known one's tree (spell_tree, PT-20: every 2 levels); an elite win offers 1 of 3 relics; a crypt on the map 1 of 2 undead types from unlock (none left — crypt_empty_souls souls). Every battle gives gold: base + 1 per per_defenders defenders. Every level.wins wins — a necromancer level: +limit to the army and +mana at the start of every battle. Relic numbers live here; their effects are applied by the rewards gym. PT-20 (#84): relics with `unit` change that type (mul — its numbers, ability_mul / ability_add — its ability's) and are offered only once the type is known; with `spell` — that spell (spell_mul), offered once it is known.",
+ "start_spell": "raise",
+ "start_spell_doc": "PT-26 (#106): the run starts knowing this spell — no pick at the start (the kit is the only choice); new spells come with levels",
+ "start_known": [
+  "skeleton_warrior",
+  "skeleton_archer"
+ ],
+ "unlock": [
+  "zombie",
+  "bone_rider",
+  "bone_knight",
+  "ghost",
+  "ghoul",
+  "banshee",
+  "abomination",
+  "bone_mage"
+ ],
+ "relics": {
+  "skull": {
+   "title": "Череп-повелитель",
+   "text": "+10 к лимиту армии",
+   "limit": 10,
+   "rarity": "rare"
+  },
+  "cup": {
+   "title": "Кубок душ",
+   "text": "+50% душ с тел",
+   "souls_mul": 1.5,
+   "rarity": "common"
+  },
+  "ring": {
+   "title": "Перстень мародёра",
+   "text": "+50% золота за бой",
+   "gold_mul": 1.5,
+   "rarity": "common"
+  },
+  "chain": {
+   "title": "Цепная молния",
+   "text": "Молния бьёт ещё четверых рядом, каждого на 75% силы",
+   "jumps": 4,
+   "range": 50,
+   "mul": 0.75,
+   "rarity": "legendary"
+  },
+  "horn": {
+   "title": "Костяной горн",
+   "text": "Армия начинает бой под костяным щитом: 2 удара по каждому",
+   "shield": 8.0,
+   "hits": 2,
+   "rarity": "epic"
+  },
+  "blood": {
+   "title": "Чаша крови",
+   "text": "мана копится на 50% быстрее",
+   "regen_mul": 1.5,
+   "rarity": "rare"
+  },
+  "candle": {
+   "title": "Чёрная свеча",
+   "text": "Священники изгоняют втрое реже",
+   "banish_mul": 3.0,
+   "rarity": "common"
+  },
+  "cloak": {
+   "title": "Плащ могильщика",
+   "text": "Некромант: вдвое больше здоровья",
+   "hp_mul": 2.0,
+   "rarity": "common"
+  },
+  "nail": {
+   "title": "Гвоздь из гроба",
+   "text": "Каждый 4-й павший человек встаёт скелетом прямо в бою",
+   "every": 4,
+   "rarity": "legendary"
+  },
+  "bell": {
+   "title": "Погребальный колокол",
+   "text": "Люди начинают бой наполовину напуганными",
+   "fear": 0.5,
+   "rarity": "epic"
+  },
+  "bill": {
+   "title": "Вексель Хорста",
+   "text": "В лавке Хорста всё на 35% дешевле",
+   "price_mul": 0.65,
+   "rarity": "common"
+  },
+  "crown": {
+   "title": "Ржавая корона",
+   "text": "Каждая взятая область: защитников столицы −3%",
+   "capital": -0.03,
+   "rarity": "rare"
+  },
+  "hourglass": {
+   "title": "Песочные часы",
+   "text": "Заклинания: перезарядка вдвое быстрее, мана −20%",
+   "cooldown_mul": 0.5,
+   "cost_mul": 0.8,
+   "rarity": "legendary"
+  },
+  "banner": {
+   "title": "Знамя легиона",
+   "text": "Плюсы строя вдвое сильнее",
+   "strength": 2.0,
+   "rarity": "rare"
+  },
+  "standard": {
+   "title": "Чёрный штандарт",
+   "text": "Строй по совету разведки: нежить бьёт на 30% сильнее",
+   "dealt": 1.3,
+   "rarity": "legendary"
+  },
+  "fang": {
+   "title": "Клык вожака",
+   "text": "Бешенство гулей длится вдвое дольше и лечит на 20% больше",
+   "unit": "ghoul",
+   "ability_mul": {
+    "dur": 2.0
+   },
+   "ability_add": {
+    "heal": 0.2
+   },
+   "rarity": "common"
+  },
+  "heart": {
+   "title": "Сшитое сердце",
+   "text": "Поганища: +50% здоровья",
+   "unit": "abomination",
+   "mul": {
+    "hp": 1.5
+   },
+   "rarity": "rare"
+  },
+  "tome": {
+   "title": "Пепельный фолиант",
+   "text": "Могильный огонь костяных магов шире на 40% и жжёт на 30% сильнее",
+   "unit": "bone_mage",
+   "ability_mul": {
+    "radius": 1.4,
+    "damage": 1.3
+   },
+   "rarity": "rare"
+  },
+  "shroud": {
+   "title": "Саван плакальщицы",
+   "text": "Банши вопят вдвое чаще",
+   "unit": "banshee",
+   "ability_mul": {
+    "period": 0.5
+   },
+   "rarity": "rare"
+  },
+  "fat": {
+   "title": "Трупный жир",
+   "text": "Взрыв трупов: урон +50%, взрыв шире на 30%",
+   "spell": "corpse_blast",
+   "spell_mul": {
+    "damage": 1.5,
+    "blast": 1.3
+   },
+   "rarity": "rare"
+  },
+  "ledger": {
+   "title": "Счётная книга Хорста",
+   "text": "Улучшения нежити на 40% дешевле",
+   "up_price_mul": 0.6,
+   "rarity": "common"
+  },
+  "glue": {
+   "title": "Клей из копыт",
+   "text": "Скелеты-воины собираются вдвое быстрее и встают с 60% здоровья",
+   "unit": "skeleton_warrior",
+   "ability_mul": {
+    "delay": 0.5
+   },
+   "ability_add": {
+    "hp": 0.3
+   },
+   "rarity": "common"
+  },
+  "quiver": {
+   "title": "Колчан из рёбер",
+   "text": "Скелеты-лучники дают залп чаще, и в нём на 2 стрелы больше",
+   "unit": "skeleton_archer",
+   "ability_mul": {
+    "period": 0.6
+   },
+   "ability_add": {
+    "extra": 2
+   },
+   "rarity": "common"
+  },
+  "flask": {
+   "title": "Болотная склянка",
+   "text": "Миазмы: облако держится вдвое дольше и шире на 30%",
+   "spell": "miasma",
+   "spell_mul": {
+    "duration": 2.0,
+    "radius": 1.3
+   },
+   "rarity": "rare"
+  },
+  "mask": {
+   "title": "Посмертная маска",
+   "text": "Ужас: страха в полтора раза больше, круг шире на 30%",
+   "spell": "terror",
+   "spell_mul": {
+    "fear": 1.5,
+    "radius": 1.3
+   },
+   "rarity": "rare"
+  },
+  "totem": {
+   "title": "Тотем ярости",
+   "text": "Ярость: держится вдвое дольше, круг шире на 30%",
+   "spell": "rage",
+   "spell_mul": {
+    "duration": 2.0,
+    "radius": 1.3
+   },
+   "rarity": "rare"
+  },
+  "root": {
+   "title": "Могильный корень",
+   "text": "Хватка: держит на 60% дольше и ранит втрое сильнее",
+   "spell": "grasp",
+   "spell_mul": {
+    "duration": 1.6,
+    "damage": 3.0
+   },
+   "rarity": "rare"
+  },
+  "leech": {
+   "title": "Сушёная пиявка",
+   "text": "Иссушение: урон и лечение +50%",
+   "spell": "drain",
+   "spell_mul": {
+    "damage": 1.5,
+    "heal": 1.5
+   },
+   "rarity": "rare"
+  },
+  "rat": {
+   "title": "Чумная крыса",
+   "text": "В начале боя на строй людей падает облако миазмов",
+   "cloud": 12.0,
+   "rarity": "epic"
+  },
+  "seal": {
+   "title": "Печать бездны",
+   "text": "Первые два заклинания в каждом бою — без маны",
+   "free": 2,
+   "rarity": "epic"
+  }
+ },
+ "rarity": {
+  "_doc": "PT-33 (the user, after PT-32): relics (their «rarity») and undead types (units) are common, rare or legendary; PT-34: epic between rare and legendary (relics and the necromancer's upgrades). A pick rolls the rarity first — by chance (a win, an event, the pass, Хорст), elite (an elite's relics) or crypt (a crypt's and a camp's types) — among the rarities still on offer, then one of it evenly. price — Хорст's relic_price × this. The types' rarity goes by strength: their soul price (3–4, 5–6, 8–10).",
+  "units": {
+   "skeleton_warrior": "common",
+   "skeleton_archer": "common",
+   "zombie": "common",
+   "ghoul": "common",
+   "bone_rider": "common",
+   "bone_knight": "rare",
+   "ghost": "rare",
+   "banshee": "rare",
+   "abomination": "legendary",
+   "bone_mage": "legendary"
+  },
+  "chance": {
+   "common": 0.56,
+   "rare": 0.3,
+   "epic": 0.09,
+   "legendary": 0.05
+  },
+  "elite": {
+   "common": 0.25,
+   "rare": 0.45,
+   "epic": 0.18,
+   "legendary": 0.12
+  },
+  "crypt": {
+   "common": 0.5,
+   "rare": 0.35,
+   "epic": 0.0,
+   "legendary": 0.15
+  },
+  "price": {
+   "common": 0.75,
+   "rare": 1.0,
+   "epic": 1.3,
+   "legendary": 1.6
+  }
+ },
+ "gold": {
+  "battle": 10,
+  "elite": 40,
+  "per_defenders": 4
+ },
+ "win": {
+  "_doc": "PT-30 (#131): no necromancer levels — after every won battle (the capital aside) a pick of three cards of different kinds at random: limit — the army's places; mana — start mana in every battle (offered while the bonus is below mana_most); spells — PT-34: two cards, a new spell and the next step of a known one (pick one); necro — PT-34: an upgrade of the necromancer himself (it was gold); a type's next upgrade, free. An event's «некромант крепнет» gives limit and mana both. PT-31 (#138): every win also gives auto_limit places by itself.",
+  "auto_limit": 4,
+  "limit": 8,
+  "mana": 10,
+  "mana_most": 60
+ },
+ "crypt_empty_souls": 15,
+ "unit_ups": {
+  "_doc": "PT-20 (decision #77): a type's upgrades, bought in turn for gold on the screen after a battle. hp, damage, speed — ×; armor — +; terror — ×; ability — the ability's numbers set anew. PT-31 (#139): a 4th step for every type (stats only; the sprite stays at the 3rd) — gold piled up to 800.",
+  "skeleton_warrior": [
+   {
+    "title": "Закалённые кости",
+    "text": "здоровье +30%",
+    "price": 30,
+    "hp": 1.3
+   },
+   {
+    "title": "Ржавые мечи",
+    "text": "урон +30%",
+    "price": 55,
+    "damage": 1.3
+   },
+   {
+    "title": "Неупокоенные",
+    "text": "пересборка вдвое быстрее, с 50% здоровья",
+    "price": 90,
+    "ability": {
+     "delay": 1.5,
+     "hp": 0.5
+    }
+   },
+   {
+    "title": "Костяной легион",
+    "text": "здоровье и урон +25%",
+    "price": 140,
+    "hp": 1.25,
+    "damage": 1.25
+   }
+  ],
+  "skeleton_archer": [
+   {
+    "title": "Тетива из жил",
+    "text": "урон +30%",
+    "price": 30,
+    "damage": 1.3
+   },
+   {
+    "title": "Костяные наручи",
+    "text": "здоровье +40%, броня +1",
+    "price": 55,
+    "hp": 1.4,
+    "armor": 1
+   },
+   {
+    "title": "Ливень стрел",
+    "text": "залп из 4 стрел и чаще",
+    "price": 90,
+    "ability": {
+     "extra": 4,
+     "period": 6.0
+    }
+   },
+   {
+    "title": "Чёрные стрелы",
+    "text": "урон +40%",
+    "price": 140,
+    "damage": 1.4
+   }
+  ],
+  "zombie": [
+   {
+    "title": "Гнилая плоть",
+    "text": "здоровье +30%",
+    "price": 30,
+    "hp": 1.3
+   },
+   {
+    "title": "Трупный яд",
+    "text": "урон +40%",
+    "price": 55,
+    "damage": 1.4
+   },
+   {
+    "title": "Заразный укус",
+    "text": "укушенные встают почти сразу",
+    "price": 90,
+    "ability": {
+     "delay": 0.5
+    }
+   },
+   {
+    "title": "Чумной мор",
+    "text": "здоровье +40%, урон +20%",
+    "price": 140,
+    "hp": 1.4,
+    "damage": 1.2
+   }
+  ],
+  "bone_rider": [
+   {
+    "title": "Костяные подковы",
+    "text": "скорость +20%",
+    "price": 35,
+    "speed": 1.2
+   },
+   {
+    "title": "Копья",
+    "text": "урон +30%",
+    "price": 60,
+    "damage": 1.3
+   },
+   {
+    "title": "Неистовый натиск",
+    "text": "натиск вдвое чаще",
+    "price": 95,
+    "ability": {
+     "period": 6.0
+    }
+   },
+   {
+    "title": "Железные кости",
+    "text": "здоровье +40%, броня +1",
+    "price": 150,
+    "hp": 1.4,
+    "armor": 1
+   }
+  ],
+  "bone_knight": [
+   {
+    "title": "Чёрная сталь",
+    "text": "броня +2",
+    "price": 40,
+    "armor": 2
+   },
+   {
+    "title": "Двуручник",
+    "text": "урон +30%",
+    "price": 65,
+    "damage": 1.3
+   },
+   {
+    "title": "Боевой рёв",
+    "text": "рёв шире (48) и страшнее",
+    "price": 100,
+    "ability": {
+     "radius": 48,
+     "fear": 1.0
+    }
+   },
+   {
+    "title": "Рыцарь смерти",
+    "text": "здоровье и урон +30%",
+    "price": 160,
+    "hp": 1.3,
+    "damage": 1.3
+   }
+  ],
+  "ghost": [
+   {
+    "title": "Холод склепа",
+    "text": "холод держится на 60% дольше",
+    "price": 40,
+    "ability": {
+     "dur": 8.0
+    }
+   },
+   {
+    "title": "Вой",
+    "text": "жуть +50%",
+    "price": 65,
+    "terror": 1.5
+   },
+   {
+    "title": "Ледяной туман",
+    "text": "холод шире (28) и сильнее",
+    "price": 100,
+    "ability": {
+     "radius": 28,
+     "mul": 0.35
+    }
+   },
+   {
+    "title": "Вечный холод",
+    "text": "здоровье +50%, жуть +30%",
+    "price": 160,
+    "hp": 1.5,
+    "terror": 1.3
+   }
+  ],
+  "ghoul": [
+   {
+    "title": "Когти",
+    "text": "урон +30%",
+    "price": 30,
+    "damage": 1.3
+   },
+   {
+    "title": "Жилистое тело",
+    "text": "здоровье +40%",
+    "price": 55,
+    "hp": 1.4
+   },
+   {
+    "title": "Жажда",
+    "text": "бешенство лечит 70% и бьёт ×2",
+    "price": 90,
+    "ability": {
+     "heal": 0.7,
+     "mul": 2.0
+    }
+   },
+   {
+    "title": "Пиршество",
+    "text": "урон +30%, скорость +15%",
+    "price": 140,
+    "damage": 1.3,
+    "speed": 1.15
+   }
+  ],
+  "banshee": [
+   {
+    "title": "Саван",
+    "text": "здоровье +50%",
+    "price": 40,
+    "hp": 1.5
+   },
+   {
+    "title": "Пронзительный вой",
+    "text": "вопль шире (42)",
+    "price": 65,
+    "ability": {
+     "radius": 42
+    }
+   },
+   {
+    "title": "Плач по живым",
+    "text": "вопль страшнее и чаще",
+    "price": 100,
+    "ability": {
+     "fear": 1.0,
+     "period": 6.5
+    }
+   },
+   {
+    "title": "Леденящий вопль",
+    "text": "люди цепенеют дольше (4 с)",
+    "price": 150,
+    "ability": {
+     "dur": 4.0
+    }
+   }
+  ],
+  "abomination": [
+   {
+    "title": "Свиная кожа",
+    "text": "броня +2",
+    "price": 45,
+    "armor": 2
+   },
+   {
+    "title": "Крюк",
+    "text": "урон +30%",
+    "price": 70,
+    "damage": 1.3
+   },
+   {
+    "title": "Широкий размах",
+    "text": "задевает до 5 людей, 80% урона",
+    "price": 110,
+    "ability": {
+     "n": 5,
+     "share": 0.8
+    }
+   },
+   {
+    "title": "Гора мяса",
+    "text": "здоровье +30%",
+    "price": 170,
+    "hp": 1.3
+   }
+  ],
+  "bone_mage": [
+   {
+    "title": "Посох из берцовой",
+    "text": "урон +30%",
+    "price": 40,
+    "damage": 1.3
+   },
+   {
+    "title": "Чёрная свеча",
+    "text": "огонь чаще",
+    "price": 65,
+    "ability": {
+     "period": 7.5
+    }
+   },
+   {
+    "title": "Пламя склепа",
+    "text": "взрыв шире и сильнее",
+    "price": 105,
+    "ability": {
+     "radius": 21,
+     "damage": 1.3
+    }
+   },
+   {
+    "title": "Архимаг склепа",
+    "text": "урон +40%",
+    "price": 165,
+    "damage": 1.4
+   }
+  ]
+ },
+ "camp_recruit": 3,
+ "spell_tree": {
+  "_doc": "PT-20 (decision #78): every spell grows to level 4 — level 2 and level 4 are a choice of two branches, level 3 is one step for both. A tier is a list of options; set — the spell's numbers set anew, mul — multiplied.",
+  "raise": [
+   [
+    {
+     "id": "raise_rows",
+     "title": "Ряды мертвецов",
+     "text": "до 9 тел за раз (было 6)",
+     "set": {
+      "max": 9
+     }
+    },
+    {
+     "id": "raise_archers",
+     "title": "Мёртвые лучники",
+     "text": "тела встают скелетами-лучниками",
+     "set": {
+      "unit": "skeleton_archer"
+     }
+    }
+   ],
+   [
+    {
+     "id": "raise_fast",
+     "title": "Быстрый ритуал",
+     "text": "перезарядка −30%",
+     "mul": {
+      "cooldown": 0.7
+     }
+    }
+   ],
+   [
+    {
+     "id": "raise_ghouls",
+     "title": "Голодные мертвецы",
+     "text": "тела встают гулями",
+     "set": {
+      "unit": "ghoul"
+     }
+    },
+    {
+     "id": "raise_cheap",
+     "title": "Дешёвый ритуал",
+     "text": "мана 32 (было 45)",
+     "set": {
+      "cost": 32
+     }
+    }
+   ]
+  ],
+  "shield": [
+   [
+    {
+     "id": "shield_wide",
+     "title": "Широкий щит",
+     "text": "радиус 38 (было 28)",
+     "set": {
+      "radius": 38
+     }
+    },
+    {
+     "id": "shield_long",
+     "title": "Долгий щит",
+     "text": "держится на 60% дольше",
+     "mul": {
+      "duration": 1.6
+     }
+    }
+   ],
+   [
+    {
+     "id": "shield_cheap",
+     "title": "Лёгкий щит",
+     "text": "мана 14 (было 20)",
+     "set": {
+      "cost": 14
+     }
+    }
+   ],
+   [
+    {
+     "id": "shield_often",
+     "title": "Частый щит",
+     "text": "перезарядка −40%",
+     "mul": {
+      "cooldown": 0.6
+     }
+    },
+    {
+     "id": "shield_fort",
+     "title": "Костяная крепость",
+     "text": "держит до 5 ударов, радиус ×1.3",
+     "mul": {
+      "radius": 1.3
+     },
+     "set": {
+      "hits": 5
+     }
+    }
+   ]
+  ],
+  "miasma": [
+   [
+    {
+     "id": "miasma_acid",
+     "title": "Едкое облако",
+     "text": "урон ×1.5",
+     "mul": {
+      "dps": 1.5
+     }
+    },
+    {
+     "id": "miasma_wide",
+     "title": "Ширь",
+     "text": "радиус 36 (было 26)",
+     "set": {
+      "radius": 36
+     }
+    }
+   ],
+   [
+    {
+     "id": "miasma_long",
+     "title": "Долгий туман",
+     "text": "облако держится на 50% дольше",
+     "mul": {
+      "duration": 1.5
+     }
+    }
+   ],
+   [
+    {
+     "id": "miasma_wind",
+     "title": "Чумной ветер",
+     "text": "перезарядка −40%",
+     "mul": {
+      "cooldown": 0.6
+     }
+    },
+    {
+     "id": "miasma_death",
+     "title": "Смертный яд",
+     "text": "урон ещё ×1.6",
+     "mul": {
+      "dps": 1.6
+     }
+    }
+   ]
+  ],
+  "corpse_blast": [
+   [
+    {
+     "id": "blast_fat",
+     "title": "Жаркий жир",
+     "text": "урон ×1.5",
+     "mul": {
+      "damage": 1.5
+     }
+    },
+    {
+     "id": "blast_chain",
+     "title": "Цепь взрывов",
+     "text": "круг 42, до 16 тел",
+     "set": {
+      "radius": 42,
+      "max": 16
+     }
+    }
+   ],
+   [
+    {
+     "id": "blast_fast",
+     "title": "Быстрый поджог",
+     "text": "перезарядка −30%",
+     "mul": {
+      "cooldown": 0.7
+     }
+    }
+   ],
+   [
+    {
+     "id": "blast_shards",
+     "title": "Костяная шрапнель",
+     "text": "взрыв шире: 20 (было 14)",
+     "set": {
+      "blast": 20
+     }
+    },
+    {
+     "id": "blast_cheap",
+     "title": "Дешёвый поджог",
+     "text": "мана 18 (было 30)",
+     "set": {
+      "cost": 18
+     }
+    }
+   ]
+  ],
+  "terror": [
+   [
+    {
+     "id": "terror_cold",
+     "title": "Леденящий ужас",
+     "text": "страх ×1.5",
+     "mul": {
+      "fear": 1.5
+     }
+    },
+    {
+     "id": "terror_wide",
+     "title": "Широкий ужас",
+     "text": "радиус 48 (было 36)",
+     "set": {
+      "radius": 48
+     }
+    }
+   ],
+   [
+    {
+     "id": "terror_often",
+     "title": "Частые кошмары",
+     "text": "перезарядка −30%",
+     "mul": {
+      "cooldown": 0.7
+     }
+    }
+   ],
+   [
+    {
+     "id": "terror_panic",
+     "title": "Паника",
+     "text": "страх ещё ×1.5 — бегут и рыцари",
+     "mul": {
+      "fear": 1.5
+     }
+    },
+    {
+     "id": "terror_cheap",
+     "title": "Дешёвый страх",
+     "text": "мана 20 (было 30)",
+     "set": {
+      "cost": 20
+     }
+    }
+   ]
+  ],
+  "rage": [
+   [
+    {
+     "id": "rage_blood",
+     "title": "Кровавая ярость",
+     "text": "бьют в 1.8 раза сильнее (было 1.5)",
+     "set": {
+      "mul": 1.8
+     }
+    },
+    {
+     "id": "rage_wide",
+     "title": "Боевой клич",
+     "text": "радиус 40 (было 30)",
+     "set": {
+      "radius": 40
+     }
+    }
+   ],
+   [
+    {
+     "id": "rage_long",
+     "title": "Долгая ярость",
+     "text": "держится на 50% дольше",
+     "mul": {
+      "duration": 1.5
+     }
+    }
+   ],
+   [
+    {
+     "id": "rage_often",
+     "title": "Частая ярость",
+     "text": "перезарядка −40%",
+     "mul": {
+      "cooldown": 0.6
+     }
+    },
+    {
+     "id": "rage_cheap",
+     "title": "Дешёвая ярость",
+     "text": "мана 15 (было 25)",
+     "set": {
+      "cost": 15
+     }
+    }
+   ]
+  ],
+  "grasp": [
+   [
+    {
+     "id": "grasp_wide",
+     "title": "Поле рук",
+     "text": "радиус 36 (было 26)",
+     "set": {
+      "radius": 36
+     }
+    },
+    {
+     "id": "grasp_long",
+     "title": "Мёртвая хватка",
+     "text": "держит на 60% дольше",
+     "mul": {
+      "duration": 1.6
+     }
+    }
+   ],
+   [
+    {
+     "id": "grasp_claws",
+     "title": "Когти",
+     "text": "ранит втрое сильнее",
+     "mul": {
+      "damage": 3.0
+     }
+    }
+   ],
+   [
+    {
+     "id": "grasp_often",
+     "title": "Частая хватка",
+     "text": "перезарядка −40%",
+     "mul": {
+      "cooldown": 0.6
+     }
+    },
+    {
+     "id": "grasp_cheap",
+     "title": "Дешёвая хватка",
+     "text": "мана 15 (было 25)",
+     "set": {
+      "cost": 15
+     }
+    }
+   ]
+  ],
+  "drain": [
+   [
+    {
+     "id": "drain_deep",
+     "title": "Глубокое иссушение",
+     "text": "урон и лечение ×1.5",
+     "mul": {
+      "damage": 1.5,
+      "heal": 1.5
+     }
+    },
+    {
+     "id": "drain_wide",
+     "title": "Широкое иссушение",
+     "text": "радиус 36 (было 26)",
+     "set": {
+      "radius": 36
+     }
+    }
+   ],
+   [
+    {
+     "id": "drain_fast",
+     "title": "Жадность",
+     "text": "перезарядка −30%",
+     "mul": {
+      "cooldown": 0.7
+     }
+    }
+   ],
+   [
+    {
+     "id": "drain_feast",
+     "title": "Пир",
+     "text": "лечение ещё ×2",
+     "mul": {
+      "heal": 2.0
+     }
+    },
+    {
+     "id": "drain_cheap",
+     "title": "Дешёвое иссушение",
+     "text": "мана 18 (было 30)",
+     "set": {
+      "cost": 18
+     }
+    }
+   ]
+  ]
+ },
+ "army_bonus": {
+  "_doc": "PT-22 (#91): legion — the most numerous type, when it is at least `share` of the army, gets hp × and damage ×; menagerie — the number of types with at least `min` each; the highest step reached gives all damage ×.",
+  "legion": {
+   "share": 0.5,
+   "hp": 1.2,
+   "damage": 1.2
+  },
+  "menagerie": {
+   "min": 3,
+   "steps": [
+    {
+     "kinds": 4,
+     "damage": 1.1
+    },
+    {
+     "kinds": 6,
+     "damage": 1.2
+    }
+   ]
+  }
+ },
+ "necro": {
+  "_doc": "PT-34 (the user: «gold is not that important — upgrade the necromancer himself, a build through him»): a win's card «Некромант» (it was gold) — one upgrade, its rarity rolled first by `chance`; a common one is taken up to max.common times, a rare max.rare, an epic or a legendary once. mul / add — the necromancer's unit (hp, damage, period; range, armor), bolt — the lightning's damage, radius, cooldown ×, mana — max +, regen ×, spells — every spell's radius, cost ×; splash — his staff's shot bursts [radius, share of the hit]; harvest — mana for every human he kills (staff, lightning, spells); guard — skeleton warriors that rise by him as the battle starts; reaper — the humans he kills rise as skeleton warriors; lives — he gets up at half health.",
+  "chance": {
+   "common": 0.55,
+   "rare": 0.3,
+   "epic": 0.11,
+   "legendary": 0.04
+  },
+  "max": {
+   "common": 3,
+   "rare": 2,
+   "epic": 1,
+   "legendary": 1
+  },
+  "ups": {
+   "staff": {
+    "title": "Длинный посох",
+    "text": "посох некроманта бьёт на 30 дальше",
+    "rarity": "common",
+    "glyph": "staff",
+    "add": {
+     "range": 30
+    }
+   },
+   "fingers": {
+    "title": "Костяные пальцы",
+    "text": "урон посоха ×1.5",
+    "rarity": "common",
+    "glyph": "staff",
+    "mul": {
+     "damage": 1.5
+    }
+   },
+   "hood": {
+    "title": "Чёрный капюшон",
+    "text": "здоровье некроманта +40%",
+    "rarity": "common",
+    "glyph": "cloak",
+    "mul": {
+     "hp": 1.4
+    }
+   },
+   "spark": {
+    "title": "Искра",
+    "text": "урон молнии +30%",
+    "rarity": "common",
+    "glyph": "bolt",
+    "bolt": {
+     "damage": 1.3
+    }
+   },
+   "focus": {
+    "title": "Сосредоточение",
+    "text": "молния: перезарядка −20%",
+    "rarity": "common",
+    "glyph": "bolt",
+    "bolt": {
+     "cooldown": 0.8
+    }
+   },
+   "well": {
+    "title": "Колодец",
+    "text": "мана: запас +20, копится на 15% быстрее",
+    "rarity": "common",
+    "glyph": "mana",
+    "mana": {
+     "max": 20,
+     "regen": 1.15
+    }
+   },
+   "hands": {
+    "title": "Быстрые руки",
+    "text": "посох бьёт в 1.5 раза чаще",
+    "rarity": "rare",
+    "glyph": "staff",
+    "mul": {
+     "period": 0.67
+    }
+   },
+   "ball": {
+    "title": "Шаровая молния",
+    "text": "молния шире на 50%",
+    "rarity": "rare",
+    "glyph": "bolt",
+    "bolt": {
+     "radius": 1.5
+    }
+   },
+   "gesture": {
+    "title": "Широкий жест",
+    "text": "все заклинания шире на 20%",
+    "rarity": "rare",
+    "glyph": "mana",
+    "spells": {
+     "radius": 1.2
+    }
+   },
+   "bones": {
+    "title": "Костяной доспех",
+    "text": "некромант: броня +2, здоровье +20%",
+    "rarity": "rare",
+    "glyph": "cloak",
+    "mul": {
+     "hp": 1.2
+    },
+    "add": {
+     "armor": 2
+    }
+   },
+   "thrift": {
+    "title": "Бережливость",
+    "text": "заклинания: мана −15%",
+    "rarity": "rare",
+    "glyph": "mana",
+    "spells": {
+     "cost": 0.85
+    }
+   },
+   "splash": {
+    "title": "Чёрный огонь",
+    "text": "заряд посоха взрывается: людям рядом с целью половина урона",
+    "rarity": "epic",
+    "glyph": "staff",
+    "splash": [
+     18,
+     0.5
+    ]
+   },
+   "harvest": {
+    "title": "Жатва",
+    "text": "каждый человек, павший от руки некроманта, даёт 3 маны",
+    "rarity": "epic",
+    "glyph": "skull",
+    "harvest": 3
+   },
+   "guard": {
+    "title": "Свита",
+    "text": "в начале боя у некроманта встают 8 скелетов-воинов",
+    "rarity": "epic",
+    "glyph": "skull",
+    "guard": 8
+   },
+   "reaper": {
+    "title": "Посох жнеца",
+    "text": "люди, павшие от руки некроманта, встают скелетами-воинами",
+    "rarity": "legendary",
+    "glyph": "skull",
+    "reaper": true
+   },
+   "undying": {
+    "title": "Вечный",
+    "text": "раз за бой павший некромант встаёт с половиной здоровья",
+    "rarity": "legendary",
+    "glyph": "cloak",
+    "lives": 1
+   },
+   "storm": {
+    "title": "Повелитель бурь",
+    "text": "молния вдвое чаще и шире на 30%",
+    "rarity": "legendary",
+    "glyph": "bolt",
+    "bolt": {
+     "cooldown": 0.5,
+     "radius": 1.3
+    }
+   }
+  }
+ }
+}

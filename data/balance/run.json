@@ -1,0 +1,16 @@
+{
+  "_doc": "M04 run economy: after a win our fallen get up (except those banished by priests); bodies of fallen humans give souls (soul_yield x the human's cost), souls buy more undead at their cost; souls carry over (PT-08). The gym run: battles in order with growing humans.",
+  "soul_yield": 0.25,
+  "limit_start": 30,
+  "limit_per_win": 5,
+  "places": {"_doc": "PT-31 (#138): souls buy `n` more places in the army on the hiring screen; the price is `price` + `step` × places bought before (a sink for the souls a full army piles up)", "n": 5, "price": 30, "step": 15},
+  "start_army": {"skeleton_warrior": 20, "skeleton_archer": 10},
+  "known": ["skeleton_warrior", "skeleton_archer", "zombie", "bone_rider"],
+  "battles": [
+    {"title": "Деревня у тракта", "humans": {"militia": 20, "archer": 7}},
+    {"title": "Мельница", "humans": {"militia": 22, "archer": 8, "footman": 4}},
+    {"title": "Застава", "humans": {"militia": 22, "archer": 11, "footman": 7, "horseman": 3}},
+    {"title": "Монастырь", "humans": {"militia": 25, "archer": 11, "footman": 8, "horseman": 3, "priest": 2}},
+    {"title": "Замок барона", "humans": {"militia": 24, "archer": 12, "footman": 10, "horseman": 5, "knight": 4, "priest": 2}}
+  ]
+}

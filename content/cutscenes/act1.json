@@ -1,0 +1,45 @@
+{
+  "_doc": "M09 cutscenes of act 1. bg — a backdrop drawn in code (chancellery | gate | throne). actors — id: {kind: a sprite row of units.png, at: [x, y] feet on the 640×360 screen}. steps run in order: move {actor, to, time}, say {actor, text, time}, stamp {text, at}, shake {time}, wait {time}. Any key skips.",
+  "cs01": {
+    "bg": "chancellery",
+    "actors": {"mortimer": {"kind": "necromancer", "at": [90, 262]}, "clerk": {"kind": "clerk", "at": [436, 214]}},
+    "steps": [
+      {"move": "mortimer", "to": [318, 262], "time": 2.2},
+      {"say": "mortimer", "text": "Добрый день. Лицензия на посмертную трудовую деятельность.", "time": 2.6},
+      {"say": "clerk", "text": "Форма сорок семь-бис заполнена?", "time": 2.0},
+      {"say": "mortimer", "text": "В трёх экземплярах. Кровью.", "time": 2.0},
+      {"say": "clerk", "text": "Отказано. Следующий!", "time": 1.0},
+      {"stamp": "ОТКАЗАНО", "at": [330, 120]},
+      {"wait": 1.2},
+      {"say": "mortimer", "text": "Что ж. Выдам себе сам. С трона.", "time": 2.4},
+      {"move": "mortimer", "to": [-30, 262], "time": 1.6}
+    ]
+  },
+  "cs02": {
+    "bg": "gate",
+    "actors": {"mortimer": {"kind": "necromancer", "at": [150, 286]}, "herald": {"kind": "footman", "at": [470, 286]}, "king": {"kind": "king", "at": [470, 150]}},
+    "steps": [
+      {"move": "herald", "to": [230, 286], "time": 1.4},
+      {"say": "herald", "text": "Третье письмо о прекращении восстания!", "time": 2.0},
+      {"say": "mortimer", "text": "«…просим сдать скелеты по описи». Как мило.", "time": 2.4},
+      {"say": "mortimer", "text": "Опись будет. Посмертная.", "time": 1.6},
+      {"shake": 0.25},
+      {"move": "herald", "to": [560, 286], "time": 1.0},
+      {"say": "king", "text": "Гвардия! Указ номер один: стоять насмерть!", "time": 2.4},
+      {"say": "mortimer", "text": "Насмерть — это ко мне.", "time": 2.0}
+    ]
+  },
+  "cs03": {
+    "bg": "throne",
+    "actors": {"mortimer": {"kind": "necromancer", "at": [320, 340]}, "guard_l": {"kind": "skeleton_warrior", "at": [250, 230]}, "guard_r": {"kind": "skeleton_warrior", "at": [390, 230]}},
+    "steps": [
+      {"move": "mortimer", "to": [320, 196], "time": 2.6},
+      {"say": "mortimer", "text": "Ещё тёплый.", "time": 1.6},
+      {"say": "mortimer", "text": "Прошение о лицензии… рассмотрено.", "time": 2.0},
+      {"stamp": "ОДОБРЕНО", "at": [470, 70]},
+      {"wait": 1.0},
+      {"say": "guard_l", "text": "Ура…", "time": 1.0},
+      {"say": "mortimer", "text": "Без бюрократии. Почти.", "time": 2.2}
+    ]
+  }
+}

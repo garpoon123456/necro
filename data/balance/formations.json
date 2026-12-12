@@ -1,0 +1,183 @@
+{
+ "_doc": "PT-19 (decisions #73, #74), PT-20 (#83), PT-27 (#115): the undead's formation before a battle. PT-27: the player places the units by hand — a block per kind (systems/battle/army_layout.gd) — and the formation is read from the melee's shape: wall — wide and straight, not deep; wedge — the middle ahead of the ends (or a column deeper than wide); envelop — wide with the ends ahead; square — compact, about as deep as wide; its effect works at the strength of the match (each × that far from 1). placement.read: the [from, to] of each smooth step (wide: frontage / the widest line; straight, point: the middle's lead / frontage; shallow, column: depth / frontage; compact: frontage / the widest line; square: |ln(frontage / depth)|). template — how «Как советуют» (and a kind not placed yet) lays the formation out, mode: line — the melee side by side at x, the heaviest in the middle, as few columns deep (cols at least) as keep the line within f (f 0: no longer than deep); stack — one behind another from x, the heaviest first, f wide and each next grow wider, the first bent by b (−1 the middle ahead … +1 the ends ahead), the rest by 0.7 of it; crescent — the biggest melee block f wide bent by b with its ends at x, the other melee behind its middle inner_f wide; ranged_f — the archers' frontage behind them; riders_back — the riders stand behind with them (else at the top and the bottom, riding round). wide and compact are against the widest line the melee could make (min(the zone's height, their count × 7 px)). effect (PT-20) — taken {melee|ranged|cavalry|support: ×} the damage the undead take from humans of that role; dealt — × the undead's own damage; charge {mul, time} — × the undead's damage for `time` sim seconds after the first blow lands; fear_mul — × the fear the humans gain; square: everyone holds until an enemy comes within hold_r or hold_time × strength runs out. advice — the scouts' rule, the first that holds: the share of the humans' worth in `kinds` ≥ share; else advice_else. worth — a human's worth for the shares.",
+ "order": [
+  "wall",
+  "wedge",
+  "envelop",
+  "square"
+ ],
+ "wall": {
+  "title": "Стена",
+  "hint": "[+урон по нам от пехоты −15%, от света жрецов −50%]",
+  "effect": {
+   "taken": {
+    "melee": 0.85,
+    "support": 0.5
+   }
+  },
+  "template": {
+   "mode": "line",
+   "x": 226,
+   "f": 220,
+   "cols": 2,
+   "ranged_f": 180
+  }
+ },
+ "wedge": {
+  "title": "Клин",
+  "hint": "[+наш урон ×1.8 первые 5 с] · [-урон по нам от их конницы +25%]",
+  "effect": {
+   "charge": {
+    "mul": 1.8,
+    "time": 10.0
+   },
+   "taken": {
+    "cavalry": 1.25
+   }
+  },
+  "template": {
+   "mode": "stack",
+   "x": 226,
+   "f": 42,
+   "grow": 56,
+   "b": -1,
+   "ranged_f": 100
+  }
+ },
+ "envelop": {
+  "title": "Охват",
+  "hint": "[+страх людей растёт на 35% быстрее] · [-центр тонкий]",
+  "effect": {
+   "fear_mul": 1.35
+  },
+  "template": {
+   "mode": "crescent",
+   "x": 228,
+   "f": 236,
+   "b": 0.6,
+   "inner_f": 56,
+   "ranged_f": 70
+  }
+ },
+ "square": {
+  "title": "Каре",
+  "hint": "[+урон по нам от конницы −65%, от стрел −50%] · [-стоим и ждём, наш урон −15%]",
+  "hold_r": 60,
+  "hold_time": 5.0,
+  "effect": {
+   "taken": {
+    "cavalry": 0.35,
+    "ranged": 0.5
+   },
+   "dealt": 0.85
+  },
+  "template": {
+   "mode": "line",
+   "x": 170,
+   "f": 0,
+   "ranged_f": 0,
+   "riders_back": true
+  }
+ },
+ "placement": {
+  "read": {
+   "wide": [
+    0.25,
+    0.5
+   ],
+   "straight": [
+    0.04,
+    0.12
+   ],
+   "shallow": [
+    0.3,
+    0.7
+   ],
+   "point": [
+    0.06,
+    0.25
+   ],
+   "column": [
+    1.2,
+    2.2
+   ],
+   "compact": [
+    0.3,
+    0.5
+   ],
+   "square": [
+    0.45,
+    0.9
+   ]
+  }
+ },
+ "advice": [
+  {
+   "id": "wall",
+   "kinds": [
+    "priest"
+   ],
+   "share": 0.15,
+   "why": "жрецы — Стена укроет от святого света"
+  },
+  {
+   "id": "square",
+   "kinds": [
+    "horseman",
+    "archer",
+    "crossbowman"
+   ],
+   "share": 0.5,
+   "why": "много конницы и стрелков — Каре их выдержит"
+  },
+  {
+   "id": "wedge",
+   "kinds": [
+    "militia",
+    "footman",
+    "knight",
+    "halberdier"
+   ],
+   "share": 0.65,
+   "why": "пехота и толпа — Клин пробьёт её первым ударом"
+  }
+ ],
+ "advice_else": {
+  "id": "envelop",
+  "why": "смешанный отряд — Охват напугает и рассеет"
+ },
+ "worth": {
+  "militia": 1,
+  "archer": 2,
+  "crossbowman": 3,
+  "footman": 3,
+  "halberdier": 4,
+  "horseman": 4,
+  "knight": 5,
+  "priest": 6,
+  "king": 10,
+  "gen_paladin": 0,
+  "gen_inquisitor": 0,
+  "gen_captain": 0,
+  "gen_archer": 0,
+  "gen_baron": 0,
+  "gen_sister": 0
+ },
+ "names": {
+  "militia": "ополченцы",
+  "archer": "лучники",
+  "crossbowman": "арбалетчики",
+  "footman": "пехота",
+  "halberdier": "алебардщики",
+  "horseman": "конница",
+  "knight": "рыцари",
+  "priest": "жрецы",
+  "king": "король",
+  "gen_paladin": "паладин",
+  "gen_inquisitor": "инквизитор",
+  "gen_captain": "капитан",
+  "gen_archer": "лучница",
+  "gen_baron": "барон",
+  "gen_sister": "сестра"
+ }
+}

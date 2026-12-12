@@ -1,0 +1,38 @@
+[
+ {
+  "file": "Danse Macabre.mp3",
+  "role": "menu",
+  "title": "Danse Macabre",
+  "author": "Kevin MacLeod (по Сен-Сансу)",
+  "license": "CC BY 4.0",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Danse Macabre.mp3",
+  "page": "https://incompetech.com/music/royalty-free/music.html"
+ },
+ {
+  "file": "Netherworld Shanty.mp3",
+  "role": "map",
+  "title": "Netherworld Shanty",
+  "author": "Kevin MacLeod",
+  "license": "CC BY 4.0",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Netherworld Shanty.mp3",
+  "page": "https://incompetech.com/music/royalty-free/music.html"
+ },
+ {
+  "file": "Five Armies.mp3",
+  "role": "battle",
+  "title": "Five Armies",
+  "author": "Kevin MacLeod",
+  "license": "CC BY 4.0",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five Armies.mp3",
+  "page": "https://incompetech.com/music/royalty-free/music.html"
+ },
+ {
+  "file": "Hall of the Mountain King.mp3",
+  "role": "boss",
+  "title": "Hall of the Mountain King",
+  "author": "Kevin MacLeod (по Григу)",
+  "license": "CC BY 4.0",
+  "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hall of the Mountain King.mp3",
+  "page": "https://incompetech.com/music/royalty-free/music.html"
+ }
+]

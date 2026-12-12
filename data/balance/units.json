@@ -1,0 +1,594 @@
+{
+ "_doc": "Unit stats for M01 and M16 abilities (ability: id + params; triggers — death, kill, timer). side: 0 undead, 1 humans. role: melee | ranged | cavalry | caster | support. rank: 0 front, 1 middle, 2 back (deployment). range 0 = melee reach from tuning. courage only matters for humans; terror = fear per second given to humans within 24 px. cost/points = soul points (M04). PT-28 (#122): places — how much of the army's limit one takes (1 if absent): the strong ones take more, so a strong army is a smaller one. Ability damage (firebomb) is in base HP units × hp_mul — on every human in the radius. PT-31 (#144, #145): the crossbowman — a slow heavy bolt that pierces armour (ability pierce: + the target's armour), the halberdier — a sweep over up to n foes (cleave, now for either side); the banshee shoots (ranged, her scream flies as a teal bolt — shot): her wail lands at her target — the humans in radius take fright and freeze, no blows for dur seconds.",
+ "units": {
+  "necromancer": {
+   "side": 0,
+   "role": "caster",
+   "rank": 3,
+   "hp": 60,
+   "damage": 4,
+   "armor": 1,
+   "period": 1.2,
+   "speed": 16,
+   "range": 80,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 0
+  },
+  "skeleton_warrior": {
+   "side": 0,
+   "role": "melee",
+   "rank": 0,
+   "hp": 10,
+   "damage": 3,
+   "armor": 0,
+   "period": 1.0,
+   "speed": 22,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 1,
+   "ability": {
+    "id": "reassemble",
+    "delay": 3.0,
+    "hp": 0.3
+   }
+  },
+  "skeleton_archer": {
+   "side": 0,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 6,
+   "damage": 2,
+   "armor": 0,
+   "period": 1.4,
+   "speed": 20,
+   "range": 110,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 2,
+   "ability": {
+    "id": "volley",
+    "period": 9.0,
+    "extra": 2
+   }
+  },
+  "zombie": {
+   "side": 0,
+   "role": "melee",
+   "rank": 0,
+   "hp": 26,
+   "damage": 3,
+   "armor": 1,
+   "period": 1.4,
+   "speed": 13,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 3,
+   "ability": {
+    "id": "bite",
+    "delay": 2.0,
+    "hp": 0.4
+   }
+  },
+  "bone_rider": {
+   "side": 0,
+   "role": "cavalry",
+   "rank": 1,
+   "hp": 18,
+   "damage": 5,
+   "armor": 1,
+   "period": 1.1,
+   "speed": 42,
+   "range": 0,
+   "terror": 0.05,
+   "courage": 99,
+   "cost": 4,
+   "ability": {
+    "id": "recharge",
+    "period": 12.0
+   }
+  },
+  "bone_knight": {
+   "side": 0,
+   "role": "melee",
+   "rank": 0,
+   "hp": 30,
+   "damage": 7,
+   "armor": 3,
+   "period": 1.2,
+   "speed": 18,
+   "range": 0,
+   "terror": 0.15,
+   "courage": 99,
+   "cost": 5,
+   "places": 2,
+   "ability": {
+    "id": "roar",
+    "period": 14.0,
+    "radius": 32,
+    "fear": 0.6
+   }
+  },
+  "ghost": {
+   "side": 0,
+   "role": "melee",
+   "rank": 1,
+   "hp": 12,
+   "damage": 1,
+   "armor": 0,
+   "period": 1.0,
+   "speed": 26,
+   "range": 0,
+   "terror": 0.25,
+   "courage": 99,
+   "cost": 6,
+   "places": 2,
+   "ability": {
+    "id": "chill",
+    "period": 8.0,
+    "radius": 18,
+    "mul": 0.5,
+    "dur": 5.0
+   }
+  },
+  "ghoul": {
+   "side": 0,
+   "role": "melee",
+   "rank": 0,
+   "hp": 14,
+   "damage": 4,
+   "armor": 0,
+   "period": 0.8,
+   "speed": 30,
+   "range": 0,
+   "terror": 0.05,
+   "courage": 99,
+   "cost": 3,
+   "ability": {
+    "id": "frenzy",
+    "heal": 0.4,
+    "mul": 1.5,
+    "dur": 4.0
+   }
+  },
+  "banshee": {
+   "side": 0,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 10,
+   "damage": 3,
+   "armor": 0,
+   "period": 1.8,
+   "speed": 22,
+   "range": 110,
+   "shot": "bolt",
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 6,
+   "places": 2,
+   "ability": {
+    "id": "wail",
+    "period": 9.0,
+    "radius": 30,
+    "fear": 0.6,
+    "dur": 2.5
+   }
+  },
+  "abomination": {
+   "side": 0,
+   "role": "melee",
+   "rank": 0,
+   "hp": 70,
+   "damage": 9,
+   "armor": 2,
+   "period": 1.6,
+   "speed": 11,
+   "range": 0,
+   "terror": 0.2,
+   "courage": 99,
+   "cost": 10,
+   "places": 3,
+   "ability": {
+    "id": "cleave",
+    "radius": 12,
+    "n": 3,
+    "share": 0.6
+   }
+  },
+  "bone_mage": {
+   "side": 0,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 8,
+   "damage": 3,
+   "armor": 0,
+   "period": 1.8,
+   "speed": 18,
+   "range": 110,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 8,
+   "places": 3,
+   "ability": {
+    "id": "firebomb",
+    "period": 9.0,
+    "radius": 18,
+    "damage": 1.0
+   }
+  },
+  "militia": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 9,
+   "damage": 2,
+   "armor": 0,
+   "period": 1.1,
+   "speed": 22,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 7,
+   "cost": 1,
+   "ability": {
+    "id": "crowd",
+    "period": 6.0,
+    "radius": 20,
+    "min": 4,
+    "mul": 1.5,
+    "dur": 4.0
+   }
+  },
+  "archer": {
+   "side": 1,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 7,
+   "damage": 2,
+   "armor": 0,
+   "period": 1.4,
+   "speed": 20,
+   "range": 110,
+   "terror": 0.0,
+   "courage": 6,
+   "cost": 2,
+   "ability": {
+    "id": "fire_arrow",
+    "period": 10.0,
+    "mul": 3.0
+   }
+  },
+  "crossbowman": {
+   "side": 1,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 10,
+   "damage": 6,
+   "armor": 1,
+   "period": 2.6,
+   "speed": 18,
+   "range": 110,
+   "terror": 0.0,
+   "courage": 7,
+   "cost": 3,
+   "ability": {
+    "id": "pierce"
+   }
+  },
+  "footman": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 16,
+   "damage": 3,
+   "armor": 2,
+   "period": 1.1,
+   "speed": 20,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 8,
+   "cost": 3,
+   "ability": {
+    "id": "shields",
+    "period": 12.0,
+    "armor": 3,
+    "dur": 4.0
+   }
+  },
+  "halberdier": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 18,
+   "damage": 4,
+   "armor": 2,
+   "period": 1.5,
+   "speed": 18,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 9,
+   "cost": 4,
+   "ability": {
+    "id": "cleave",
+    "radius": 12,
+    "n": 2,
+    "share": 0.4
+   }
+  },
+  "horseman": {
+   "side": 1,
+   "role": "cavalry",
+   "rank": 1,
+   "hp": 20,
+   "damage": 5,
+   "armor": 1,
+   "period": 1.1,
+   "speed": 44,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 9,
+   "cost": 4,
+   "ability": {
+    "id": "recharge",
+    "period": 12.0
+   }
+  },
+  "knight": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 34,
+   "damage": 6,
+   "armor": 3,
+   "period": 1.2,
+   "speed": 18,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 12,
+   "cost": 5,
+   "ability": {
+    "id": "challenge",
+    "period": 12.0,
+    "radius": 28,
+    "dur": 4.0
+   }
+  },
+  "priest": {
+   "side": 1,
+   "role": "support",
+   "rank": 1,
+   "hp": 8,
+   "damage": 3,
+   "armor": 0,
+   "period": 1.5,
+   "speed": 16,
+   "range": 80,
+   "terror": 0.0,
+   "courage": 10,
+   "cost": 6,
+   "ability": {
+    "id": "banish",
+    "period": 12.0,
+    "radius": 20,
+    "damage": 3.0,
+    "targets": [
+     "skeleton_warrior",
+     "skeleton_archer",
+     "bone_rider",
+     "ghost",
+     "banshee",
+     "bone_mage"
+    ]
+   }
+  },
+  "gen_paladin": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 55,
+   "damage": 7,
+   "armor": 4,
+   "period": 1.2,
+   "speed": 18,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "aura",
+    "period": 1.0,
+    "radius": 40,
+    "armor": 2,
+    "dur": 1.5
+   }
+  },
+  "gen_inquisitor": {
+   "side": 1,
+   "role": "caster",
+   "rank": 2,
+   "hp": 40,
+   "damage": 5,
+   "armor": 2,
+   "period": 1.4,
+   "speed": 16,
+   "range": 90,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "banish",
+    "period": 7.0,
+    "radius": 30,
+    "damage": 4.0,
+    "targets": [
+     "skeleton_warrior",
+     "skeleton_archer",
+     "zombie",
+     "bone_rider",
+     "bone_knight",
+     "ghost",
+     "ghoul",
+     "banshee",
+     "abomination",
+     "bone_mage"
+    ]
+   }
+  },
+  "gen_captain": {
+   "side": 1,
+   "role": "cavalry",
+   "rank": 1,
+   "hp": 50,
+   "damage": 8,
+   "armor": 3,
+   "period": 1.1,
+   "speed": 44,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "warhorn",
+    "period": 10.0,
+    "radius": 60
+   }
+  },
+  "gen_archer": {
+   "side": 1,
+   "role": "ranged",
+   "rank": 2,
+   "hp": 32,
+   "damage": 4,
+   "armor": 1,
+   "period": 1.0,
+   "speed": 20,
+   "range": 110,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "volley",
+    "period": 6.0,
+    "extra": 6
+   }
+  },
+  "gen_baron": {
+   "side": 1,
+   "role": "melee",
+   "rank": 0,
+   "hp": 60,
+   "damage": 7,
+   "armor": 3,
+   "period": 1.2,
+   "speed": 18,
+   "range": 0,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "decree",
+    "period": 12.0,
+    "radius": 70,
+    "mul": 1.3,
+    "dur": 5.0
+   }
+  },
+  "gen_sister": {
+   "side": 1,
+   "role": "support",
+   "rank": 1,
+   "hp": 34,
+   "damage": 2,
+   "armor": 1,
+   "period": 1.5,
+   "speed": 16,
+   "range": 80,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "mass_heal",
+    "period": 8.0,
+    "radius": 50,
+    "share": 0.25
+   }
+  },
+  "king": {
+   "side": 1,
+   "role": "caster",
+   "rank": 3,
+   "hp": 60,
+   "damage": 4,
+   "armor": 2,
+   "period": 1.6,
+   "speed": 14,
+   "range": 90,
+   "terror": 0.0,
+   "courage": 99,
+   "cost": 10,
+   "ability": {
+    "id": "decree",
+    "period": 18.0,
+    "radius": 70,
+    "mul": 1.3,
+    "dur": 6.0,
+    "reinforce": {
+     "militia": 4
+    }
+   }
+  }
+ },
+ "priest_heal": 2,
+ "priest_heal_period": 2.0,
+ "priest_courage_aura": 3,
+ "power": {
+  "_doc": "PT-33 (#153): a unit's power (UnitPower) — √(health × damage a second) against a typical foe: ref_armor — the foe's armour a blow of side 0 (the undead) or 1 (the humans) meets, ref_hit — the foe's blow (× damage_mul) a unit of that side takes (a hit takes at least 1); × role, × side (the humans break and flee), × kind (its ability), × scale (a skeleton warrior is 10). Tuned by sims: a mix of each kind against a reference army of equal power, four seeds, three rounds — even within the noise (the bone mage's fire and the zombie's bite count double, the ghost and the crossbow less than their numbers say).",
+  "scale": 2.52,
+  "ref_armor": [
+   0.6,
+   0.3
+  ],
+  "ref_hit": [
+   1.0,
+   1.4
+  ],
+  "role": {
+   "melee": 1.0,
+   "ranged": 1.5,
+   "cavalry": 1.2,
+   "support": 1.4,
+   "caster": 1.3
+  },
+  "side": [
+   1.0,
+   0.7
+  ],
+  "kind": {
+   "skeleton_warrior": 1.25,
+   "skeleton_archer": 1.0,
+   "zombie": 1.8,
+   "bone_rider": 1.12,
+   "bone_knight": 1.0,
+   "ghost": 1.0,
+   "ghoul": 1.3,
+   "banshee": 1.3,
+   "abomination": 1.5,
+   "bone_mage": 2.7,
+   "militia": 1.32,
+   "archer": 1.15,
+   "crossbowman": 0.9,
+   "footman": 1.3,
+   "halberdier": 1.85,
+   "horseman": 1.44,
+   "knight": 1.74,
+   "priest": 2.9,
+   "gen_paladin": 2.0,
+   "gen_inquisitor": 2.0,
+   "gen_captain": 2.0,
+   "gen_archer": 2.0,
+   "gen_baron": 2.0,
+   "gen_sister": 2.0
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_doc": "PT-24 (#98, M18): before an elite the general throws down a challenge (a button in the preparation row). Accepted and won — the elite's gold × gold_mul and one more elite pick; the rule holds the whole battle. by_general — whose challenge is which. hp, armor — their general's health ×, armour +; garrison — every kind of the garrison ×; no_magic — spells and the lightning sealed; no_tricks — the formation gives nothing.",
+ "gold_mul": 1.5,
+ "by_general": {
+  "gen_paladin": "armored",
+  "gen_inquisitor": "no_magic",
+  "gen_captain": "reinforced",
+  "gen_archer": "reinforced",
+  "gen_baron": "no_tricks",
+  "gen_sister": "no_magic"
+ },
+ "challenges": {
+  "no_magic": {
+   "title": "Без колдовства",
+   "line": "Сразимся честно, без твоих фокусов!",
+   "rule": "[-заклинания и молния молчат весь бой]",
+   "no_magic": true
+  },
+  "armored": {
+   "title": "Генерал в латах",
+   "line": "Попробуй пробей!",
+   "rule": "[-их генерал: здоровье ×2, броня +2]",
+   "hp": 2.0,
+   "armor": 2
+  },
+  "reinforced": {
+   "title": "Подкрепление",
+   "line": "Я позвал друзей. Ты же не против?",
+   "rule": "[-гарнизон больше на 35%]",
+   "garrison": 1.35
+  },
+  "no_tricks": {
+   "title": "Без хитростей",
+   "line": "Стенка на стенку, как деды бились!",
+   "rule": "[-строй ничего не даёт]",
+   "no_tricks": true
+  }
+ }
+}

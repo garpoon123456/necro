@@ -1,0 +1,109 @@
+{
+  "title": "Ночь, где светится только нежить",
+  "text": "Правило: мир почти чёрный, люди несут тёплые факелы, а всё, что делает некромант, светится ядовито-зелёным. Настроение: ночная вылазка, жёсткий контраст тёплого и холодного, отражения на мокрой земле. Форма: силуэты на фоне неба, длинные горизонтали поля боя. Цвет: сине-чёрная основа, тёплый оранжевый у людей, зелёный только у нежити.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "пиксель",
+    "динамический свет",
+    "ночь"
+  ],
+  "items": [
+    {
+      "file": "steam-27f943ef.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_ca9df45386d8ead4a0cf62a16c2524095a610f6c.1920x1080.jpg?t=1791479063",
+      "page": "https://store.steampowered.com/app/701160/",
+      "title": "Kingdom Two Crowns — screenshot 1",
+      "credit": "Fury Studios, Coatsink",
+      "license": "© Fury Studios, Coatsink — moodboard only",
+      "api": "steam",
+      "query": "Kingdom Two Crowns",
+      "generated": false,
+      "note": "ночная полоса горизонта, фигурки-силуэты и тёплые огни: длинная горизонталь как наше поле боя",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "27f943efd8f27f12c62caff44f0537b0e0dea357"
+    },
+    {
+      "file": "steam-bf65d4b7.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_fb33eeb33590f492c39c714fd673e059599895a5.1920x1080.jpg?t=1791479063",
+      "page": "https://store.steampowered.com/app/701160/",
+      "title": "Kingdom Two Crowns — screenshot 2",
+      "credit": "Fury Studios, Coatsink",
+      "license": "© Fury Studios, Coatsink — moodboard only",
+      "api": "steam",
+      "query": "Kingdom Two Crowns",
+      "generated": false,
+      "note": "отражение огней в воде под линией земли: каждый источник света виден дважды",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "bf65d4b7f232035667c3ff3a0c6519f08c7596cc"
+    },
+    {
+      "file": "steam-49bb0fcc.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_83a775e3ef93bde16a08d009a0ad1fb1b2a43b76.1920x1080.jpg?t=1793636900",
+      "page": "https://store.steampowered.com/app/330020/",
+      "title": "Children of Morta — screenshot 1",
+      "credit": "Dead Mage",
+      "license": "© Dead Mage — moodboard only",
+      "api": "steam",
+      "query": "Children of Morta",
+      "generated": false,
+      "note": "магия светится поверх тёмной сцены и сама освещает соседей — так должны светиться заклинания некроманта",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "49bb0fcc57877b3f94d4e013985b3107fa939632"
+    },
+    {
+      "file": "wikimedia-ed9a4a50.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Georges_de_La_Tour_049.jpg/1280px-Georges_de_La_Tour_049.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_049.jpg",
+      "title": "Hl. Josef als Zimmermann, Detail: Hände des Christuskind mit Kerze",
+      "credit": "Georges de La Tour",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Georges de La Tour candle painting",
+      "generated": false,
+      "note": "Жорж де Латур: единственная свеча, всё остальное тонет во тьме — так люди с факелами против ночи",
+      "w": 1280,
+      "h": 1565,
+      "sha1": "ed9a4a504b0f40dc3be0ab71753ed1d4c35ca06d"
+    },
+    {
+      "file": "wikimedia-3994e83a.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Georges_de_La_Tour_022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_022.jpg",
+      "title": "The Dream of Saint Josephlabel QS:Les,\"La aparición del ángel a san José\"label QS:Lja,\"聖ヨセフの夢 (ラ・トゥール)\"label QS:Lfr,\"L'Apparition de l'ange à Joseph\"label QS:Lth,\"ความฝันของนักบุญโยเซฟ (ลา ตูร์)\"label QS:Lpl,\"Sen świętego Józefa\"label QS:Lnl,\"Verschijning van de Engel aan Jozef\"label QS:Lde,\"Erscheinung des Engels beim hl. Josef\"label QS:Len,\"The Dream of Saint Joseph\"label QS:Lgl,\"A aparición do anxo a San Xosé\"label QS:Lhy,\"Հրեշտակը հայտնվում է Սուրբ Հովսեփին\"label QS:Lmk,\"Сонот на Јосиф\"label QS:Lit,\"Apparizione dell'angelo a San Giuseppe\"",
+      "credit": "Georges de La Tour",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Georges de La Tour candle painting",
+      "generated": false,
+      "note": "Латур: тёплый свет скользит по лицу и руке, резкая граница света и тени",
+      "w": 904,
+      "h": 1047,
+      "sha1": "3994e83a7f284859a1b8fa9cecae458fc8fbee49"
+    }
+  ],
+  "pros": [
+    "узнаётся с одного кадра",
+    "бой читается цветом: оранжевые против зелёных"
+  ],
+  "cons": [
+    "нужен 2D-свет и пост-эффекты",
+    "тёмная картинка",
+    "юмору нужно пробиваться сквозь мрак"
+  ],
+  "dropped": [
+    {
+      "file": "steam-1a4d02e8.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/701160/ss_7b16a9ab8f9498ec1a28507120ab3ae7eb7c7217.1920x1080.jpg?t=1791479063",
+      "sha1": "1a4d02e8a3546fdca1bda7a120bcce77b2a6ba19"
+    },
+    {
+      "file": "steam-cf6cf001.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/330020/ss_e7bbfd5607b247a6931f521c397bcd50328d45fc.1920x1080.jpg?t=1793636900",
+      "sha1": "cf6cf00198f5dbb93d0b5533e247684cbbb57119"
+    }
+  ]
+}

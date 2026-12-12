@@ -1,0 +1,126 @@
+{
+  "title": "Ламповый пиксель",
+  "text": "Правило: 16 цветов на всю игру, всё читается силуэтом. Настроение: уютная жуть старого экрана, свет ровный, без источников, мрачность задаёт палитра. Форма: коренастые спрайты 16x16 с тёмным контуром, карта — пергаментный свиток с иконками. Цвет: приглушённые землистые тона, акцент — болотно-зелёная магия некроманта.",
+  "palette": [
+    "#1a1c2c",
+    "#5d275d",
+    "#b13e53",
+    "#ef7d57",
+    "#ffcd75",
+    "#a7f070",
+    "#38b764",
+    "#257179",
+    "#29366f",
+    "#3b5dc9",
+    "#41a6f6",
+    "#73eff7",
+    "#f4f4f4",
+    "#94b0c2",
+    "#566c86",
+    "#333c57"
+  ],
+  "tags": [
+    "2D",
+    "пиксель",
+    "ограниченная палитра"
+  ],
+  "items": [
+    {
+      "file": "steam-c59561a4.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282730/ss_500e7212653fa6586f7a84c89b4c60be4e425fbb.1920x1080.jpg?t=1751489185",
+      "page": "https://store.steampowered.com/app/1282730/",
+      "title": "Loop Hero — screenshot 1",
+      "credit": "Four Quarters",
+      "license": "© Four Quarters — moodboard only",
+      "api": "steam",
+      "query": "Loop Hero",
+      "generated": false,
+      "note": "карта-петля на чёрном фоне: тайлы-иконки читаются при крошечном размере — так может выглядеть карта королевства",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "c59561a47fe70bd348961e128912835458274a56"
+    },
+    {
+      "file": "steam-4e943124.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282730/ss_455789884ed94fd20410ac5a139e8c3bb8f6f369.1920x1080.jpg?t=1751489185",
+      "page": "https://store.steampowered.com/app/1282730/",
+      "title": "Loop Hero — screenshot 2",
+      "credit": "Four Quarters",
+      "license": "© Four Quarters — moodboard only",
+      "api": "steam",
+      "query": "Loop Hero",
+      "generated": false,
+      "note": "землисто-красный интерфейс с толстыми рамками: мрачно, но тепло, весь экран в одной палитре",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "4e943124583f0defdcab50b98de1975403901c16"
+    },
+    {
+      "file": "steam-f5cae20b.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282730/ss_d6cf090e7c644756cc66443c0740f5497e6afbba.1920x1080.jpg?t=1751489185",
+      "page": "https://store.steampowered.com/app/1282730/",
+      "title": "Loop Hero — screenshot 3",
+      "credit": "Four Quarters",
+      "license": "© Four Quarters — moodboard only",
+      "api": "steam",
+      "query": "Loop Hero",
+      "generated": false,
+      "note": "окно боя поверх карты: маленькие фигурки слева и справа, полоски здоровья — близко к нашему экрану боя",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "f5cae20bd27359b624ff5f5819e5714a46adbf0a"
+    },
+    {
+      "file": "steam-84c1fc21.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250760/ss_019205f5f9ae1c3f0d5359e967135a76ae1ebd2d.1920x1080.jpg?t=1780266579",
+      "page": "https://store.steampowered.com/app/250760/",
+      "title": "Shovel Knight: Treasure Trove — screenshot 1",
+      "credit": "Yacht Club Games",
+      "license": "© Yacht Club Games — moodboard only",
+      "api": "steam",
+      "query": "Shovel Knight: Treasure Trove",
+      "generated": false,
+      "note": "чистый 16-цветный спрайт с тёмным контуром: силуэт героя читается мгновенно (палитру берём мрачнее)",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "84c1fc21a65745e0c04c03576091c2debf2af088"
+    },
+    {
+      "file": "steam-88edbb41.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250760/ss_d4a97787fdb4f0c6bdc0826fcbb7319f74fffc6c.1920x1080.jpg?t=1780266579",
+      "page": "https://store.steampowered.com/app/250760/",
+      "title": "Shovel Knight: Treasure Trove — screenshot 2",
+      "credit": "Yacht Club Games",
+      "license": "© Yacht Club Games — moodboard only",
+      "api": "steam",
+      "query": "Shovel Knight: Treasure Trove",
+      "generated": false,
+      "note": "тёмный фон и одно яркое тёплое пятно врага: так выделять элиту и босса",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "88edbb414454ac70da642c26ff04e77da2421f2c"
+    }
+  ],
+  "pros": [
+    "ближе всего к плану",
+    "дёшево и быстро рисовать",
+    "сотни мелких спрайтов читаются"
+  ],
+  "cons": [
+    "легко выглядеть как ещё одна инди-игра",
+    "мало эффекта на скриншоте"
+  ],
+  "palette_from": "lospec:sweetie-16",
+  "dropped": [
+    {
+      "file": "steam-c171816f.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5.1920x1080.jpg?t=1774015376",
+      "sha1": "c171816f7ecd35b5b46d2fa27532f4c5b8ca3cc5"
+    },
+    {
+      "file": "steam-01aa3e77.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/ss_01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb.1920x1080.jpg?t=1774015376",
+      "sha1": "01aa3e7759e457bfbf2422f31c325d7b3ba8a6eb"
+    }
+  ]
+}

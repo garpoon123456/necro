@@ -1,0 +1,39 @@
+{
+ "_doc": "PT-24 (#99): the lesson of the map (scenes/tutorial_run.tscn, after the battle lesson). seed — the lesson's kingdom (the same map every time); garrison_mul — the first battles' garrisons in the lesson (the map shows them so). Steps in order, each waits: click (LMB or Enter), battle (a battle region picked, the field set up), won (the battle won: the hiring screen). The lesson goes on with content/tutorial/hire.json; lost — the last word when the lesson's battle is lost. PT-25 (#103): focus — what the step lights up (a frame, a ring, an arrow), key — the key cap to press. PT-26 (#106): no spell step — the run starts knowing Raise.",
+ "seed": 7,
+ "garrison_mul": 0.7,
+ "lost": "Армия пала — так бывает. В настоящем походе это конец, но открытия между походами остаются. Пройдите урок ещё раз или начните поход.",
+ "steps": [
+  {
+   "wait": "click",
+   "text": "Это карта королевства. Ваша армия — слева, столица короля Бенедикта — справа. Цель похода: дойти до столицы и взять её.",
+   "focus": "army"
+  },
+  {
+   "wait": "click",
+   "text": "Каждый ход армия идёт по дороге в одну из областей правее. Назад пути нет — выбирайте дорогу с умом. Колесо или A/D листают карту.",
+   "focus": "targets"
+  },
+  {
+   "wait": "click",
+   "text": "Значки: бой, элита с генералом, событие, лавка, лагерь, склеп с новой нежитью, кузня, перевал с реликвией. Что есть что — в легенде внизу.",
+   "focus": "legend"
+  },
+  {
+   "wait": "click",
+   "text": "Число под значком — сколько там защитников, доступные цели светятся кольцом. Наведите — увидите их мощь против вашей.",
+   "focus": "status"
+  },
+  {
+   "wait": "battle",
+   "text": "Теперь в бой: щёлкните по ближайшему значку с мечами. Остальные места подождут.",
+   "focus": "battle_targets",
+   "key": "ЛКМ"
+  },
+  {
+   "wait": "won",
+   "text": "Бой как в первом уроке: строй, Пробел, молния и Поднятие — оно известно с начала похода. Победите — и посмотрим, что после боя.",
+   "focus": "battle"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+  "submissions": [
+    {
+      "board": "Стиль — раунд 2",
+      "selected": [
+        "horde-fair-top-bright"
+      ],
+      "reactions": {
+        "..\\..\\refs\\horde-fair-top-bright\\steam-bc6c9fa0.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-bright\\local-3a0d431b.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-bright\\local-3f3c6150.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-night\\local-834d6831.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-night\\local-4896111e.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-night\\local-bf65d4b7.jpg": "like",
+        "..\\..\\refs\\horde-fair-top-night\\local-49bb0fcc.jpg": "like"
+      },
+      "comments": {},
+      "comment": "",
+      "ts": "2026-11-29T19:01:56"
+    }
+  ],
+  "latest": {
+    "board": "Стиль — раунд 2",
+    "selected": [
+      "horde-fair-top-bright"
+    ],
+    "reactions": {
+      "..\\..\\refs\\horde-fair-top-bright\\steam-bc6c9fa0.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-bright\\local-3a0d431b.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-bright\\local-3f3c6150.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-night\\local-834d6831.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-night\\local-4896111e.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-night\\local-bf65d4b7.jpg": "like",
+      "..\\..\\refs\\horde-fair-top-night\\local-49bb0fcc.jpg": "like"
+    },
+    "comments": {},
+    "comment": "",
+    "ts": "2026-11-29T19:01:56"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "frame": [
+  24,
+  24
+ ],
+ "frames": 2,
+ "rows": {
+  "start": 0,
+  "battle": 1,
+  "elite": 2,
+  "event": 3,
+  "shop": 4,
+  "camp": 5,
+  "crypt": 6,
+  "forge": 7,
+  "treasure": 8,
+  "capital": 9
+ }
+}

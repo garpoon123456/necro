@@ -1,0 +1,10 @@
+{
+ "_doc": "PT-25 (the user: «по краям карты боя можно добавить реки, леса и т.д.»): every battle picks for the top and for the bottom edge one thing of its land (view/ground_edges.gd; \"\" — nothing, the two edges differ): river — a winding river with reeds, lily pads and a footbridge; copse — groups of broadleaf trees; hedge — a hedgerow with a gate and the farmers' strips beyond; orchard — rows of fruit trees behind a wattle fence; pond; ridge — a rocky ridge with pines; roofs — the town's houses; canal — a straight canal in stone banks. Only outside the arena (BattleSim.ARENA y 40..302), where nobody walks. shade — how much of the dusk vignette lies on them (0 — bright, 1 — as dark as the frame).",
+ "shade": 0.3,
+ "meadow": {"top": ["river", "copse", "hedge", "pond"], "bottom": ["copse", "river", "hedge", "orchard"]},
+ "field": {"top": ["hedge", "orchard", "river"], "bottom": ["river", "copse", "hedge"]},
+ "forest": {"top": ["copse", "river"], "bottom": ["river", "copse"]},
+ "hills": {"top": ["ridge", "copse"], "bottom": ["ridge", "river"]},
+ "ford": {"top": ["copse", "hedge"], "bottom": ["copse", "orchard"]},
+ "capital": {"top": ["roofs"], "bottom": ["canal", "roofs"]}
+}

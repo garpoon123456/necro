@@ -1,0 +1,29 @@
+{
+ "_doc": "Phase 7: teaching through play — a line at the moment it matters, each once per player (Settings.hints_seen), one at a time, until the player does it or closes it (PT-14: no timers). Order inside the battle: formation (before the start, PT-19; PT-27: placing by hand) → bolt → mana → card. PT-20: upgrade — on the hiring screen once gold pays an upgrade; Настройки → Подсказки turns them off (on again — all come back); «Обучение» in the menu is its own battle (content/tutorial/battle.json). PT-25: ritual — the row before a battle, once a bribe or «Запугать» is in reach (PT-26 #107: the soul rituals are gone). PT-29 (#127): split — before a battle, once the formation one is seen, till a block is split.",
+ "hints": {
+  "formation": {
+   "text": "Тащите отряды мышью — строй узнаётся по тому, как они встали. «Как советуют» — по разведке"
+  },
+  "split": {
+   "text": "Правый клик по отряду делит его надвое; отряд, брошенный на такой же, сливается с ним"
+  },
+  "bolt": {
+   "text": "ЛКМ по людям — молния некроманта. Перезаряжается пару секунд"
+  },
+  "mana": {
+   "text": "Мана копится сама. Хватает на заклинание — клавиша 1–6 и клик по полю"
+  },
+  "card": {
+   "text": "Пробел — пауза. На паузе или с Shift — карточка юнита под курсором · I — справочник"
+  },
+  "harvest": {
+   "text": "Павшие люди сами встали в вашу армию. Души тратятся на новых бойцов"
+  },
+  "map": {
+   "text": "Наведите на область — увидите, кто там и какова их мощь против вашей"
+  },
+  "ritual": {
+   "text": "Перед боем можно ослабить гарнизон: ряд под строем — подкуп за золото и «Запугать» призраками и банши. Действует на один бой"
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "_doc": "Gym army compositions for M01. A — a typical mid-act fight; B — stress test for performance.",
+ "A": {
+  "title": "Состав A: обычный бой (~130 на ~110)",
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 60,
+   "skeleton_archer": 30,
+   "zombie": 20,
+   "bone_rider": 10,
+   "bone_knight": 6,
+   "ghost": 4
+  },
+  "humans": {
+   "militia": 40,
+   "archer": 24,
+   "footman": 24,
+   "horseman": 10,
+   "knight": 8,
+   "priest": 4
+  }
+ },
+ "B": {
+  "title": "Состав B: нагрузка (~300 на ~260)",
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 150,
+   "skeleton_archer": 70,
+   "zombie": 40,
+   "bone_rider": 20,
+   "bone_knight": 12,
+   "ghost": 8
+  },
+  "humans": {
+   "militia": 100,
+   "archer": 60,
+   "footman": 50,
+   "horseman": 24,
+   "knight": 16,
+   "priest": 8
+  }
+ },
+ "C": {
+  "title": "Состав C: новая нежить (PT-20)",
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 40,
+   "skeleton_archer": 16,
+   "ghoul": 24,
+   "banshee": 6,
+   "abomination": 6,
+   "bone_mage": 10
+  },
+  "humans": {
+   "militia": 50,
+   "archer": 24,
+   "footman": 22,
+   "horseman": 10,
+   "knight": 6,
+   "priest": 4
+  }
+ },
+ "D": {
+  "title": "Состав D: орда костяных рыцарей (PT-21)",
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 20,
+   "skeleton_archer": 34,
+   "bone_knight": 31,
+   "ghoul": 2,
+   "zombie": 3
+  },
+  "humans": {
+   "militia": 100,
+   "archer": 53,
+   "footman": 41,
+   "horseman": 23,
+   "knight": 23,
+   "priest": 9
+  }
+ },
+ "E": {
+  "title": "Состав E: стража и банши (PT-31)",
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 40,
+   "skeleton_archer": 16,
+   "bone_knight": 10,
+   "banshee": 8,
+   "abomination": 4
+  },
+  "humans": {
+   "militia": 30,
+   "archer": 14,
+   "crossbowman": 12,
+   "footman": 10,
+   "halberdier": 14,
+   "horseman": 6,
+   "priest": 2
+  }
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "_doc": "PT-20 (decision #82): the tutorial battle from the main menu (scenes/tutorial.tscn). pace — sim steps a tick (the lesson is calmer than the game's 2); mana — at the start; spells — known; steps in order, each waits: click (LMB or Enter), formation (the placement changed: a block dragged or «Как советуют», PT-27 #115), start (Space), bolts (n lightning strikes), cast (spell cast once), pause (Space pauses, then goes on), win (the battle's end jumps on), done (a click — back to the menu). PT-25 (#103): focus — what the step lights up (a frame, a ring, an arrow), key — the key cap to press.",
+ "pace": 1,
+ "mana": 70,
+ "spells": [
+  "raise",
+  "shield"
+ ],
+ "army": {
+  "undead": {
+   "necromancer": 1,
+   "skeleton_warrior": 24,
+   "skeleton_archer": 8,
+   "zombie": 4
+  },
+  "humans": {
+   "militia": 28,
+   "archer": 8,
+   "footman": 4
+  }
+ },
+ "steps": [
+  {
+   "wait": "click",
+   "text": "Слева — ваша нежить, справа — люди короля. Некромант светится в тылу: падёт он — бой проигран. Бой начнётся позже — сначала строй.",
+   "focus": "necro"
+  },
+  {
+   "wait": "formation",
+   "text": "Это ваши отряды. Тащите отряд мышью; край отряда — шире или уже; уголок спереди — клин или полумесяц; правый клик делит отряд надвое. Или нажмите «Как советуют» внизу.",
+   "focus": "formations",
+   "key": "ЛКМ"
+  },
+  {
+   "wait": "start",
+   "text": "Строй узнаётся по расстановке: стена, клин, охват или каре — сила каждого подписана внизу. Пробел — начать бой.",
+   "key": "Пробел"
+  },
+  {
+   "wait": "bolts",
+   "n": 3,
+   "text": "Бой идёт сам. Ваше дело — молния: ЛКМ по людям. Ударьте три раза.",
+   "focus": "enemies",
+   "key": "ЛКМ"
+  },
+  {
+   "wait": "cast",
+   "spell": "raise",
+   "text": "Мана копится со временем (полоса над заклинаниями). Нажмите 1 и кликните по телам людей — встанут скелеты.",
+   "focus": "spell:raise",
+   "key": "1"
+  },
+  {
+   "wait": "cast",
+   "spell": "shield",
+   "text": "2 — Щит: кликните по своей нежити в гуще боя — три удара по каждому пропадут.",
+   "focus": "spell:shield",
+   "key": "2"
+  },
+  {
+   "wait": "pause",
+   "text": "Пробел — пауза. На паузе наведите на юнита — его карточка; I — справочник. Пробел ещё раз — бой дальше.",
+   "key": "Пробел"
+  },
+  {
+   "wait": "win",
+   "text": "Добейте людей! Когда храбрость кончается, они бегут — и бой выигран.",
+   "focus": "enemies"
+  },
+  {
+   "wait": "done",
+   "text": "Бой освоен! Дальше — второй урок: карта королевства, первый поход по ней и найм нежити за души."
+  }
+ ]
+}

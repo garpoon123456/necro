@@ -1,0 +1,193 @@
+{
+  "title": "Рукопись с маргиналиями",
+  "text": "Правило: всё нарисовано чернилами на пергаменте, без света и теней; магия и кровь — киноварь и золото. Настроение: средневековый абсурд на полях книги, где рыцари бьются с улитками. Форма: плоские фигурки в профиль, ряды войск как на гобелене, рамки-буквицы для интерфейса. Цвет: пергамент, коричневые чернила, киноварь, лазурь, золото.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "плоская графика",
+    "другой медиум"
+  ],
+  "items": [
+    {
+      "file": "steam-b8db3c63.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_cc5a4634d9528e4b9506bba58c05ea25897884c5.1920x1080.jpg?t=1793973322",
+      "page": "https://store.steampowered.com/app/957960/",
+      "title": "Inkulinati — screenshot 1",
+      "credit": "Yaza Games",
+      "license": "© Yaza Games — moodboard only",
+      "api": "steam",
+      "query": "Inkulinati",
+      "generated": false,
+      "note": "Инкулинати: поле боя прямо на странице книги, фигурки нарисованы чернилами, пергамент как фон",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "b8db3c637bbdcc9def52c71fba0858841d1d299c"
+    },
+    {
+      "file": "steam-2fa07a2d.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_81ef01a3da0a1e3926da437ddf9d54eb2c315606.1920x1080.jpg?t=1793973322",
+      "page": "https://store.steampowered.com/app/957960/",
+      "title": "Inkulinati — screenshot 2",
+      "credit": "Yaza Games",
+      "license": "© Yaza Games — moodboard only",
+      "api": "steam",
+      "query": "Inkulinati",
+      "generated": false,
+      "note": "армии из плоских фигурок в профиль на странице: ряды войск без перспективы",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "2fa07a2d5d491c51e44fb36b471801396c95f559"
+    },
+    {
+      "file": "steam-81f88032.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/957960/ss_eb73e0ff13f30575e6e7070a9ca398d184e344f2.1920x1080.jpg?t=1793973322",
+      "page": "https://store.steampowered.com/app/957960/",
+      "title": "Inkulinati — screenshot 3",
+      "credit": "Yaza Games",
+      "license": "© Yaza Games — moodboard only",
+      "api": "steam",
+      "query": "Inkulinati",
+      "generated": false,
+      "note": "рука-курсор и рамки-буквицы: интерфейс тоже часть книги",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "81f880328bb10eef721a195e02edacf4636ef83b"
+    },
+    {
+      "file": "steam-e9dd0d2a.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_115917c4fe73896ec794b7e8e1795db02f33a11b.1920x1080.jpg?t=1759874806",
+      "page": "https://store.steampowered.com/app/1205520/",
+      "title": "Pentiment — screenshot 1",
+      "credit": "Obsidian Entertainment",
+      "license": "© Obsidian Entertainment — moodboard only",
+      "api": "steam",
+      "query": "Pentiment",
+      "generated": false,
+      "note": "Pentiment: плоские фигуры с контуром, тонкие чернила, мягкие акварельные заливки",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "e9dd0d2a2067795db2d0b50308c7ca5288fa86c7"
+    },
+    {
+      "file": "steam-c9abbf0c.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/ss_845e68ea9b9eec0f09a838bd7fd6cdcc8537407b.1920x1080.jpg?t=1759874806",
+      "page": "https://store.steampowered.com/app/1205520/",
+      "title": "Pentiment — screenshot 2",
+      "credit": "Obsidian Entertainment",
+      "license": "© Obsidian Entertainment — moodboard only",
+      "api": "steam",
+      "query": "Pentiment",
+      "generated": false,
+      "note": "диалоги готическим шрифтом в пузырях на пергаменте: так подавать реплики и указы короля",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "c9abbf0c82630ff94fd7d390bcc4cda06c7da697"
+    },
+    {
+      "file": "wikimedia-14ffeeef.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bayeux_Tapestry_scene57_Harold_death.jpg/1280px-Bayeux_Tapestry_scene57_Harold_death.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
+      "title": "Bayeux Tapestry scene57 Harold death",
+      "credit": "Myrabella",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Bayeux Tapestry battle",
+      "generated": false,
+      "note": "Байё: битва как лента, кони и люди повторяются ритмом, кровь и стрелы — без единой тени",
+      "w": 1280,
+      "h": 1115,
+      "sha1": "14ffeeef96c4710aae2898e7a7080401aa9c4b6e"
+    },
+    {
+      "file": "wikimedia-61b130e1.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg/1280px-Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg",
+      "title": "Bayeux Tapestry scene51 Battle of Hastings Norman knights and archers",
+      "credit": "Myrabella",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Bayeux Tapestry battle",
+      "generated": false,
+      "note": "Байё: конница и лучники рядами в профиль — готовая схема расстановки армий",
+      "w": 1280,
+      "h": 464,
+      "sha1": "61b130e1a323b4e56cf84d0e1a5c88972f9f82b4"
+    },
+    {
+      "file": "wikimedia-e0960502.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/LuttrellPsalterFol202vGeoffLutrellMounted.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:LuttrellPsalterFol202vGeoffLutrellMounted.jpg",
+      "title": "LuttrellPsalterFol202vGeoffLutrellMounted",
+      "credit": "",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Luttrell Psalter",
+      "generated": false,
+      "note": "Латтреллская псалтырь: рыцарь на коне, плотные плоские заливки, золото и киноварь",
+      "w": 1031,
+      "h": 1556,
+      "sha1": "e096050261c9c8ff8e27899617586ba6ecc2b2a5"
+    },
+    {
+      "file": "wikimedia-b98afa86.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Grotesque_flutist%2C_French_illuminated_manuscript_illustration%2C_1408%2C_MS_Douce_144%2C_f.28v..jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Grotesque_flutist,_French_illuminated_manuscript_illustration,_1408,_MS_Douce_144,_f.28v..jpeg",
+      "title": "Grotesque flutist, French illuminated manuscript illustration, 1408, MS Douce 144, f.28v.",
+      "credit": "Zebo da Firenze?",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "drollery illuminated manuscript",
+      "generated": false,
+      "note": "дролери: гротескный уродец с флейтой на полях — источник тёмного юмора для нежити",
+      "w": 1152,
+      "h": 973,
+      "sha1": "b98afa867e56499153aac91a047dd1bd2282bde8"
+    },
+    {
+      "file": "wikimedia-3caa39df.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Book_of_Hours%2C_Initial_%22D%22_with_the_Annunciation_to_the_Shepherds%3B_marginal_drollery_of_a_dragon%2C_Walters_Manuscript_W.39%2C_fol._91r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Book_of_Hours,_Initial_%22D%22_with_the_Annunciation_to_the_Shepherds;_marginal_drollery_of_a_dragon,_Walters_Manuscript_W.39,_fol._91r.jpg",
+      "title": "Book of Hours, Initial \"D\" with the Annunciation to the Shepherds; marginal drollery of a dragon, Walters Manuscript W.39, fol. 91r",
+      "credit": "Walters Art Museum Illuminated Manuscripts",
+      "license": "CC0",
+      "api": "wikimedia",
+      "query": "drollery illuminated manuscript",
+      "generated": false,
+      "note": "Часослов: буквица и цветочные поля — рамка для экрана награды или события",
+      "w": 1086,
+      "h": 1800,
+      "sha1": "3caa39df4c12d79f75ab93a0d9aea2b904557b30"
+    }
+  ],
+  "pros": [
+    "тёмный юмор встроен в сам стиль",
+    "ни на кого в жанре не похоже",
+    "плоская графика дешёвая"
+  ],
+  "cons": [
+    "уходит от пиксель-арта из плана или нужна пиксельная версия рукописи",
+    "бой может выглядеть статично"
+  ],
+  "dropped": [
+    {
+      "file": "wikimedia-7525bbdc.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/DUR-04365D_face_%28FindID_923171-1036162%29.jpg/1280px-DUR-04365D_face_%28FindID_923171-1036162%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha1": "7525bbdcfa407980f70041fc7c4b22c65a32bf2f"
+    },
+    {
+      "file": "wikimedia-d71eb59e.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/DUR-04365D_%28FindID_923171-1036163%29.jpg/1280px-DUR-04365D_%28FindID_923171-1036163%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha1": "d71eb59e64548ffd072c338b757725030a8d5c25"
+    },
+    {
+      "file": "wikimedia-9e829766.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Medieval_sword_pommel_%28FindID_203445-159499%29.tif/lossy-page1-1280px-Medieval_sword_pommel_%28FindID_203445-159499%29.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha1": "9e8297662cb54a16200580435bbac30c8eee77c4"
+    },
+    {
+      "file": "wikimedia-251ce64c.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Medieval_sword_pommel_%28FindID_203445%29.jpg/1280px-Medieval_sword_pommel_%28FindID_203445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sha1": "251ce64cb6abb45721b83e740bf285971f455e01"
+    }
+  ]
+}

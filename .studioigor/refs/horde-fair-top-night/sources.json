@@ -1,0 +1,119 @@
+{
+  "title": "Б. Ярмарка сверху, ночью (смесь)",
+  "text": "Меняем свет: та же орда сверху, но ночь. Тёмный фон, люди с тёплыми факелами, заклинания и нежить светятся и подсвечивают соседей, огни отражаются в лужах. Сочность Ярмарки + свет из Kingdom.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "пиксель",
+    "вид сверху",
+    "ночь",
+    "свет"
+  ],
+  "items": [
+    {
+      "file": "local-834d6831.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-834d6831",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: тёмный фон и светящиеся эффекты, орда читается",
+      "w": 1360,
+      "h": 768,
+      "sha1": "834d68318c2d5e2c99976ce9ee6418933f3480e3"
+    },
+    {
+      "file": "local-bf65d4b7.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-bf65d4b7",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: огни отражаются в воде — свет факелов людей",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "bf65d4b7f232035667c3ff3a0c6519f08c7596cc"
+    },
+    {
+      "file": "local-49bb0fcc.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-49bb0fcc",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "магия светится и подсвечивает соседей — так светятся заклинания",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "49bb0fcc57877b3f94d4e013985b3107fa939632"
+    },
+    {
+      "file": "steam-8f37eaf0.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105670/ss_997cf165b7ef317148e5c0835c4c0a831f3473f0.1920x1080.jpg?t=1795083084",
+      "page": "https://store.steampowered.com/app/1105670/",
+      "title": "The Last Spell — screenshot 1",
+      "credit": "Ishtar Games",
+      "license": "© Ishtar Games — moodboard only",
+      "api": "steam",
+      "query": "The Last Spell",
+      "generated": false,
+      "note": "The Last Spell: ночной город, орда идёт из тьмы, тёплые огни домов — люди держат свет",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "8f37eaf0f70b74e7590b7389fc07df4be6855eda"
+    },
+    {
+      "file": "steam-b59ca0cf.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105670/ss_f9f2f753294fdbbbe637e8b3060fd3272ed13d37.1920x1080.jpg?t=1795083084",
+      "page": "https://store.steampowered.com/app/1105670/",
+      "title": "The Last Spell — screenshot 3",
+      "credit": "Ishtar Games",
+      "license": "© Ishtar Games — moodboard only",
+      "api": "steam",
+      "query": "The Last Spell",
+      "generated": false,
+      "note": "The Last Spell: ночная битва, вспышки магии поверх тёмной толпы",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "b59ca0cf7a7da0f0e3898db5284bc2c243e09132"
+    },
+    {
+      "file": "local-4896111e.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-4896111e",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "Necrosmith: сумеречное поле, кости павших лежат на земле, нежить светится голубым — трупы как часть пейзажа",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "4896111eded019dff53b1df986675d2ad76c1823"
+    }
+  ],
+  "pros": [
+    "собирает оба типа ваших лайков",
+    "бой читается светом: тёплые люди против зелёной нежити"
+  ],
+  "cons": [
+    "нужен 2D-свет",
+    "тёмная картинка требует контрастных силуэтов"
+  ],
+  "dropped": [
+    {
+      "file": "steam-7da8b9ea.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1105670/ss_9379ffc91f53bb564c96f78676ddd1f6044504f6.1920x1080.jpg?t=1795083084",
+      "sha1": "7da8b9ead1b293df8b87654b386a50a676c97f29"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[
+  {"t": 1.5, "key": "Down"},
+  {"t": 2.0, "key": "Enter"},
+  {"t": 3.0, "key": "Right"},
+  {"t": 3.5, "key": "Escape"},
+  {"t": 4.0, "click": [80, 186]},
+  {"t": 5.0, "key": "Escape"},
+  {"t": 5.5, "key": "Enter"},
+  {"t": 7.0, "key": "Space"},
+  {"t": 8.5, "key": "Escape"},
+  {"t": 9.5, "key": "Down"},
+  {"t": 10.0, "key": "Enter"},
+  {"t": 11.0, "key": "Escape"},
+  {"t": 11.5, "key": "Down"},
+  {"t": 12.0, "key": "Down"},
+  {"t": 12.5, "key": "Down"},
+  {"t": 13.0, "key": "Enter"},
+  {"t": 14.0, "key": "Enter"}
+]

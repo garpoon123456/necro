@@ -1,0 +1,96 @@
+{
+  "title": "А. Ярмарка сверху, ярко",
+  "text": "Меняем: свет и палитру не трогаем. Камера сверху на поле, как в Vampire Survivors; ровный яркий свет, насыщенные цвета, эффекты заклинаний громче юнитов. Орды — живая текстура, некромант выделен контуром.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "пиксель",
+    "вид сверху",
+    "ярко"
+  ],
+  "items": [
+    {
+      "file": "local-3f3c6150.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-3f3c6150",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+      "w": 1280,
+      "h": 800,
+      "sha1": "3f3c6150380a05e28ad4dd84da140a70b2f43fac"
+    },
+    {
+      "file": "local-2d419829.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-2d419829",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+      "w": 1280,
+      "h": 800,
+      "sha1": "2d419829c3a25cafee8bef3043582f05cc29ca7e"
+    },
+    {
+      "file": "local-3a0d431b.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-3a0d431b",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+      "w": 1280,
+      "h": 800,
+      "sha1": "3a0d431beb6e391c03258e030d65d89ab07cff78"
+    },
+    {
+      "file": "steam-dda0a05a.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_e457861ccc57d21b4ce6ee7a116bcfdab9b23cb9.1920x1080.jpg?t=1776764630",
+      "page": "https://store.steampowered.com/app/607050/",
+      "title": "Wargroove — screenshot 1",
+      "credit": "Chucklefish",
+      "license": "© Chucklefish — moodboard only",
+      "api": "steam",
+      "query": "Wargroove",
+      "generated": false,
+      "note": "Wargroove: крупный план удара с яркой вспышкой — так подавать удар элиты или заклинание",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "dda0a05ad2e2fba5d492771b536f476e2712e801"
+    },
+    {
+      "file": "steam-bc6c9fa0.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/607050/ss_1c6b19b677aa872e6f3a7c4451076d630ca273d8.1920x1080.jpg?t=1776764630",
+      "page": "https://store.steampowered.com/app/607050/",
+      "title": "Wargroove — screenshot 2",
+      "credit": "Chucklefish",
+      "license": "© Chucklefish — moodboard only",
+      "api": "steam",
+      "query": "Wargroove",
+      "generated": false,
+      "note": "Wargroove: поле сверху, отряды разных цветов читаются по силуэту и цвету команды",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "bc6c9fa0f003b568c2883d660aaeda083f642f30"
+    }
+  ],
+  "pros": [
+    "максимальная читаемость сотен юнитов",
+    "весело с первого кадра"
+  ],
+  "cons": [
+    "мрака почти нет",
+    "ближе всего к клону VS"
+  ]
+}

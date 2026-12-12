@@ -1,0 +1,53 @@
+{
+ "_doc": "Phase 7, PT-22 (#93): the game's music (Kevin MacLeod, incompetech.com, CC BY 4.0 — credited on the «Авторы» screen; PT-30: 7 more, downloaded with the user's leave). A place → its tracks: each time the place comes back the next one plays (battles take turns); each loops; volume_db evens the tracks out (the Music bus volume is the player's setting); fade — seconds of a crossfade between places.",
+ "fade": 1.5,
+ "tracks": {
+  "menu": {
+   "files": [
+    "res://assets/music/danse_macabre.mp3"
+   ],
+   "volume_db": -2.0
+  },
+  "map": {
+   "files": [
+    "res://assets/music/netherworld_shanty.mp3",
+    "res://assets/music/teller_of_the_tales.mp3",
+    "res://assets/music/myst_on_the_moor.mp3",
+    "res://assets/music/village_consort.mp3"
+   ],
+   "volume_db": -6.0
+  },
+  "battle": {
+   "files": [
+    "res://assets/music/five_armies.mp3",
+    "res://assets/music/prelude_and_action.mp3",
+    "res://assets/music/crusade.mp3",
+    "res://assets/music/heroic_age.mp3",
+    "res://assets/music/volatile_reaction.mp3",
+    "res://assets/music/curse_of_the_scarab.mp3"
+   ],
+   "volume_db": -7.0
+  },
+  "elite": {
+   "files": [
+    "res://assets/music/unholy_knight.mp3",
+    "res://assets/music/rites.mp3",
+    "res://assets/music/black_vortex.mp3"
+   ],
+   "volume_db": -6.0
+  },
+  "rest": {
+   "files": [
+    "res://assets/music/midnight_tale.mp3",
+    "res://assets/music/ossuary_5_rest.mp3"
+   ],
+   "volume_db": -6.0
+  },
+  "boss": {
+   "files": [
+    "res://assets/music/hall_of_the_mountain_king.mp3"
+   ],
+   "volume_db": -5.0
+  }
+ }
+}

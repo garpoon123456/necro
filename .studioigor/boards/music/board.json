@@ -1,0 +1,238 @@
+{
+ "title": "Музыка — Некромант",
+ "subtitle": "Четыре направления, в каждом треки для меню, карты, боя и короля. Под каждым кадром — плеер.",
+ "question": "Какое направление взять? Отметьте понравившиеся треки — можно собрать смесь из разных направлений",
+ "mode": "single",
+ "options": [
+  {
+   "id": "macabre",
+   "title": "А. Танец смерти (рекомендую)",
+   "text": "Тёмный оркестр с усмешкой: «Пляска смерти» Сен-Санса в меню, кривой весёлый марш на карте, тяжёлый оркестр в бою и «В пещере горного короля» Грига на короле. Звучит как злодей с чувством юмора. Все треки одного автора, Kevin MacLeod, поэтому звучат как одна игра.",
+   "tags": [
+    "оркестр",
+    "тёмный юмор",
+    "CC BY 4.0 — автор в титрах"
+   ],
+   "pros": [
+    "точнее всего попадает в тон Мортимера и канцелярии",
+    "Григ на боссе: бой нарастает вместе с музыкой",
+    "одна рука — цельный звук"
+   ],
+   "cons": [
+    "нужна строчка в титрах (Kevin MacLeod, CC BY 4.0)",
+    "классику многие узнают — может показаться знакомой",
+    "треки длинные, их надо резать в петли"
+   ],
+   "media": [
+    {
+     "src": "macabre_menu.png",
+     "caption": "Меню: «Danse Macabre» — Kevin MacLeod (по Сен-Сансу)",
+     "credit": "Kevin MacLeod (по Сен-Сансу)",
+     "license": "CC BY 4.0",
+     "source": "https://incompetech.com/music/royalty-free/music.html",
+     "audio": "../../refs/music-macabre/Danse%20Macabre.mp3",
+     "role": "Меню"
+    },
+    {
+     "src": "macabre_map.png",
+     "caption": "Карта: «Netherworld Shanty» — Kevin MacLeod",
+     "credit": "Kevin MacLeod",
+     "license": "CC BY 4.0",
+     "source": "https://incompetech.com/music/royalty-free/music.html",
+     "audio": "../../refs/music-macabre/Netherworld%20Shanty.mp3",
+     "role": "Карта"
+    },
+    {
+     "src": "macabre_battle.png",
+     "caption": "Бой: «Five Armies» — Kevin MacLeod",
+     "credit": "Kevin MacLeod",
+     "license": "CC BY 4.0",
+     "source": "https://incompetech.com/music/royalty-free/music.html",
+     "audio": "../../refs/music-macabre/Five%20Armies.mp3",
+     "role": "Бой"
+    },
+    {
+     "src": "macabre_boss.png",
+     "caption": "Король (босс): «Hall of the Mountain King» — Kevin MacLeod (по Григу)",
+     "credit": "Kevin MacLeod (по Григу)",
+     "license": "CC BY 4.0",
+     "source": "https://incompetech.com/music/royalty-free/music.html",
+     "audio": "../../refs/music-macabre/Hall%20of%20the%20Mountain%20King.mp3",
+     "role": "Король (босс)"
+    }
+   ]
+  },
+  {
+   "id": "epic",
+   "title": "Б. Мрачный эпос",
+   "text": "Серьёзное тёмное фэнтези: хор и скрипки на кладбище в меню, тревожный оркестр на карте, кинематографичный бой и хоровой «колосс» на короле. Без шуток в музыке, юмор только в текстах.",
+   "tags": [
+    "оркестр",
+    "хор",
+    "серьёзно",
+    "CC0 и CC BY 3.0"
+   ],
+   "pros": [
+    "самый «большой» и эпичный звук",
+    "король звучит как настоящий финальный босс"
+   ],
+   "cons": [
+    "разные авторы — звук немного разный",
+    "спорит с юмором игры",
+    "два трека требуют строчки в титрах"
+   ],
+   "media": [
+    {
+     "src": "epic_menu.png",
+     "caption": "Меню: «RPG - The Graveyard» — hitctrl",
+     "credit": "hitctrl",
+     "license": "CC BY 3.0",
+     "source": "https://opengameart.org/content/rpg-the-graveyard",
+     "audio": "../../refs/music-epic/RPG_-_The_Graveyard.ogg",
+     "role": "Меню"
+    },
+    {
+     "src": "epic_map.png",
+     "caption": "Карта: «Evil Awaits» — bosslevelaudio",
+     "credit": "bosslevelaudio",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/evil-awaits",
+     "audio": "../../refs/music-epic/evil_awaits.mp3",
+     "role": "Карта"
+    },
+    {
+     "src": "epic_battle.png",
+     "caption": "Бой: «Battle Theme A» — cynicmusic",
+     "credit": "cynicmusic",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/battle-theme-a",
+     "audio": "../../refs/music-epic/battleThemeA.mp3",
+     "role": "Бой"
+    },
+    {
+     "src": "epic_boss.png",
+     "caption": "Король (босс): «Blackmoor Colossus» — Matthew Pablo",
+     "credit": "Matthew Pablo",
+     "license": "CC BY 3.0",
+     "source": "https://opengameart.org/content/colossal-boss-battle-theme",
+     "audio": "../../refs/music-epic/Blackmoor%20Colossus.mp3",
+     "role": "Король (босс)"
+    }
+   ]
+  },
+  {
+   "id": "medieval",
+   "title": "В. Средневековье",
+   "text": "Лютня, флейта и барабаны: баллада барда в меню, светлая дорожная тема на карте, средневековая битва и оркестровое поле боя на короле. Королевство Светлодол звучит сытым и наивным — на этом фоне армия нежити смотрится смешнее.",
+   "tags": [
+    "лютня, флейта",
+    "светло",
+    "CC0 — без титров"
+   ],
+   "pros": [
+    "всё CC0, никаких условий",
+    "лёгкая, не утомляет за 30 минут акта",
+    "у карты и меню есть готовые петли"
+   ],
+   "cons": [
+    "музыка «за людей», а не за некроманта",
+    "в бою мягче остальных"
+   ],
+   "media": [
+    {
+     "src": "medieval_menu.png",
+     "caption": "Меню: «Medieval: The Bard's Tale» — RandomMind",
+     "credit": "RandomMind",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/medieval-the-bards-tale",
+     "audio": "../../refs/music-medieval/The_Bards_Tale.mp3",
+     "role": "Меню"
+    },
+    {
+     "src": "medieval_map.png",
+     "caption": "Карта: «Medieval: Exploration» — RandomMind",
+     "credit": "RandomMind",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/medieval-exploration",
+     "audio": "../../refs/music-medieval/Exploration_0.mp3",
+     "role": "Карта"
+    },
+    {
+     "src": "medieval_battle.png",
+     "caption": "Бой: «Medieval: Battle» — RandomMind",
+     "credit": "RandomMind",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/medieval-battle",
+     "audio": "../../refs/music-medieval/battle_8.mp3",
+     "role": "Бой"
+    },
+    {
+     "src": "medieval_boss.png",
+     "caption": "Король (босс): «Fantasy - Battlegrounds» — Doge",
+     "credit": "Doge",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/fantasy-battlegrounds",
+     "audio": "../../refs/music-medieval/battleground_remastered_0.mp3",
+     "role": "Король (босс)"
+    }
+   ]
+  },
+  {
+   "id": "chiptune",
+   "title": "Г. Ретро-чиптюн",
+   "text": "8-битный звук под пиксельную графику: один альбом, четыре трека — выбор уровня, два этапа и битва с боссом. Бодро и цельно.",
+   "tags": [
+    "8 бит",
+    "пиксель-арт",
+    "CC0 — без титров"
+   ],
+   "pros": [
+    "в одном стиле с пиксельными спрайтами",
+    "петли бесшовные, файлы маленькие",
+    "один автор — цельный звук"
+   ],
+   "cons": [
+    "звучит как платформер, а не как мрачная сказка",
+    "за 30 минут акта может приесться"
+   ],
+   "media": [
+    {
+     "src": "chiptune_menu.png",
+     "caption": "Меню: «4. Stage Select» — Juhani Junkala (SubspaceAudio)",
+     "credit": "Juhani Junkala (SubspaceAudio)",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/4-chiptunes-adventure",
+     "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%204.%20Stage%20Select.ogg",
+     "role": "Меню"
+    },
+    {
+     "src": "chiptune_map.png",
+     "caption": "Карта: «1. Stage 1» — Juhani Junkala (SubspaceAudio)",
+     "credit": "Juhani Junkala (SubspaceAudio)",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/4-chiptunes-adventure",
+     "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg",
+     "role": "Карта"
+    },
+    {
+     "src": "chiptune_battle.png",
+     "caption": "Бой: «2. Stage 2» — Juhani Junkala (SubspaceAudio)",
+     "credit": "Juhani Junkala (SubspaceAudio)",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/4-chiptunes-adventure",
+     "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%202.%20Stage%202.ogg",
+     "role": "Бой"
+    },
+    {
+     "src": "chiptune_boss.png",
+     "caption": "Король (босс): «3. Boss Fight» — Juhani Junkala (SubspaceAudio)",
+     "credit": "Juhani Junkala (SubspaceAudio)",
+     "license": "CC0",
+     "source": "https://opengameart.org/content/4-chiptunes-adventure",
+     "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%203.%20Boss%20Fight.ogg",
+     "role": "Король (босс)"
+    }
+   ]
+  }
+ ]
+}

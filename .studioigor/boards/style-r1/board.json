@@ -1,0 +1,323 @@
+{
+  "title": "Стиль — раунд 1",
+  "subtitle": "Некромант: 4 направления",
+  "question": "Какое направление ближе? Отметьте картинки «Нравится» / «Не то» и напишите, что взять",
+  "mode": "single",
+  "options": [
+    {
+      "id": "lamp-pixel",
+      "title": "Ламповый пиксель",
+      "text": "Правило: 16 цветов на всю игру, всё читается силуэтом. Настроение: уютная жуть старого экрана, свет ровный, без источников, мрачность задаёт палитра. Форма: коренастые спрайты 16x16 с тёмным контуром, карта — пергаментный свиток с иконками. Цвет: приглушённые землистые тона, акцент — болотно-зелёная магия некроманта.",
+      "palette": [
+        "#1a1c2c",
+        "#5d275d",
+        "#b13e53",
+        "#ef7d57",
+        "#ffcd75",
+        "#a7f070",
+        "#38b764",
+        "#257179",
+        "#29366f",
+        "#3b5dc9",
+        "#41a6f6",
+        "#73eff7",
+        "#f4f4f4",
+        "#94b0c2",
+        "#566c86",
+        "#333c57"
+      ],
+      "tags": [
+        "2D",
+        "пиксель",
+        "ограниченная палитра"
+      ],
+      "pros": [
+        "ближе всего к плану",
+        "дёшево и быстро рисовать",
+        "сотни мелких спрайтов читаются"
+      ],
+      "cons": [
+        "легко выглядеть как ещё одна инди-игра",
+        "мало эффекта на скриншоте"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\lamp-pixel\\steam-c59561a4.jpg",
+          "caption": "карта-петля на чёрном фоне: тайлы-иконки читаются при крошечном размере — так может выглядеть карта королевства",
+          "source": "https://store.steampowered.com/app/1282730/",
+          "credit": "Four Quarters",
+          "license": "© Four Quarters — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\lamp-pixel\\steam-4e943124.jpg",
+          "caption": "землисто-красный интерфейс с толстыми рамками: мрачно, но тепло, весь экран в одной палитре",
+          "source": "https://store.steampowered.com/app/1282730/",
+          "credit": "Four Quarters",
+          "license": "© Four Quarters — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\lamp-pixel\\steam-f5cae20b.jpg",
+          "caption": "окно боя поверх карты: маленькие фигурки слева и справа, полоски здоровья — близко к нашему экрану боя",
+          "source": "https://store.steampowered.com/app/1282730/",
+          "credit": "Four Quarters",
+          "license": "© Four Quarters — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\lamp-pixel\\steam-84c1fc21.jpg",
+          "caption": "чистый 16-цветный спрайт с тёмным контуром: силуэт героя читается мгновенно (палитру берём мрачнее)",
+          "source": "https://store.steampowered.com/app/250760/",
+          "credit": "Yacht Club Games",
+          "license": "© Yacht Club Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\lamp-pixel\\steam-88edbb41.jpg",
+          "caption": "тёмный фон и одно яркое тёплое пятно врага: так выделять элиту и босса",
+          "source": "https://store.steampowered.com/app/250760/",
+          "credit": "Yacht Club Games",
+          "license": "© Yacht Club Games — moodboard only",
+          "generated": false
+        }
+      ]
+    },
+    {
+      "id": "night-glow",
+      "title": "Ночь, где светится только нежить",
+      "text": "Правило: мир почти чёрный, люди несут тёплые факелы, а всё, что делает некромант, светится ядовито-зелёным. Настроение: ночная вылазка, жёсткий контраст тёплого и холодного, отражения на мокрой земле. Форма: силуэты на фоне неба, длинные горизонтали поля боя. Цвет: сине-чёрная основа, тёплый оранжевый у людей, зелёный только у нежити.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "пиксель",
+        "динамический свет",
+        "ночь"
+      ],
+      "pros": [
+        "узнаётся с одного кадра",
+        "бой читается цветом: оранжевые против зелёных"
+      ],
+      "cons": [
+        "нужен 2D-свет и пост-эффекты",
+        "тёмная картинка",
+        "юмору нужно пробиваться сквозь мрак"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\night-glow\\steam-27f943ef.jpg",
+          "caption": "ночная полоса горизонта, фигурки-силуэты и тёплые огни: длинная горизонталь как наше поле боя",
+          "source": "https://store.steampowered.com/app/701160/",
+          "credit": "Fury Studios, Coatsink",
+          "license": "© Fury Studios, Coatsink — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\night-glow\\steam-bf65d4b7.jpg",
+          "caption": "отражение огней в воде под линией земли: каждый источник света виден дважды",
+          "source": "https://store.steampowered.com/app/701160/",
+          "credit": "Fury Studios, Coatsink",
+          "license": "© Fury Studios, Coatsink — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\night-glow\\steam-49bb0fcc.jpg",
+          "caption": "магия светится поверх тёмной сцены и сама освещает соседей — так должны светиться заклинания некроманта",
+          "source": "https://store.steampowered.com/app/330020/",
+          "credit": "Dead Mage",
+          "license": "© Dead Mage — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\night-glow\\wikimedia-ed9a4a50.jpg",
+          "caption": "Жорж де Латур: единственная свеча, всё остальное тонет во тьме — так люди с факелами против ночи",
+          "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_049.jpg",
+          "credit": "Georges de La Tour",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\night-glow\\wikimedia-3994e83a.jpg",
+          "caption": "Латур: тёплый свет скользит по лицу и руке, резкая граница света и тени",
+          "source": "https://commons.wikimedia.org/wiki/File:Georges_de_La_Tour_022.jpg",
+          "credit": "Georges de La Tour",
+          "license": "Public domain",
+          "generated": false
+        }
+      ]
+    },
+    {
+      "id": "manuscript",
+      "title": "Рукопись с маргиналиями",
+      "text": "Правило: всё нарисовано чернилами на пергаменте, без света и теней; магия и кровь — киноварь и золото. Настроение: средневековый абсурд на полях книги, где рыцари бьются с улитками. Форма: плоские фигурки в профиль, ряды войск как на гобелене, рамки-буквицы для интерфейса. Цвет: пергамент, коричневые чернила, киноварь, лазурь, золото.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "плоская графика",
+        "другой медиум"
+      ],
+      "pros": [
+        "тёмный юмор встроен в сам стиль",
+        "ни на кого в жанре не похоже",
+        "плоская графика дешёвая"
+      ],
+      "cons": [
+        "уходит от пиксель-арта из плана или нужна пиксельная версия рукописи",
+        "бой может выглядеть статично"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\manuscript\\steam-b8db3c63.jpg",
+          "caption": "Инкулинати: поле боя прямо на странице книги, фигурки нарисованы чернилами, пергамент как фон",
+          "source": "https://store.steampowered.com/app/957960/",
+          "credit": "Yaza Games",
+          "license": "© Yaza Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\steam-2fa07a2d.jpg",
+          "caption": "армии из плоских фигурок в профиль на странице: ряды войск без перспективы",
+          "source": "https://store.steampowered.com/app/957960/",
+          "credit": "Yaza Games",
+          "license": "© Yaza Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\steam-81f88032.jpg",
+          "caption": "рука-курсор и рамки-буквицы: интерфейс тоже часть книги",
+          "source": "https://store.steampowered.com/app/957960/",
+          "credit": "Yaza Games",
+          "license": "© Yaza Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\steam-e9dd0d2a.jpg",
+          "caption": "Pentiment: плоские фигуры с контуром, тонкие чернила, мягкие акварельные заливки",
+          "source": "https://store.steampowered.com/app/1205520/",
+          "credit": "Obsidian Entertainment",
+          "license": "© Obsidian Entertainment — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\steam-c9abbf0c.jpg",
+          "caption": "диалоги готическим шрифтом в пузырях на пергаменте: так подавать реплики и указы короля",
+          "source": "https://store.steampowered.com/app/1205520/",
+          "credit": "Obsidian Entertainment",
+          "license": "© Obsidian Entertainment — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\wikimedia-14ffeeef.jpg",
+          "caption": "Байё: битва как лента, кони и люди повторяются ритмом, кровь и стрелы — без единой тени",
+          "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene57_Harold_death.jpg",
+          "credit": "Myrabella",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\wikimedia-61b130e1.jpg",
+          "caption": "Байё: конница и лучники рядами в профиль — готовая схема расстановки армий",
+          "source": "https://commons.wikimedia.org/wiki/File:Bayeux_Tapestry_scene51_Battle_of_Hastings_Norman_knights_and_archers.jpg",
+          "credit": "Myrabella",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\wikimedia-e0960502.jpg",
+          "caption": "Латтреллская псалтырь: рыцарь на коне, плотные плоские заливки, золото и киноварь",
+          "source": "https://commons.wikimedia.org/wiki/File:LuttrellPsalterFol202vGeoffLutrellMounted.jpg",
+          "credit": "",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\wikimedia-b98afa86.jpg",
+          "caption": "дролери: гротескный уродец с флейтой на полях — источник тёмного юмора для нежити",
+          "source": "https://commons.wikimedia.org/wiki/File:Grotesque_flutist,_French_illuminated_manuscript_illustration,_1408,_MS_Douce_144,_f.28v..jpeg",
+          "credit": "Zebo da Firenze?",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\manuscript\\wikimedia-3caa39df.jpg",
+          "caption": "Часослов: буквица и цветочные поля — рамка для экрана награды или события",
+          "source": "https://commons.wikimedia.org/wiki/File:Book_of_Hours,_Initial_%22D%22_with_the_Annunciation_to_the_Shepherds;_marginal_drollery_of_a_dragon,_Walters_Manuscript_W.39,_fol._91r.jpg",
+          "credit": "Walters Art Museum Illuminated Manuscripts",
+          "license": "CC0",
+          "generated": false
+        }
+      ]
+    },
+    {
+      "id": "horde-fair",
+      "title": "Ярмарка нечисти",
+      "text": "Правило: эффекты и цифры громче юнитов, каждый юнит — яркое пятно с контуром. Настроение: весёлая мясорубка, ровный яркий свет, всё мигает и разлетается. Форма: крошечные пузатые спрайты, крупные вспышки, взрывы костей. Цвет: насыщенный фиолетовый фон, кислотные эффекты, акцент — золото добычи.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "пиксель",
+        "сочность",
+        "орды"
+      ],
+      "pros": [
+        "сотни юнитов читаются",
+        "смешно и бодро",
+        "проверенный подход орд"
+      ],
+      "cons": [
+        "рискует выглядеть как клон Vampire Survivors",
+        "мрачной атмосферы почти нет"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\horde-fair\\steam-3f3c6150.jpg",
+          "caption": "сотни врагов-спрайтов на поле, игрок всё равно читается: орда как текстура",
+          "source": "https://store.steampowered.com/app/1794680/",
+          "credit": "poncle",
+          "license": "© poncle — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair\\steam-2d419829.jpg",
+          "caption": "густая толпа на мощёном полу, мелкие спрайты с контуром не сливаются с фоном",
+          "source": "https://store.steampowered.com/app/1794680/",
+          "credit": "poncle",
+          "license": "© poncle — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair\\steam-3a0d431b.jpg",
+          "caption": "эффекты оружия крупнее юнитов и закрывают пол-экрана: громкость важнее точности",
+          "source": "https://store.steampowered.com/app/1794680/",
+          "credit": "poncle",
+          "license": "© poncle — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair\\steam-834d6831.jpg",
+          "caption": "тёмный фон и светящиеся пули: минимум деталей, максимум читаемости орды",
+          "source": "https://store.steampowered.com/app/1966900/",
+          "credit": "flanne",
+          "license": "© flanne — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair\\wikimedia-06d8ac9c.jpg",
+          "caption": "День мёртвых: яркие весёлые черепа и бумажные гирлянды — смерть как праздник",
+          "source": "https://commons.wikimedia.org/wiki/File:Day_of_the_Dead_Coyoacan_2014_-_60.jpg",
+          "credit": "Cristina Zapata Pérez",
+          "license": "CC BY-SA 4.0",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair\\wikimedia-5262361e.jpg",
+          "caption": "пляшущие калаверы: скелеты с характером и позой, юмор через жест",
+          "source": "https://commons.wikimedia.org/wiki/File:Calaveras_bailando.jpg",
+          "credit": "FridaArriaga",
+          "license": "CC BY-SA 4.0",
+          "generated": false
+        }
+      ]
+    }
+  ]
+}

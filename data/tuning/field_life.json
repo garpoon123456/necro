@@ -1,0 +1,9 @@
+{
+ "_doc": "PT-24 (#99): life on the battlefield (view/field_life.gd) — the user: «поля сражений выглядят по прежнему пусто». Crows sit on the field, fly up when someone comes near (scare_r px), circle (circle_t seconds) and after land_after battle seconds come down to the dead (at most landers at a time), or leave; cloud shadows drift with the wind (px/s); smoke rises from burning farms on the top edge (columns, puffs each, rise px); land motes drift (leaves, pollen, chaff, dust, ash); fireflies at night. Only the look: nothing here touches the sim.",
+ "wind": [9.0, 2.0],
+ "crows": {"count": [8, 14], "scare_r": 40, "fly_speed": 85, "circle_r": [60, 140], "circle_t": [5, 12], "land_after": 10, "landers": 5},
+ "clouds": {"count": 3, "alpha": 0.2, "size": [170, 280]},
+ "smoke": {"columns": [1, 2], "puffs": 14, "rise": 80, "life": 5.0, "alpha": 0.5},
+ "motes": 70,
+ "fireflies": 18
+}

@@ -1,0 +1,128 @@
+{
+  "title": "В. Ярмарка сбоку, ночью",
+  "text": "Меняем камеру: поле боя — длинная полоса сбоку, нежить слева, люди справа, как в плане. Ночь, силуэты на фоне неба, отражения под линией земли, вспышки заклинаний поверх.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "пиксель",
+    "вид сбоку",
+    "ночь"
+  ],
+  "items": [
+    {
+      "file": "local-27f943ef.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-27f943ef",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: ночной горизонт, силуэты и тёплые огни",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "27f943efd8f27f12c62caff44f0537b0e0dea357"
+    },
+    {
+      "file": "local-bf65d4b7.jpg",
+      "url": "",
+      "page": "",
+      "title": "steam-bf65d4b7",
+      "credit": "",
+      "license": "",
+      "api": "local",
+      "query": "",
+      "generated": false,
+      "note": "лайк R1: ночной горизонт, силуэты и тёплые огни",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "bf65d4b7f232035667c3ff3a0c6519f08c7596cc"
+    },
+    {
+      "file": "steam-770720a3.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/ss_770720a3db9408ae7ae6625ba157bfb9195a3a68.1920x1080.jpg?t=1780479368",
+      "page": "https://store.steampowered.com/app/774361/",
+      "title": "Blasphemous — screenshot 1",
+      "credit": "The Game Kitchen",
+      "license": "© The Game Kitchen — moodboard only",
+      "api": "steam",
+      "query": "Blasphemous",
+      "generated": false,
+      "note": "Blasphemous: вид сбоку, тёмный пиксель, силуэты на фоне подсвеченного неба",
+      "w": 1920,
+      "h": 1041,
+      "sha1": "770720a3db9408ae7ae6625ba157bfb9195a3a68"
+    },
+    {
+      "file": "steam-273664ec.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/774361/ss_b74f57919e88283fac75389e76ead2fed73997e5.1920x1080.jpg?t=1780479368",
+      "page": "https://store.steampowered.com/app/774361/",
+      "title": "Blasphemous — screenshot 2",
+      "credit": "The Game Kitchen",
+      "license": "© The Game Kitchen — moodboard only",
+      "api": "steam",
+      "query": "Blasphemous",
+      "generated": false,
+      "note": "Blasphemous: глубокие тени и тёплые точечные огни в боковой сцене",
+      "w": 1920,
+      "h": 1080,
+      "sha1": "273664ec0f345ba8f133da9cda930155db03d0b2"
+    },
+    {
+      "file": "wikimedia-e693694a.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Danse_macabre_hrastovlje.JPG/1280px-Danse_macabre_hrastovlje.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Danse_macabre_hrastovlje.JPG",
+      "title": "Dance of Deathlabel QS:Lfr,\"Danse de la mort\"label QS:Lde,\"Der Totentanz\"label QS:Len,\"Dance of Death\"label QS:Leu,\"Herio dantza\"label QS:Lsl,\"Mrtvaški ples\"label QS:Les,\"Danza de la muerte\"",
+      "credit": "John of Kastav",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Danse Macabre fresco",
+      "generated": false,
+      "note": "Пляска смерти: мёртвые и живые идут шеренгой в профиль — наша армия сбоку как процессия",
+      "w": 1280,
+      "h": 175,
+      "sha1": "e693694ac7a77503943bfbe94e8e2886f5cb0098"
+    },
+    {
+      "file": "wikimedia-4bb810f4.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Dance_of_Death_%28replica_of_15th_century_fresco%3B_National_Gallery_of_Slovenia%29.jpg/1280px-Dance_of_Death_%28replica_of_15th_century_fresco%3B_National_Gallery_of_Slovenia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Dance_of_Death_(replica_of_15th_century_fresco;_National_Gallery_of_Slovenia).jpg",
+      "title": "Dance of Death",
+      "credit": "John of Kastav",
+      "license": "Public domain",
+      "api": "wikimedia",
+      "query": "Danse Macabre fresco",
+      "generated": false,
+      "note": "Пляска смерти: скелеты с весёлыми позами ведут людей — юмор через жест в боковом ряду",
+      "w": 1280,
+      "h": 178,
+      "sha1": "4bb810f467a1734ad058be40d86585e3f5742334"
+    }
+  ],
+  "pros": [
+    "точно совпадает с планом «слева нежить, справа люди»",
+    "очень кинематографично"
+  ],
+  "cons": [
+    "фланги и глубину строя видно хуже",
+    "сотни юнитов перекрывают друг друга"
+  ],
+  "dropped": [
+    {
+      "file": "steam-4896111e.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949190/ss_512003165de1987a798bf24d95209bad4088875d.1920x1080.jpg?t=1780557035",
+      "sha1": "4896111eded019dff53b1df986675d2ad76c1823"
+    },
+    {
+      "file": "steam-633b5de5.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949190/ss_44eddf9bb74e364f275eb7ddf28346a69093ff61.1920x1080.jpg?t=1780557035",
+      "sha1": "633b5de5e7c6a3087d0c4d2bd1716704784c429a"
+    },
+    {
+      "file": "steam-f0234398.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1949190/ss_d6ea0f256ce2ee4c2cae4668983088e701ab5ca4.1920x1080.jpg?t=1780557035",
+      "sha1": "f02343981e6146f5e070e11037f86ecf66171ac4"
+    }
+  ]
+}

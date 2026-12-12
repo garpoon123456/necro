@@ -1,0 +1,211 @@
+{
+  "title": "Стиль — раунд 2",
+  "subtitle": "Ярмарка нечисти: 3 варианта (свет и камера)",
+  "question": "Какой вариант ближе? Отметьте картинки и нажмите Send",
+  "mode": "single",
+  "options": [
+    {
+      "id": "horde-fair-top-bright",
+      "title": "А. Ярмарка сверху, ярко",
+      "text": "Меняем: свет и палитру не трогаем. Камера сверху на поле, как в Vampire Survivors; ровный яркий свет, насыщенные цвета, эффекты заклинаний громче юнитов. Орды — живая текстура, некромант выделен контуром.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "пиксель",
+        "вид сверху",
+        "ярко"
+      ],
+      "pros": [
+        "максимальная читаемость сотен юнитов",
+        "весело с первого кадра"
+      ],
+      "cons": [
+        "мрака почти нет",
+        "ближе всего к клону VS"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\horde-fair-top-bright\\local-3f3c6150.jpg",
+          "caption": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-bright\\local-2d419829.jpg",
+          "caption": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-bright\\local-3a0d431b.jpg",
+          "caption": "лайк R1: орда мелких спрайтов на поле, вид сверху",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-bright\\steam-dda0a05a.jpg",
+          "caption": "Wargroove: крупный план удара с яркой вспышкой — так подавать удар элиты или заклинание",
+          "source": "https://store.steampowered.com/app/607050/",
+          "credit": "Chucklefish",
+          "license": "© Chucklefish — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-bright\\steam-bc6c9fa0.jpg",
+          "caption": "Wargroove: поле сверху, отряды разных цветов читаются по силуэту и цвету команды",
+          "source": "https://store.steampowered.com/app/607050/",
+          "credit": "Chucklefish",
+          "license": "© Chucklefish — moodboard only",
+          "generated": false
+        }
+      ]
+    },
+    {
+      "id": "horde-fair-top-night",
+      "title": "Б. Ярмарка сверху, ночью (смесь)",
+      "text": "Меняем свет: та же орда сверху, но ночь. Тёмный фон, люди с тёплыми факелами, заклинания и нежить светятся и подсвечивают соседей, огни отражаются в лужах. Сочность Ярмарки + свет из Kingdom.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "пиксель",
+        "вид сверху",
+        "ночь",
+        "свет"
+      ],
+      "pros": [
+        "собирает оба типа ваших лайков",
+        "бой читается светом: тёплые люди против зелёной нежити"
+      ],
+      "cons": [
+        "нужен 2D-свет",
+        "тёмная картинка требует контрастных силуэтов"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\local-834d6831.jpg",
+          "caption": "лайк R1: тёмный фон и светящиеся эффекты, орда читается",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\local-bf65d4b7.jpg",
+          "caption": "лайк R1: огни отражаются в воде — свет факелов людей",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\local-49bb0fcc.jpg",
+          "caption": "магия светится и подсвечивает соседей — так светятся заклинания",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\steam-8f37eaf0.jpg",
+          "caption": "The Last Spell: ночной город, орда идёт из тьмы, тёплые огни домов — люди держат свет",
+          "source": "https://store.steampowered.com/app/1105670/",
+          "credit": "Ishtar Games",
+          "license": "© Ishtar Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\steam-b59ca0cf.jpg",
+          "caption": "The Last Spell: ночная битва, вспышки магии поверх тёмной толпы",
+          "source": "https://store.steampowered.com/app/1105670/",
+          "credit": "Ishtar Games",
+          "license": "© Ishtar Games — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-top-night\\local-4896111e.jpg",
+          "caption": "Necrosmith: сумеречное поле, кости павших лежат на земле, нежить светится голубым — трупы как часть пейзажа",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        }
+      ]
+    },
+    {
+      "id": "horde-fair-side-night",
+      "title": "В. Ярмарка сбоку, ночью",
+      "text": "Меняем камеру: поле боя — длинная полоса сбоку, нежить слева, люди справа, как в плане. Ночь, силуэты на фоне неба, отражения под линией земли, вспышки заклинаний поверх.",
+      "palette": [],
+      "tags": [
+        "2D",
+        "пиксель",
+        "вид сбоку",
+        "ночь"
+      ],
+      "pros": [
+        "точно совпадает с планом «слева нежить, справа люди»",
+        "очень кинематографично"
+      ],
+      "cons": [
+        "фланги и глубину строя видно хуже",
+        "сотни юнитов перекрывают друг друга"
+      ],
+      "media": [
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\local-27f943ef.jpg",
+          "caption": "лайк R1: ночной горизонт, силуэты и тёплые огни",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\local-bf65d4b7.jpg",
+          "caption": "лайк R1: ночной горизонт, силуэты и тёплые огни",
+          "source": "",
+          "credit": "",
+          "license": "",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\steam-770720a3.jpg",
+          "caption": "Blasphemous: вид сбоку, тёмный пиксель, силуэты на фоне подсвеченного неба",
+          "source": "https://store.steampowered.com/app/774361/",
+          "credit": "The Game Kitchen",
+          "license": "© The Game Kitchen — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\steam-273664ec.jpg",
+          "caption": "Blasphemous: глубокие тени и тёплые точечные огни в боковой сцене",
+          "source": "https://store.steampowered.com/app/774361/",
+          "credit": "The Game Kitchen",
+          "license": "© The Game Kitchen — moodboard only",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\wikimedia-e693694a.jpg",
+          "caption": "Пляска смерти: мёртвые и живые идут шеренгой в профиль — наша армия сбоку как процессия",
+          "source": "https://commons.wikimedia.org/wiki/File:Danse_macabre_hrastovlje.JPG",
+          "credit": "John of Kastav",
+          "license": "Public domain",
+          "generated": false
+        },
+        {
+          "src": "..\\..\\refs\\horde-fair-side-night\\wikimedia-4bb810f4.jpg",
+          "caption": "Пляска смерти: скелеты с весёлыми позами ведут людей — юмор через жест в боковом ряду",
+          "source": "https://commons.wikimedia.org/wiki/File:Dance_of_Death_(replica_of_15th_century_fresco;_National_Gallery_of_Slovenia).jpg",
+          "credit": "John of Kastav",
+          "license": "Public domain",
+          "generated": false
+        }
+      ]
+    }
+  ]
+}

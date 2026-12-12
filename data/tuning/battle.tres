@@ -1,0 +1,34 @@
+[gd_resource type="Resource" script_class="BattleTuning" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/tuning/battle_tuning.gd" id="1_tuning"]
+
+[resource]
+script = ExtResource("1_tuning")
+pace = 2
+speed_mul = 1.0
+damage_mul = 0.4
+hp_mul = 5.3
+separation = 0.8
+planted_push = 0.25
+melee_reach = 7.0
+archer_range = 110.0
+fear_per_death = 0.06
+fear_radius = 28.0
+fear_decay = 0.9
+terror_cap = 0.35
+shaken_time = 6.0
+general_courage = 2.0
+general_aura = 90.0
+rout_contagion = 0.04
+rout_speed_mul = 1.3
+collapse_share = 0.1
+charge_bonus = 2.0
+retarget_period = 0.5
+lateral = 2.0
+lane_keep = 0.3
+engage_r = 40.0
+undead_count_mul = 1.0
+human_count_mul = 1.0
+lightning_damage = 2.0
+lightning_radius = 10.0
+lightning_cooldown = 2.5

@@ -1,0 +1,11 @@
+{
+ "_doc": "PT-14: the land of a region sets the battlefield's look and the humans' formation (decision #60). formation: line — all in ranks, cavalry at the rear; wings — cavalry on both wings; ambush — `share` of the foot soldiers wait on the flanks close to the undead, the rest stand back by `back` px; heights — the archers on a hill at `hill` [x, y, r], the foot in front; ford — the humans behind a river (`water` [x, y, w, h]) crossed slowly (`slow` × speed) except at the ford (`ford` [x, y, w, h]); capital — the king's guard. hint — the line on the map card and before the battle.",
+ "terrains": {
+  "meadow": {"title": "луг", "formation": "line", "hint": "строй в линию"},
+  "field": {"title": "поле", "formation": "wings", "hint": "конница на крыльях"},
+  "forest": {"title": "лес", "formation": "ambush", "share": 0.4, "back": 40, "hint": "засада с флангов"},
+  "hills": {"title": "холмы", "formation": "heights", "hill": [478, 172, 46], "hint": "лучники на высоте"},
+  "ford": {"title": "брод", "formation": "ford", "water": [292, 40, 34, 262], "ford": [292, 158, 34, 46], "slow": 0.35, "back": 28, "hint": "оборона за рекой"},
+  "capital": {"title": "столица", "formation": "wings", "hint": "гвардия и король"}
+ }
+}

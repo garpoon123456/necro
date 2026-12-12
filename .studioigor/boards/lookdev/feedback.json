@@ -1,0 +1,38 @@
+{
+  "submissions": [
+    {
+      "board": "Лук-дев — «Сумеречная ярмарка» v1",
+      "selected": [
+        "lookdev-v1"
+      ],
+      "reactions": {
+        "../../captures/sprites/units_x6.png": "like",
+        "../../captures/lookdev/frame_000.png": "like",
+        "../../captures/lookdev/frame_002.png": "like",
+        "../../captures/lookdev/frame_004.png": "like"
+      },
+      "comments": {
+        "lookdev-v1": "Нужен более понятный шрифт и скелеты мало похожи на скелетов священники с золотым нимбом похожи на светящиеся столбики — переделаю\nкостяной всадник пока похож на ламу\n"
+      },
+      "comment": "",
+      "ts": "2026-11-29T19:50:30"
+    }
+  ],
+  "latest": {
+    "board": "Лук-дев — «Сумеречная ярмарка» v1",
+    "selected": [
+      "lookdev-v1"
+    ],
+    "reactions": {
+      "../../captures/sprites/units_x6.png": "like",
+      "../../captures/lookdev/frame_000.png": "like",
+      "../../captures/lookdev/frame_002.png": "like",
+      "../../captures/lookdev/frame_004.png": "like"
+    },
+    "comments": {
+      "lookdev-v1": "Нужен более понятный шрифт и скелеты мало похожи на скелетов священники с золотым нимбом похожи на светящиеся столбики — переделаю\nкостяной всадник пока похож на ламу\n"
+    },
+    "comment": "",
+    "ts": "2026-11-29T19:50:30"
+  }
+}

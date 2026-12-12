@@ -1,0 +1,24 @@
+{
+ "_doc": "PT-24 (#98), PT-26 (#107): the preparation row before an ordinary battle — the bribe (gold) and «Запугать» (free, ghosts and banshees). The soul rituals (moon, fog, curse, fury) were cut in PT-26: the game was getting too full.",
+ "bribe": {
+  "_doc": "PT-24 (#98, M19), PT-25 (#102: cheaper): before a battle (not an elite, not the capital) gold buys off `share` of each kind in `price` (gold a head); they leave before the fight — fewer to beat, fewer bodies to raise.",
+  "title": "Подкуп",
+  "share": 0.4,
+  "price": {
+   "militia": 2,
+   "archer": 3
+  }
+ },
+ "scare": {
+  "_doc": "PT-25 (#102): «Запугать» — free, before a battle (not an elite, not the capital): the army's ghosts and banshees haunt the camp at night and a share of `kinds` runs off before the fight; share = Σ per[type] × that type's count, at most max.",
+  "title": "Запугать",
+  "per": {
+   "ghost": 0.05,
+   "banshee": 0.1
+  },
+  "max": 0.5,
+  "kinds": [
+   "militia"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/gyms/act_gym.gd" id="1_act"]
+
+[node name="ActGym" type="Node2D"]
+script = ExtResource("1_act")
+abilities_on = true
+spells_on = true

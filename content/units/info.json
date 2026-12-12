@@ -1,0 +1,136 @@
+{
+ "_doc": "PT-12: what the player reads about a unit. names — shown names; roles — the role line; abilities — the ability's title and rule, {param} is filled from the ability's numbers in data/balance/units.json ({hp_pct} = hp × 100, {mul} as ×N).",
+ "names": {
+  "necromancer": "Некромант Мортимер",
+  "skeleton_warrior": "Скелет-воин",
+  "skeleton_archer": "Скелет-лучник",
+  "zombie": "Зомби",
+  "bone_rider": "Костяной всадник",
+  "bone_knight": "Костяной рыцарь",
+  "ghost": "Призрак",
+  "militia": "Ополченец",
+  "archer": "Лучник",
+  "crossbowman": "Арбалетчик",
+  "footman": "Пехотинец",
+  "halberdier": "Алебардщик",
+  "horseman": "Всадник",
+  "knight": "Рыцарь",
+  "priest": "Священник",
+  "king": "Король Бенедикт III",
+  "clerk": "Писарь",
+  "ghoul": "Гуль",
+  "banshee": "Банши",
+  "abomination": "Поганище",
+  "bone_mage": "Костяной маг",
+  "gen_paladin": "Сэр Гальвин",
+  "gen_inquisitor": "Инквизитор Мортель",
+  "gen_captain": "Капитан Рольф",
+  "gen_archer": "Лучница Ивета",
+  "gen_baron": "Барон Крюгер",
+  "gen_sister": "Сестра Агнесса"
+ },
+ "roles": {
+  "melee": "ближний бой",
+  "ranged": "стрелок",
+  "cavalry": "конница: обходит фланг, первый удар ×2",
+  "caster": "держится в тылу, бьёт издалека",
+  "support": "лечит раненых рядом, ободряет"
+ },
+ "abilities": {
+  "reassemble": {
+   "title": "Пересборка",
+   "text": "Падает — через {delay} с встаёт с {hp_pct}% здоровья. Раз за бой."
+  },
+  "volley": {
+   "title": "Залп",
+   "text": "Раз в {period} с выпускает ещё {extra} стрелы по врагам в дальности."
+  },
+  "bite": {
+   "title": "Укус",
+   "text": "Человек, убитый зомби, через {delay} с встаёт новым зомби."
+  },
+  "recharge": {
+   "title": "Натиск",
+   "text": "Раз в {period} с снова бьёт с разгона — первый удар ×2."
+  },
+  "roar": {
+   "title": "Рёв",
+   "text": "Раз в {period} с пугает людей в радиусе {radius} — те бегут охотнее."
+  },
+  "chill": {
+   "title": "Холод",
+   "text": "Раз в {period} с люди в радиусе {radius} бьют слабее: урон ×{mul} на {dur} с."
+  },
+  "crowd": {
+   "title": "Толпой",
+   "text": "Когда рядом {min}+ ополченцев, их урон ×{mul} на {dur} с."
+  },
+  "fire_arrow": {
+   "title": "Огненная стрела",
+   "text": "Раз в {period} с стрела бьёт ×{mul}."
+  },
+  "shields": {
+   "title": "Щиты",
+   "text": "В ближнем бою +{armor} брони на {dur} с."
+  },
+  "challenge": {
+   "title": "Вызов",
+   "text": "Раз в {period} с нежить рядом ({radius}) {dur} с бьётся только с ним."
+  },
+  "banish": {
+   "title": "Изгнание",
+   "text": "Раз в {period} с святой свет бьёт скелетов, всадников, призраков и магов рядом. Добитые им не пересобираются до конца боя."
+  },
+  "decree": {
+   "title": "Указ короля",
+   "text": "Раз в {period} с люди рядом забывают страх, их урон ×{mul} на {dur} с; подходит подкрепление."
+  },
+  "frenzy": {
+   "title": "Бешенство",
+   "text": "Убив человека, лечит {heal_pct}% здоровья и бьёт ×{mul} {dur} с."
+  },
+  "wail": {
+   "title": "Вопль",
+   "text": "Раз в {period} с кричит в цель: люди в радиусе {radius} пугаются и {dur} с не бьют."
+  },
+  "cleave": {
+   "title": "Размах",
+   "text": "Удар задевает ещё до {n} врагов рядом с целью ({share_pct}% урона)."
+  },
+  "firebomb": {
+   "title": "Могильный огонь",
+   "text": "Раз в {period} с взрыв по цели: всем в радиусе {radius} — урон {damage_total}."
+  },
+  "aura": {
+   "title": "Аура паладина",
+   "text": "Люди в радиусе {radius} получают +{armor} брони."
+  },
+  "warhorn": {
+   "title": "Боевой рог",
+   "text": "Раз в {period} с конница в радиусе {radius} снова бьёт с разгона."
+  },
+  "mass_heal": {
+   "title": "Молитва",
+   "text": "Раз в {period} с лечит людей в радиусе {radius} на {share_pct}% здоровья."
+  },
+  "pierce": {
+   "title": "Бронебой",
+   "text": "Тяжёлый болт пробивает броню: бьёт в полную силу."
+  }
+ },
+ "necromancer": "Если он падёт — забег окончен. Мана — из смертей на поле.",
+ "lightning": {
+  "title": "Молния (ЛКМ)",
+  "text": "Бьёт людей в радиусе {radius}: {damage} урона. Перезарядка {cooldown} с. Бесплатно."
+ },
+ "spells": {
+  "raise": "Тела людей в круге {radius} встают до конца боя ({unit_name}), до {max} за раз.",
+  "shield": "Нежить в круге {radius} на {duration} с: щит поглощает до {hits} ударов по каждому.",
+  "miasma": "Облако радиусом {radius} на {duration} с: людям внутри {dps_total} урона в секунду.",
+  "corpse_blast": "До {max} тел людей в круге {radius} взрываются: живым в {blast} от тела — {damage_total} урона. Тела сгорают.",
+  "terror": "Люди в круге {radius} получают {fear} страха: ополченцы (храбрость 7) бегут, рыцари (12) ещё держатся.",
+  "rage": "Нежить в круге {radius} на {duration} с бьёт в {mul} раза сильнее.",
+  "grasp": "Руки из земли {duration} с держат людей в круге {radius} и ранят на {damage_total}.",
+  "drain": "Люди в круге {radius} теряют {damage_total} здоровья, нежить в нём лечится на {heal_total}."
+ }
+}

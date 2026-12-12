@@ -1,0 +1,31 @@
+{
+ "_doc": "PT-24 (#99): the lesson of hiring (after content/tutorial/map.json, on the screen after the battle). Steps wait: click, hire (a unit bought on that screen), map (the screen closed, the map again), done (a click — back to the menu). PT-25 (#103): focus — what the step lights up (a frame, a ring, an arrow), key — the key cap to press.",
+ "steps": [
+  {
+   "wait": "click",
+   "text": "После победы ваши павшие встают снова, а тела людей дают души — счёт справа вверху. Души — плата за новых бойцов.",
+   "focus": "souls"
+  },
+  {
+   "wait": "hire",
+   "text": "Наймите бойца: ЛКМ по строке нежити — +1, ПКМ — вернуть. Армия не больше лимита: «Армия N / лимит».",
+   "focus": "rows",
+   "key": "ЛКМ"
+  },
+  {
+   "wait": "click",
+   "text": "За каждую победу — [одна награда из трёх]: места в армии, мана, заклинание (новое или улучшение старого), сам некромант или улучшение вида. Улучшения за золото — в кузне на карте, новые виды нежити — в склепах и лагере.",
+   "focus": "army_line"
+  },
+  {
+   "wait": "map",
+   "text": "Нажмите «Дальше» — армия вернётся на карту.",
+   "focus": "next",
+   "key": "Enter"
+  },
+  {
+   "wait": "done",
+   "text": "Урок пройден! Перед боем пригодятся ритуалы за души и подкуп за золото, на элитах — вызов генерала. Удачного похода."
+  }
+ ]
+}

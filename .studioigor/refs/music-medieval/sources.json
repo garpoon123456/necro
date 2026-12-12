@@ -1,0 +1,38 @@
+[
+ {
+  "file": "The_Bards_Tale.mp3",
+  "role": "menu",
+  "title": "Medieval: The Bard's Tale",
+  "author": "RandomMind",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/The_Bards_Tale.mp3",
+  "page": "https://opengameart.org/content/medieval-the-bards-tale"
+ },
+ {
+  "file": "Exploration_0.mp3",
+  "role": "map",
+  "title": "Medieval: Exploration",
+  "author": "RandomMind",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/Exploration_0.mp3",
+  "page": "https://opengameart.org/content/medieval-exploration"
+ },
+ {
+  "file": "battle_8.mp3",
+  "role": "battle",
+  "title": "Medieval: Battle",
+  "author": "RandomMind",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/battle_8.mp3",
+  "page": "https://opengameart.org/content/medieval-battle"
+ },
+ {
+  "file": "battleground_remastered_0.mp3",
+  "role": "boss",
+  "title": "Fantasy - Battlegrounds",
+  "author": "Doge",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/battleground_remastered_0.mp3",
+  "page": "https://opengameart.org/content/fantasy-battlegrounds"
+ }
+]

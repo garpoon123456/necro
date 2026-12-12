@@ -1,0 +1,5 @@
+[
+  {"t": 0.5, "action": "ui_right", "hold": 1.5},
+  {"t": 2.2, "action": "ui_down", "hold": 1.0},
+  {"t": 3.4, "action": "ui_left", "hold": 1.2}
+]

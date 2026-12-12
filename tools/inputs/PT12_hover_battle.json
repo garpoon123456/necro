@@ -1,0 +1,6 @@
+[
+  {"t": 0.5, "key": "Space"},
+  {"t": 1.2, "move": [415, 174], "pressed": true},
+  {"t": 2.6, "move": [320, 335], "pressed": true},
+  {"t": 4.0, "move": [52, 332], "pressed": true}
+]

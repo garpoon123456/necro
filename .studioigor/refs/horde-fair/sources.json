@@ -1,0 +1,119 @@
+{
+  "title": "Ярмарка нечисти",
+  "text": "Правило: эффекты и цифры громче юнитов, каждый юнит — яркое пятно с контуром. Настроение: весёлая мясорубка, ровный яркий свет, всё мигает и разлетается. Форма: крошечные пузатые спрайты, крупные вспышки, взрывы костей. Цвет: насыщенный фиолетовый фон, кислотные эффекты, акцент — золото добычи.",
+  "palette": [],
+  "tags": [
+    "2D",
+    "пиксель",
+    "сочность",
+    "орды"
+  ],
+  "items": [
+    {
+      "file": "steam-3f3c6150.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6c55afe36be2a7784bf18cb9b3218321ae2d10e5.1920x1080.jpg?t=1794307910",
+      "page": "https://store.steampowered.com/app/1794680/",
+      "title": "Vampire Survivors — screenshot 1",
+      "credit": "poncle",
+      "license": "© poncle — moodboard only",
+      "api": "steam",
+      "query": "Vampire Survivors",
+      "generated": false,
+      "note": "сотни врагов-спрайтов на поле, игрок всё равно читается: орда как текстура",
+      "w": 1280,
+      "h": 800,
+      "sha1": "3f3c6150380a05e28ad4dd84da140a70b2f43fac"
+    },
+    {
+      "file": "steam-2d419829.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_6105ad3d6af52593c31d915bf39e91512611ea8e.1920x1080.jpg?t=1794307910",
+      "page": "https://store.steampowered.com/app/1794680/",
+      "title": "Vampire Survivors — screenshot 2",
+      "credit": "poncle",
+      "license": "© poncle — moodboard only",
+      "api": "steam",
+      "query": "Vampire Survivors",
+      "generated": false,
+      "note": "густая толпа на мощёном полу, мелкие спрайты с контуром не сливаются с фоном",
+      "w": 1280,
+      "h": 800,
+      "sha1": "2d419829c3a25cafee8bef3043582f05cc29ca7e"
+    },
+    {
+      "file": "steam-3a0d431b.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/ss_054159adc52856d066d48bda02866da524c43439.1920x1080.jpg?t=1794307910",
+      "page": "https://store.steampowered.com/app/1794680/",
+      "title": "Vampire Survivors — screenshot 3",
+      "credit": "poncle",
+      "license": "© poncle — moodboard only",
+      "api": "steam",
+      "query": "Vampire Survivors",
+      "generated": false,
+      "note": "эффекты оружия крупнее юнитов и закрывают пол-экрана: громкость важнее точности",
+      "w": 1280,
+      "h": 800,
+      "sha1": "3a0d431beb6e391c03258e030d65d89ab07cff78"
+    },
+    {
+      "file": "steam-834d6831.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966900/ss_0ee0797519f432d01614ff20027ccbf4568255b7.1920x1080.jpg?t=1785102761",
+      "page": "https://store.steampowered.com/app/1966900/",
+      "title": "20 Minutes Till Dawn — screenshot 1",
+      "credit": "flanne",
+      "license": "© flanne — moodboard only",
+      "api": "steam",
+      "query": "20 Minutes Till Dawn",
+      "generated": false,
+      "note": "тёмный фон и светящиеся пули: минимум деталей, максимум читаемости орды",
+      "w": 1360,
+      "h": 768,
+      "sha1": "834d68318c2d5e2c99976ce9ee6418933f3480e3"
+    },
+    {
+      "file": "wikimedia-06d8ac9c.jpg",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Day_of_the_Dead_Coyoacan_2014_-_60.jpg/1280px-Day_of_the_Dead_Coyoacan_2014_-_60.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "page": "https://commons.wikimedia.org/wiki/File:Day_of_the_Dead_Coyoacan_2014_-_60.jpg",
+      "title": "Day of the Dead Coyoacan 2014 - 60",
+      "credit": "Cristina Zapata Pérez",
+      "license": "CC BY-SA 4.0",
+      "api": "wikimedia",
+      "query": "Day of the Dead calaveras decoration",
+      "generated": false,
+      "note": "День мёртвых: яркие весёлые черепа и бумажные гирлянды — смерть как праздник",
+      "w": 1280,
+      "h": 1714,
+      "sha1": "06d8ac9c62ae6267bf0d336bfc0cfb038550598d"
+    },
+    {
+      "file": "wikimedia-5262361e.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Calaveras_bailando.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "page": "https://commons.wikimedia.org/wiki/File:Calaveras_bailando.jpg",
+      "title": "Calaveras bailando",
+      "credit": "FridaArriaga",
+      "license": "CC BY-SA 4.0",
+      "api": "wikimedia",
+      "query": "Day of the Dead calaveras decoration",
+      "generated": false,
+      "note": "пляшущие калаверы: скелеты с характером и позой, юмор через жест",
+      "w": 1280,
+      "h": 719,
+      "sha1": "5262361ea86b48978ad5bf92d6e5248a5c9bacf2"
+    }
+  ],
+  "pros": [
+    "сотни юнитов читаются",
+    "смешно и бодро",
+    "проверенный подход орд"
+  ],
+  "cons": [
+    "рискует выглядеть как клон Vampire Survivors",
+    "мрачной атмосферы почти нет"
+  ],
+  "dropped": [
+    {
+      "file": "steam-43794097.jpg",
+      "url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966900/ss_e7709844afbd28c7596f832e396e9af59cb7577b.1920x1080.jpg?t=1785102761",
+      "sha1": "437940972448bb82e48d414f835eee67659c1e5f"
+    }
+  ]
+}

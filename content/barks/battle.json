@@ -1,0 +1,10 @@
+{
+  "_doc": "M09 battle barks: a line over the speaker when something happens. Key = the trigger (an M16 ability id, or cast / lightning / start for the necromancer). chance — how often the trigger speaks, gap — seconds before the same trigger may speak again, color — bone | glow | gold.",
+  "banish": {"chance": 0.6, "gap": 5.0, "color": "gold", "lines": ["Свет прощает всех! Кроме тебя.", "Изыди, кость!", "Во имя пожертвований!", "Покайся! Ой, поздно.", "Отпеваю по прейскуранту!"]},
+  "decree": {"chance": 1.0, "gap": 0.0, "color": "gold", "lines": ["Указ номер сто! Стоять!", "Направляем вам подкрепление!", "Отступление не согласовано!", "По высочайшему повелению!"]},
+  "challenge": {"chance": 0.35, "gap": 6.0, "color": "bone", "lines": ["Выходи, мешок костей!", "За короля и пенсию!", "Один на один!"]},
+  "roar": {"chance": 0.3, "gap": 8.0, "color": "glow", "lines": ["ГРРАХ!", "Склонитесь!"]},
+  "cast": {"chance": 0.7, "gap": 6.0, "color": "glow", "lines": ["Встаньте. Это не просьба.", "Бумаги оформим потом.", "Тише, мёртвые работают.", "Это не магия, это логистика.", "Вперёд, мои безлицензионные!"]},
+  "lightning": {"chance": 0.12, "gap": 10.0, "color": "glow", "lines": ["Распишитесь.", "Печать!", "Следующий!", "Отказано."]},
+  "start": {"chance": 1.0, "gap": 0.0, "color": "glow", "lines": ["Приступим. Без бюрократии.", "Вперёд. Лицензии потом.", "Похоронная команда, к бою.", "Сегодня работаем сверхурочно."]}
+}

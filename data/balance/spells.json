@@ -1,0 +1,83 @@
+{
+ "_doc": "M03 necromancer spells. PT-28 (#123): mana fills by itself — `start` at the battle's start, +`regen` a second of the battle's clock (the one the player sees: sim time / pace), up to `max`; deaths give none (killing for mana snowballed). PT-29: start 30→20, regen 3→2 (battles ended with 50–97 mana unspent). Damage is in base-HP units, multiplied by hp_mul like health. PT-20 (#78): corpse_blast — up to `max` human bodies in the circle burst: every living human within `blast` of one takes `damage`; the bodies are gone (no raising them, no souls). terror — the living humans in the circle take `fear` (courage: militia 7, knights 12). PT-22 (#91): Raise is no longer the one way — max 6, mana 45; the others stronger (shield 28, miasma 0.8, blast 3.0, terror 7 fear for 30). PT-30 (#134): the shield takes up to `hits` hits on each (3; it was one — «looks very weak»), mana 20. PT-34 (the user): three more — rage: the undead in the circle hit `mul` × harder for `duration`; grasp: the humans in the circle stand held for `duration` and take `damage`; drain: the humans in the circle take `damage`, the undead in it heal `heal` (base-HP units, × hp_mul). The necromancer has six slots (NecroSpells.SLOTS).",
+ "mana": {
+  "start": 20,
+  "max": 100,
+  "regen": 2.0
+ },
+ "spells": {
+  "raise": {
+   "key": 1,
+   "title": "Поднятие",
+   "cost": 45,
+   "cooldown": 15.0,
+   "radius": 24,
+   "max": 6,
+   "unit": "skeleton_warrior"
+  },
+  "shield": {
+   "key": 2,
+   "title": "Щит",
+   "cost": 20,
+   "cooldown": 10.0,
+   "radius": 28,
+   "duration": 8.0,
+   "hits": 3
+  },
+  "miasma": {
+   "key": 3,
+   "title": "Миазмы",
+   "cost": 30,
+   "cooldown": 12.0,
+   "radius": 26,
+   "duration": 6.0,
+   "dps": 0.8,
+   "tick": 0.5
+  },
+  "corpse_blast": {
+   "key": 4,
+   "title": "Взрыв трупов",
+   "cost": 30,
+   "cooldown": 12.0,
+   "radius": 30,
+   "max": 10,
+   "blast": 14,
+   "damage": 3.0
+  },
+  "terror": {
+   "key": 5,
+   "title": "Ужас",
+   "cost": 30,
+   "cooldown": 16.0,
+   "radius": 36,
+   "fear": 7.0
+  },
+  "rage": {
+   "key": 6,
+   "title": "Ярость",
+   "cost": 25,
+   "cooldown": 14.0,
+   "radius": 30,
+   "duration": 10.0,
+   "mul": 1.5
+  },
+  "grasp": {
+   "key": 7,
+   "title": "Хватка",
+   "cost": 25,
+   "cooldown": 14.0,
+   "radius": 26,
+   "duration": 6.0,
+   "damage": 1.0
+  },
+  "drain": {
+   "key": 8,
+   "title": "Иссушение",
+   "cost": 30,
+   "cooldown": 12.0,
+   "radius": 26,
+   "damage": 2.0,
+   "heal": 2.0
+  }
+ }
+}

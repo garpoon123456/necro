@@ -1,0 +1,47 @@
+[
+ {
+  "file": "RPG_-_The_Graveyard.ogg",
+  "role": "menu",
+  "title": "RPG - The Graveyard",
+  "author": "hitctrl",
+  "license": "CC BY 3.0",
+  "url": "https://opengameart.org/sites/default/files/RPG_-_The_Graveyard.ogg",
+  "page": "https://opengameart.org/content/rpg-the-graveyard"
+ },
+ {
+  "file": "evil_awaits.mp3",
+  "role": "map",
+  "title": "Evil Awaits",
+  "author": "bosslevelaudio",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/evil_awaits.mp3",
+  "page": "https://opengameart.org/content/evil-awaits"
+ },
+ {
+  "file": "battleThemeA.mp3",
+  "role": "battle",
+  "title": "Battle Theme A",
+  "author": "cynicmusic",
+  "license": "CC0",
+  "url": "https://opengameart.org/sites/default/files/battleThemeA.mp3",
+  "page": "https://opengameart.org/content/battle-theme-a"
+ },
+ {
+  "file": "Blackmoor Colossus (No Vocals).mp3",
+  "role": "boss",
+  "title": "Blackmoor Colossus (No Vocals)",
+  "author": "Matthew Pablo",
+  "license": "CC BY 3.0",
+  "url": "https://opengameart.org/sites/default/files/Colossal%20Boss%20Battle%20Theme_0.zip",
+  "page": "https://opengameart.org/content/colossal-boss-battle-theme"
+ },
+ {
+  "file": "Blackmoor Colossus.mp3",
+  "role": "boss",
+  "title": "Blackmoor Colossus",
+  "author": "Matthew Pablo",
+  "license": "CC BY 3.0",
+  "url": "https://opengameart.org/sites/default/files/Colossal%20Boss%20Battle%20Theme_0.zip",
+  "page": "https://opengameart.org/content/colossal-boss-battle-theme"
+ }
+]

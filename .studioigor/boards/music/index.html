@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" style="color-scheme:dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Музыка — Некромант</title>
+<style>
+:root{--bg:#111214;--panel:#1a1b1f;--line:#2a2c31;--fg:#e9e9ea;--dim:#9a9ba0;--acc:#e8a33d;--ok:#57c48a;--bad:#ec6a5e;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding-bottom:7rem}
+header{padding:2rem 1.25rem 1rem;max-width:88rem;margin:0 auto}
+h1{margin:0 0 .3rem;font-size:1.7rem;letter-spacing:-.01em}
+.sub{color:var(--dim);margin:0 0 .6rem}
+.q{font-size:1.1rem;margin:.6rem 0 0;font-weight:600}
+main{max-width:88rem;margin:0 auto;padding:0 1.25rem}
+.opt{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.1rem 1.2rem;margin:0 0 1.2rem;transition:border-color .15s}
+.opt.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.ohd{display:flex;gap:.8rem;align-items:flex-start;flex-wrap:wrap}
+.ohd h2{margin:0;font-size:1.25rem;flex:1 1 20rem}
+.pick{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:999px;padding:.4rem 1rem;font:inherit;cursor:pointer}
+.opt.sel .pick{background:var(--acc);border-color:var(--acc);color:#111}
+.tags{margin:.35rem 0 0}.tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:0 .55rem;margin:0 .3rem .3rem 0;font-size:.8rem;color:var(--dim)}
+.text{margin:.6rem 0 .2rem;white-space:pre-wrap;max-width:60rem}
+.pal{display:flex;gap:.35rem;margin:.6rem 0 1.7rem;flex-wrap:wrap}
+.sw{width:3.2rem;height:2.2rem;border-radius:6px;position:relative;border:1px solid var(--line)}
+.sw span{position:absolute;bottom:-1.25rem;left:0;font-size:.68rem;color:var(--dim);font-family:ui-monospace,Menlo,monospace}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:.6rem 0;max-width:60rem}
+.pc ul{margin:.2rem 0;padding-left:1.1rem}.pc h4{margin:0;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));gap:.6rem;margin-top:.8rem}
+.m{position:relative;border-radius:10px;overflow:hidden;background:#000;border:2px solid transparent;aspect-ratio:16/10}
+.m.like{border-color:var(--ok)}.m.dislike{border-color:var(--bad);opacity:.55}
+.m img,.m video{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in}
+.m .bar{position:absolute;left:0;right:0;bottom:0;display:flex;gap:.3rem;padding:.35rem;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.m .bar button{flex:0 0 auto;border:0;border-radius:6px;padding:.2rem .55rem;font:600 .78rem/1.4 inherit;cursor:pointer;background:rgba(255,255,255,.14);color:#fff}
+.m.like .b-like{background:var(--ok);color:#06140c}.m.dislike .b-dis{background:var(--bad);color:#1a0503}
+.m .cap{flex:1;color:#ddd;font-size:.75rem;align-self:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gen{position:absolute;top:.4rem;left:.4rem;background:rgba(0,0,0,.7);color:#fff;font-size:.7rem;padding:.05rem .45rem;border-radius:4px}
+textarea{width:100%;min-height:3.2rem;margin-top:.8rem;background:transparent;color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font:inherit;resize:vertical}
+footer{position:fixed;left:0;right:0;bottom:0;background:var(--panel);border-top:1px solid var(--line);padding:.7rem 1.25rem}
+.fin{max-width:88rem;margin:0 auto;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap}
+.fin textarea{margin:0;flex:1 1 20rem;min-height:2.6rem}
+.send{background:var(--acc);color:#111;border:0;border-radius:10px;padding:.7rem 1.4rem;font:700 1rem inherit;cursor:pointer}
+.stat{color:var(--dim);font-size:.85rem}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;flex-direction:column;z-index:10;padding:1rem}
+#lb.on{display:flex}#lb img,#lb video{max-width:96vw;max-height:84vh;object-fit:contain}
+#lb .meta{color:#ccc;font-size:.85rem;margin-top:.6rem;text-align:center;max-width:70rem}
+#lb a{color:var(--acc)}
+#ov{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:11;padding:1rem}
+#ov.on{display:flex}#ov .box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.4rem;max-width:44rem;width:100%}
+#ov textarea{min-height:12rem;font-family:ui-monospace,Menlo,monospace;font-size:.8rem}
+@media (max-width:40rem){.pc{grid-template-columns:1fr}.grid{grid-template-columns:repeat(auto-fill,minmax(10rem,1fr))}}
+</style>
+</head>
+<body>
+<header><h1 id="t"></h1><p class="sub" id="s"></p><p class="q" id="qq"></p></header>
+<main id="opts"></main>
+<footer><div class="fin">
+  <textarea id="gc" placeholder="General comment: what to take, what to drop, what's missing…"></textarea>
+  <span class="stat" id="stat"></span>
+  <button class="send" id="send">Send</button>
+</div></footer>
+<div id="lb"></div>
+<div id="ov"><div class="box" id="ovb"></div></div>
+<script type="application/json" id="data">{"title": "Музыка — Некромант", "subtitle": "Четыре направления, в каждом треки для меню, карты, боя и короля. Под каждым кадром — плеер.", "question": "Какое направление взять? Отметьте понравившиеся треки — можно собрать смесь из разных направлений", "mode": "single", "options": [{"id": "macabre", "title": "А. Танец смерти (рекомендую)", "text": "Тёмный оркестр с усмешкой: «Пляска смерти» Сен-Санса в меню, кривой весёлый марш на карте, тяжёлый оркестр в бою и «В пещере горного короля» Грига на короле. Звучит как злодей с чувством юмора. Все треки одного автора, Kevin MacLeod, поэтому звучат как одна игра.", "tags": ["оркестр", "тёмный юмор", "CC BY 4.0 — автор в титрах"], "pros": ["точнее всего попадает в тон Мортимера и канцелярии", "Григ на боссе: бой нарастает вместе с музыкой", "одна рука — цельный звук"], "cons": ["нужна строчка в титрах (Kevin MacLeod, CC BY 4.0)", "классику многие узнают — может показаться знакомой", "треки длинные, их надо резать в петли"], "media": [{"src": "macabre_menu.png", "caption": "Меню: «Danse Macabre» — Kevin MacLeod (по Сен-Сансу)", "credit": "Kevin MacLeod (по Сен-Сансу)", "license": "CC BY 4.0", "source": "https://incompetech.com/music/royalty-free/music.html", "audio": "../../refs/music-macabre/Danse%20Macabre.mp3", "role": "Меню", "kind": "image"}, {"src": "macabre_map.png", "caption": "Карта: «Netherworld Shanty» — Kevin MacLeod", "credit": "Kevin MacLeod", "license": "CC BY 4.0", "source": "https://incompetech.com/music/royalty-free/music.html", "audio": "../../refs/music-macabre/Netherworld%20Shanty.mp3", "role": "Карта", "kind": "image"}, {"src": "macabre_battle.png", "caption": "Бой: «Five Armies» — Kevin MacLeod", "credit": "Kevin MacLeod", "license": "CC BY 4.0", "source": "https://incompetech.com/music/royalty-free/music.html", "audio": "../../refs/music-macabre/Five%20Armies.mp3", "role": "Бой", "kind": "image"}, {"src": "macabre_boss.png", "caption": "Король (босс): «Hall of the Mountain King» — Kevin MacLeod (по Григу)", "credit": "Kevin MacLeod (по Григу)", "license": "CC BY 4.0", "source": "https://incompetech.com/music/royalty-free/music.html", "audio": "../../refs/music-macabre/Hall%20of%20the%20Mountain%20King.mp3", "role": "Король (босс)", "kind": "image"}]}, {"id": "epic", "title": "Б. Мрачный эпос", "text": "Серьёзное тёмное фэнтези: хор и скрипки на кладбище в меню, тревожный оркестр на карте, кинематографичный бой и хоровой «колосс» на короле. Без шуток в музыке, юмор только в текстах.", "tags": ["оркестр", "хор", "серьёзно", "CC0 и CC BY 3.0"], "pros": ["самый «большой» и эпичный звук", "король звучит как настоящий финальный босс"], "cons": ["разные авторы — звук немного разный", "спорит с юмором игры", "два трека требуют строчки в титрах"], "media": [{"src": "epic_menu.png", "caption": "Меню: «RPG - The Graveyard» — hitctrl", "credit": "hitctrl", "license": "CC BY 3.0", "source": "https://opengameart.org/content/rpg-the-graveyard", "audio": "../../refs/music-epic/RPG_-_The_Graveyard.ogg", "role": "Меню", "kind": "image"}, {"src": "epic_map.png", "caption": "Карта: «Evil Awaits» — bosslevelaudio", "credit": "bosslevelaudio", "license": "CC0", "source": "https://opengameart.org/content/evil-awaits", "audio": "../../refs/music-epic/evil_awaits.mp3", "role": "Карта", "kind": "image"}, {"src": "epic_battle.png", "caption": "Бой: «Battle Theme A» — cynicmusic", "credit": "cynicmusic", "license": "CC0", "source": "https://opengameart.org/content/battle-theme-a", "audio": "../../refs/music-epic/battleThemeA.mp3", "role": "Бой", "kind": "image"}, {"src": "epic_boss.png", "caption": "Король (босс): «Blackmoor Colossus» — Matthew Pablo", "credit": "Matthew Pablo", "license": "CC BY 3.0", "source": "https://opengameart.org/content/colossal-boss-battle-theme", "audio": "../../refs/music-epic/Blackmoor%20Colossus.mp3", "role": "Король (босс)", "kind": "image"}]}, {"id": "medieval", "title": "В. Средневековье", "text": "Лютня, флейта и барабаны: баллада барда в меню, светлая дорожная тема на карте, средневековая битва и оркестровое поле боя на короле. Королевство Светлодол звучит сытым и наивным — на этом фоне армия нежити смотрится смешнее.", "tags": ["лютня, флейта", "светло", "CC0 — без титров"], "pros": ["всё CC0, никаких условий", "лёгкая, не утомляет за 30 минут акта", "у карты и меню есть готовые петли"], "cons": ["музыка «за людей», а не за некроманта", "в бою мягче остальных"], "media": [{"src": "medieval_menu.png", "caption": "Меню: «Medieval: The Bard's Tale» — RandomMind", "credit": "RandomMind", "license": "CC0", "source": "https://opengameart.org/content/medieval-the-bards-tale", "audio": "../../refs/music-medieval/The_Bards_Tale.mp3", "role": "Меню", "kind": "image"}, {"src": "medieval_map.png", "caption": "Карта: «Medieval: Exploration» — RandomMind", "credit": "RandomMind", "license": "CC0", "source": "https://opengameart.org/content/medieval-exploration", "audio": "../../refs/music-medieval/Exploration_0.mp3", "role": "Карта", "kind": "image"}, {"src": "medieval_battle.png", "caption": "Бой: «Medieval: Battle» — RandomMind", "credit": "RandomMind", "license": "CC0", "source": "https://opengameart.org/content/medieval-battle", "audio": "../../refs/music-medieval/battle_8.mp3", "role": "Бой", "kind": "image"}, {"src": "medieval_boss.png", "caption": "Король (босс): «Fantasy - Battlegrounds» — Doge", "credit": "Doge", "license": "CC0", "source": "https://opengameart.org/content/fantasy-battlegrounds", "audio": "../../refs/music-medieval/battleground_remastered_0.mp3", "role": "Король (босс)", "kind": "image"}]}, {"id": "chiptune", "title": "Г. Ретро-чиптюн", "text": "8-битный звук под пиксельную графику: один альбом, четыре трека — выбор уровня, два этапа и битва с боссом. Бодро и цельно.", "tags": ["8 бит", "пиксель-арт", "CC0 — без титров"], "pros": ["в одном стиле с пиксельными спрайтами", "петли бесшовные, файлы маленькие", "один автор — цельный звук"], "cons": ["звучит как платформер, а не как мрачная сказка", "за 30 минут акта может приесться"], "media": [{"src": "chiptune_menu.png", "caption": "Меню: «4. Stage Select» — Juhani Junkala (SubspaceAudio)", "credit": "Juhani Junkala (SubspaceAudio)", "license": "CC0", "source": "https://opengameart.org/content/4-chiptunes-adventure", "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%204.%20Stage%20Select.ogg", "role": "Меню", "kind": "image"}, {"src": "chiptune_map.png", "caption": "Карта: «1. Stage 1» — Juhani Junkala (SubspaceAudio)", "credit": "Juhani Junkala (SubspaceAudio)", "license": "CC0", "source": "https://opengameart.org/content/4-chiptunes-adventure", "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%201.%20Stage%201.ogg", "role": "Карта", "kind": "image"}, {"src": "chiptune_battle.png", "caption": "Бой: «2. Stage 2» — Juhani Junkala (SubspaceAudio)", "credit": "Juhani Junkala (SubspaceAudio)", "license": "CC0", "source": "https://opengameart.org/content/4-chiptunes-adventure", "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%202.%20Stage%202.ogg", "role": "Бой", "kind": "image"}, {"src": "chiptune_boss.png", "caption": "Король (босс): «3. Boss Fight» — Juhani Junkala (SubspaceAudio)", "credit": "Juhani Junkala (SubspaceAudio)", "license": "CC0", "source": "https://opengameart.org/content/4-chiptunes-adventure", "audio": "../../refs/music-chiptune/Juhani%20Junkala%20%5BChiptune%20Adventures%5D%203.%20Boss%20Fight.ogg", "role": "Король (босс)", "kind": "image"}]}]}</script>
+<script>
+const D = JSON.parse(document.getElementById('data').textContent);
+const KEY = 'studioigor-board:' + location.pathname;
+let S = {selected: [], reactions: {}, comments: {}, comment: ''};
+try { const v = localStorage.getItem(KEY); if (v) S = Object.assign(S, JSON.parse(v)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} stat(); };
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.textContent = h; return e; };
+document.getElementById('t').textContent = D.title || '';
+document.getElementById('s').textContent = D.subtitle || '';
+document.getElementById('qq').textContent = D.question || '';
+document.title = D.title || 'Board';
+const flat = [];
+const box = document.getElementById('opts');
+(D.options || []).forEach(o => {
+  const c = el('section', 'opt'); c.dataset.id = o.id;
+  const hd = el('div', 'ohd'); hd.appendChild(el('h2', '', o.title));
+  if (D.mode !== 'none') {
+    const b = el('button', 'pick', D.mode === 'multi' ? 'Mark' : 'Choose');
+    b.onclick = () => {
+      if (D.mode === 'multi') S.selected = S.selected.includes(o.id) ? S.selected.filter(x => x !== o.id) : [...S.selected, o.id];
+      else S.selected = S.selected.includes(o.id) ? [] : [o.id];
+      paint(); save();
+    };
+    hd.appendChild(b);
+  }
+  c.appendChild(hd);
+  if (o.tags && o.tags.length) { const t = el('div', 'tags'); o.tags.forEach(x => t.appendChild(el('span', 'tag', x))); c.appendChild(t); }
+  if (o.text) c.appendChild(el('p', 'text', o.text));
+  if (o.palette && o.palette.length) {
+    const p = el('div', 'pal');
+    o.palette.forEach(h => { const w = el('div', 'sw'); w.style.background = h; w.appendChild(el('span', '', h)); p.appendChild(w); });
+    c.appendChild(p);
+  }
+  if ((o.pros && o.pros.length) || (o.cons && o.cons.length)) {
+    const pc = el('div', 'pc');
+    [['Pros', o.pros || []], ['Cons', o.cons || []]].forEach(([h, l]) => {
+      const d = el('div'); d.appendChild(el('h4', '', h)); const u = el('ul'); l.forEach(x => u.appendChild(el('li', '', x))); d.appendChild(u); pc.appendChild(d);
+    });
+    c.appendChild(pc);
+  }
+  if (o.media && o.media.length) {
+    const g = el('div', 'grid');
+    o.media.forEach(m => {
+      const idx = flat.length; flat.push(m);
+      const key = m.src;
+      const w = el('div', 'm'); w.dataset.key = key;
+      const v = m.kind === 'video' ? el('video') : el('img');
+      if (m.kind === 'video') { v.muted = true; v.loop = true; v.playsInline = true; v.autoplay = true; }
+      else v.loading = 'lazy';
+      v.src = m.src; v.alt = m.caption || ''; v.onclick = () => lb(idx);
+      w.appendChild(v);
+      if (m.generated) w.appendChild(el('span', 'gen', 'generated'));
+      const bar = el('div', 'bar');
+      const bl = el('button', 'b-like', 'Like'); bl.onclick = () => react(key, 'like');
+      const bd = el('button', 'b-dis', 'Not it'); bd.onclick = () => react(key, 'dislike');
+      bar.appendChild(bl); bar.appendChild(bd); bar.appendChild(el('span', 'cap', m.caption || ''));
+      w.appendChild(bar); g.appendChild(w);
+    });
+    c.appendChild(g);
+  }
+  const ta = el('textarea'); ta.placeholder = 'Comment on option "' + o.title + '"';
+  ta.value = S.comments[o.id] || ''; ta.oninput = () => { S.comments[o.id] = ta.value; save(); };
+  c.appendChild(ta);
+  box.appendChild(c);
+});
+const gc = document.getElementById('gc'); gc.value = S.comment || ''; gc.oninput = () => { S.comment = gc.value; save(); };
+function react(k, v) { S.reactions[k] = S.reactions[k] === v ? undefined : v; if (!S.reactions[k]) delete S.reactions[k]; paint(); save(); }
+function paint() {
+  document.querySelectorAll('.opt').forEach(c => c.classList.toggle('sel', S.selected.includes(c.dataset.id)));
+  document.querySelectorAll('.m').forEach(w => { const r = S.reactions[w.dataset.key]; w.classList.toggle('like', r === 'like'); w.classList.toggle('dislike', r === 'dislike'); });
+}
+function stat() {
+  const r = Object.values(S.reactions);
+  document.getElementById('stat').textContent = 'Selected: ' + S.selected.length + ' · liked: ' + r.filter(x => x === 'like').length + ' · not it: ' + r.filter(x => x === 'dislike').length;
+}
+let cur = -1;
+function lb(i) {
+  cur = i; const m = flat[i]; const L = document.getElementById('lb'); L.innerHTML = '';
+  const v = m.kind === 'video' ? el('video') : el('img'); v.src = m.src;
+  if (m.kind === 'video') { v.controls = true; v.autoplay = true; v.loop = true; }
+  L.appendChild(v);
+  const meta = el('div', 'meta');
+  meta.appendChild(document.createTextNode([m.caption, m.credit, m.license, m.generated ? 'generated' : ''].filter(Boolean).join(' · ') + ' '));
+  if (m.source) { const a = el('a', '', 'source'); a.href = m.source; a.target = '_blank'; a.rel = 'noopener'; meta.appendChild(a); }
+  meta.appendChild(el('div', '', '← → browse · Esc close · L like · D not it'));
+  L.appendChild(meta); L.classList.add('on');
+}
+document.getElementById('lb').onclick = e => { if (e.target.id === 'lb') { e.currentTarget.classList.remove('on'); cur = -1; } };
+document.addEventListener('keydown', e => {
+  if (cur < 0) return;
+  if (e.key === 'Escape') { document.getElementById('lb').classList.remove('on'); cur = -1; }
+  if (e.key === 'ArrowRight') lb((cur + 1) % flat.length);
+  if (e.key === 'ArrowLeft') lb((cur - 1 + flat.length) % flat.length);
+  if (e.key === 'l' || e.key === 'L' || e.key === '\u0434') react(flat[cur].src, 'like');
+  if (e.key === 'd' || e.key === 'D' || e.key === '\u0432') react(flat[cur].src, 'dislike');
+});
+function overlay(nodes) { const b = document.getElementById('ovb'); b.innerHTML = ''; nodes.forEach(n => b.appendChild(n)); document.getElementById('ov').classList.add('on'); }
+document.getElementById('ov').onclick = e => { if (e.target.id === 'ov') e.currentTarget.classList.remove('on'); };
+document.getElementById('send').onclick = async () => {
+  const payload = {board: D.title, selected: S.selected, reactions: S.reactions, comments: S.comments, comment: S.comment};
+  try {
+    const r = await fetch('/api/feedback', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(payload)});
+    if (!r.ok) throw new Error(r.status);
+    overlay([el('h2', '', 'Sent'), el('p', '', 'The agent got the feedback. You can go back to the terminal.')]);
+  } catch (e) {
+    const ta = el('textarea'); ta.value = JSON.stringify(payload, null, 2);
+    const cp = el('button', 'send', 'Copy'); cp.onclick = () => { ta.select(); try { navigator.clipboard.writeText(ta.value); } catch (x) { document.execCommand('copy'); } cp.textContent = 'Copied'; };
+    overlay([el('h2', '', 'The board server is not running'), el('p', '', 'Copy the feedback and paste it into the chat with the agent.'), ta, cp]);
+  }
+};
+paint(); stat();
+</script>
+<style>
+.m audio{position:absolute;left:6px;right:6px;bottom:30px;width:calc(100% - 12px);height:30px;z-index:3}
+.role{position:absolute;left:8px;top:8px;background:#000c;color:#e8c15a;font:600 13px system-ui;
+padding:3px 8px;border-radius:4px;z-index:3}
+</style>
+<script>
+document.querySelectorAll('.m').forEach(w => {
+  const m = flat.find(x => x.src === w.dataset.key);
+  if (!m || !m.audio) return;
+  const a = document.createElement('audio');
+  a.controls = true; a.preload = 'none'; a.src = m.audio;
+  a.onclick = e => e.stopPropagation();
+  w.appendChild(a);
+  const r = document.createElement('span'); r.className = 'role'; r.textContent = m.role; w.appendChild(r);
+});
+document.addEventListener('play', e => {
+  document.querySelectorAll('audio').forEach(a => { if (a !== e.target) a.pause(); });
+}, true);
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+{
+ "_doc": "PT-24 (#98, M10): unlocks between runs (user://meta.json, MetaSave). `when` — what opens it: run_done (any run ends), won (the king falls), lost (the necromancer falls or the undead run out), general (an elite's general falls), pass (the pass is taken), challenge (a general's challenge is met). A kit is a starting army to pick at the start of a run (army replaces run.json's start_army, PT-27 (#116): a kit is only of the kinds open at a run's start (warriors, archers) plus a few zombies that stay unhireable — it opens nothing for the hire list); a perk works by itself from the next run: gold, souls at the start; relic_pick — PT-26 (#106): one more relic with the first elite won (no pick at the start).",
+ "base_kit": {
+  "title": "Кладбищенская рота",
+  "icon": "skeleton_warrior",
+  "text": "20 скелетов-воинов и 10 лучников. Проверено веками"
+ },
+ "order": [
+  "kit_plague",
+  "kit_bone",
+  "kit_choir",
+  "legacy",
+  "memory",
+  "dark_gift"
+ ],
+ "unlocks": {
+  "kit_plague": {
+   "kind": "kit",
+   "title": "Чумной обоз",
+   "icon": "zombie",
+   "text": "14 скелетов-воинов, 2 лучника и 7 зомби. Медленные, но крепкие (нанять ещё зомби пока нельзя)",
+   "army": {
+    "skeleton_warrior": 14,
+    "skeleton_archer": 2,
+    "zombie": 7
+   },
+   "when": "run_done",
+   "how": "окончить любой поход"
+  },
+  "kit_bone": {
+   "kind": "kit",
+   "title": "Костяная стена",
+   "icon": "skeleton_warrior",
+   "text": "24 скелета-воина и 6 лучников. Числом, а не умением",
+   "army": {
+    "skeleton_warrior": 24,
+    "skeleton_archer": 6
+   },
+   "when": "general",
+   "how": "сразить генерала элиты"
+  },
+  "kit_choir": {
+   "kind": "kit",
+   "title": "Стрелки погоста",
+   "icon": "skeleton_archer",
+   "text": "12 скелетов-воинов и 14 лучников. Стрелы раньше мечей",
+   "army": {
+    "skeleton_warrior": 12,
+    "skeleton_archer": 14
+   },
+   "when": "pass",
+   "how": "взять перевал"
+  },
+  "legacy": {
+   "kind": "perk",
+   "glyph": "ring",
+   "title": "Наследство",
+   "text": "Поход начинается с 60 золота",
+   "gold": 60,
+   "when": "challenge",
+   "how": "выполнить вызов генерала"
+  },
+  "memory": {
+   "kind": "perk",
+   "glyph": "cup",
+   "title": "Память о павших",
+   "text": "Поход начинается с 25 душ",
+   "souls": 25,
+   "when": "lost",
+   "how": "проиграть поход"
+  },
+  "dark_gift": {
+   "kind": "perk",
+   "glyph": "skull",
+   "title": "Тёмный дар",
+   "text": "Первая элита похода приносит ещё одну реликвию",
+   "relic_pick": true,
+   "when": "won",
+   "how": "победить короля"
+  }
+ }
+}

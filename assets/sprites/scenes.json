@@ -1,0 +1,28 @@
+{
+ "frame": [
+  112,
+  84
+ ],
+ "rows": {
+  "decree": 0,
+  "barrow": 1,
+  "agatha": 2,
+  "fair": 3,
+  "well": 4,
+  "deserters": 5,
+  "crypt": 6,
+  "smith": 7,
+  "old_field": 8,
+  "witch": 9,
+  "plague": 10,
+  "gravedigger": 11,
+  "duel": 12,
+  "caravan": 13,
+  "crows": 14,
+  "spy": 15,
+  "shrine": 16,
+  "shop": 17,
+  "camp": 18,
+  "forge": 19
+ }
+}

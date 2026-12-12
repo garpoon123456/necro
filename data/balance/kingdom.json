@@ -1,0 +1,618 @@
+{
+ "_doc": "M05 act map v2 (PT-14, decisions #59–#61): a long strip (grid cells × cell_px = pixels; 640 × 2 = 1280 px — two screens (PT-22 #90), the map scrolls) from the start (left) to the capital (right) through `columns` columns of rows_min…rows_max regions; the army goes forward only (PT-15): a region leads to the nearest of the next column (and the second nearest when close), no side steps (PT-18, decision #71), never back. A river after each column in `rivers` has `river_crossings` bridges — the far bank holds one ford per bridge; a mountain ridge around column `pass_column` has one pass — the relic's place (1 of 3, no battle); up to `gorges` gorges split neighbours of a column. lands — weights of a region's land (its look and its battle's formation, data/balance/terrain.json); the far side of a river crossing is a ford. path — which places every way forward meets (PT-16, see path._doc). Defenders: the tiers (mixes of kinds) spread over the columns, scaled to the power of the place (power, PT-33); elites add elite_extra to the mix; the capital — its mix at power.capital.",
+ "grid": [
+  640,
+  180
+ ],
+ "cell_px": 2,
+ "margin": 18,
+ "columns": 22,
+ "pass_column": 11,
+ "rivers": [
+  5,
+  17
+ ],
+ "river_crossings": 2,
+ "gorges": 8,
+ "rows_min": 2,
+ "rows_max": 4,
+ "top_rows": 14,
+ "bottom_rows": 18,
+ "jitter": 0.3,
+ "border_wobble": 6.0,
+ "noise_freq": 0.03,
+ "lands": {
+  "meadow": 3,
+  "field": 3,
+  "forest": 3,
+  "hills": 2
+ },
+ "tiers": [
+  {
+   "militia": 42,
+   "archer": 15
+  },
+  {
+   "militia": 46,
+   "archer": 16,
+   "footman": 9
+  },
+  {
+   "militia": 46,
+   "archer": 17,
+   "crossbowman": 4,
+   "footman": 15,
+   "horseman": 7
+  },
+  {
+   "militia": 51,
+   "archer": 17,
+   "crossbowman": 4,
+   "footman": 12,
+   "halberdier": 3,
+   "horseman": 7,
+   "priest": 3
+  },
+  {
+   "militia": 50,
+   "archer": 18,
+   "crossbowman": 4,
+   "footman": 12,
+   "halberdier": 6,
+   "horseman": 10,
+   "knight": 9,
+   "priest": 3
+  }
+ ],
+ "elite_extra": {
+  "knight": 3,
+  "horseman": 3
+ },
+ "capital": {
+  "militia": 34,
+  "archer": 12,
+  "crossbowman": 4,
+  "footman": 10,
+  "halberdier": 3,
+  "horseman": 8,
+  "knight": 8,
+  "priest": 3,
+  "king": 1
+ },
+ "difficulty": {
+  "_doc": "PT-26 (#108): the level picked before a run (the menu, Settings.difficulty), kept with the run. garrison — every garrison's power × (the king and the generals stay one); gold — the gold a battle gives ×; mana — the mana regen in a battle ×. PT-33 (#152): no answer of the kingdom, no growth of the capital — the level is only how strong the map's garrisons are.",
+  "order": [
+   "easy",
+   "medium",
+   "hard"
+  ],
+  "easy": {
+   "title": "Лёгкий",
+   "text": "Гарнизоны слабее, золота больше, мана копится быстрее. Чтобы спокойно узнать игру",
+   "garrison": 0.75,
+   "gold": 1.25,
+   "mana": 1.5
+  },
+  "medium": {
+   "title": "Средний",
+   "text": "Как задумано: гарнизоны крепнут к столице вместе с вашей армией",
+   "garrison": 1.0,
+   "gold": 1.0
+  },
+  "hard": {
+   "title": "Тяжёлый",
+   "text": "Гарнизоны сильнее, золота меньше — для тех, кто знает игру",
+   "garrison": 1.2,
+   "gold": 0.9
+  }
+ },
+ "power": {
+  "_doc": "PT-33 (#152, #153): stable difficulty — a garrison has a fixed power (UnitPower) by its place on the map: the army expected at its column — army × (1 + growth) ^ (column − 1) (the user's PT-33 run: 242 at the first battle, 2036 at the capital) — × the ratio of its kind of place: battles from first (column 1) to last (the last column), an elite × elite (its general within it), the capital — capital. The garrison's mix (tiers by column, or its company's shares of the power) is scaled to it. The kingdom no longer answers the army and the capital no longer grows (the user: «автопрокачка» takes away the feel of progress; the map is fixed, a run cannot stall).",
+  "army": 235,
+  "growth": 0.095,
+  "first": 1.0,
+  "last": 1.4,
+  "elite": 1.2,
+  "capital": 1.6
+ },
+ "crowd": {
+  "_doc": "PT-31 (#142): no garrison has more than head_cap heads (the king and generals aside) — a bigger one comes as head_cap men with health and damage × heads / head_cap (up to crowd_max).",
+  "head_cap": 240,
+  "crowd_max": 2.5
+ },
+ "event_souls": 5,
+ "names": {
+  "start": [
+   "Кладбище"
+  ],
+  "capital": [
+   "Столица"
+  ],
+  "battle": [
+   "Деревня у тракта",
+   "Мельница",
+   "Хутор",
+   "Застава",
+   "Брод",
+   "Ярмарка",
+   "Пасека",
+   "Каменоломня",
+   "Рыбацкий посёлок",
+   "Винокурня",
+   "Постоялый двор",
+   "Кузня",
+   "Овчарня",
+   "Сторожка",
+   "Лесопилка",
+   "Мост",
+   "Часовня",
+   "Погост",
+   "Дубрава",
+   "Пастбище",
+   "Сыроварня",
+   "Таможня",
+   "Колокольня",
+   "Гончарная слобода",
+   "Выселки",
+   "Кожевенная слобода",
+   "Монастырское подворье",
+   "Почтовая станция",
+   "Солеварня",
+   "Пристань",
+   "Торфяники",
+   "Свечная мастерская"
+  ],
+  "elite": [
+   "Замок барона",
+   "Казармы",
+   "Сторожевая башня",
+   "Форт у моста",
+   "Цитадель ордена",
+   "Острог",
+   "Палисад на холме",
+   "Крепость Ясный Щит",
+   "Застенок инквизиции",
+   "Монастырь-крепость",
+   "Ристалище",
+   "Арсенал",
+   "Башня магистра",
+   "Пограничный бастион",
+   "Лагерь паладинов",
+   "Тюремный замок"
+  ],
+  "event": [
+   "Старая роща",
+   "Курган",
+   "Перекрёсток",
+   "Заброшенный колодец",
+   "Каменный круг",
+   "Повешенный",
+   "Горелый хутор",
+   "Ведьмин омут",
+   "Вороний камень",
+   "Брошенная телега",
+   "Кривая ива",
+   "Чумной барак",
+   "Святой источник",
+   "Дом лесника",
+   "Старое поле брани",
+   "Межевой камень",
+   "Туманная лощина",
+   "Пустой скит",
+   "Болотные огни",
+   "Затопленная деревня"
+  ],
+  "shop": [
+   "Лавка Хорста"
+  ],
+  "camp": [
+   "Старый лагерь",
+   "Разрушенная часовня",
+   "Пещера отшельника",
+   "Заброшенная шахта",
+   "Руины сторожки",
+   "Лесной овраг",
+   "Пепелище",
+   "Сырой грот",
+   "Покинутая усадьба"
+  ],
+  "treasure": [
+   "Перевал Висельников",
+   "Перевал Трёх Черепов",
+   "Чёртов перевал"
+  ],
+  "crypt": [
+   "Фамильный склеп",
+   "Забытый склеп",
+   "Склеп у дороги",
+   "Склеп Мёртвых Вдов",
+   "Склеп графа Вельца",
+   "Заросший склеп",
+   "Склеп под дубом",
+   "Чумной склеп",
+   "Склеп рыцаря",
+   "Склеп без имени",
+   "Затопленный склеп"
+  ],
+  "forge": [
+   "Костодельня",
+   "Кузня мертвеца",
+   "Горн у погоста",
+   "Мастерская гробовщика",
+   "Кузня на пепелище",
+   "Плавильня костей",
+   "Горн в овраге",
+   "Кузница висельника",
+   "Костяной горн"
+  ]
+ },
+ "titles": {
+  "start": "ваше кладбище",
+  "capital": "столица короля",
+  "battle": "бой",
+  "elite": "элита: сильный гарнизон",
+  "event": "событие",
+  "shop": "лавка Хорста",
+  "camp": "лагерь: отдых",
+  "treasure": "перевал: реликвия на выбор, без боя",
+  "crypt": "склеп: новая нежить на выбор",
+  "forge": "костодельня: улучшить нежить за золото"
+ },
+ "variety_doc": "PT-15 (decision #64): every battle region draws a company, a weather, a feature and a goal (weights w, from column min_col). company — shares of the tier's strength by kind (value = a unit's worth); weather — night: the humans' courage × courage_mul, rain: arrows × ranged_mul, fog: range × range_mul (both sides); feature — chapel: holy ground of radius r burns the undead (dps), graves: a skeleton rises there every `every` s (up to max), wagon: an undead reaching it takes `gold`; goal — a bonus for the win: captain (a standard-bearer: his fall frightens the humans by `fear`), fast (win within `time` s), few (lose at most max_lost). PT-22 (#89): every elite is led by a general (generals: weights, from min_col) — a named human of units.json with a gift; killing him gives general_gold.",
+ "companies": {
+  "garrison": {
+   "w": 3,
+   "title": "гарнизон",
+   "hint": "обычный состав"
+  },
+  "levy": {
+   "w": 2,
+   "title": "крестьянский сход",
+   "hint": "толпа ополченцев",
+   "budget": 1.1,
+   "shares": {
+    "militia": 0.75,
+    "archer": 0.15,
+    "footman": 0.1
+   }
+  },
+  "archers": {
+   "w": 2,
+   "title": "стрелковая рота",
+   "hint": "лучники за пехотой",
+   "shares": {
+    "archer": 0.4,
+    "crossbowman": 0.15,
+    "footman": 0.3,
+    "militia": 0.15
+   }
+  },
+  "guard": {
+   "w": 2,
+   "min_col": 6,
+   "title": "городская стража",
+   "hint": "алебарды и арбалеты",
+   "shares": {
+    "halberdier": 0.4,
+    "crossbowman": 0.35,
+    "militia": 0.25
+   }
+  },
+  "riders": {
+   "w": 2,
+   "min_col": 5,
+   "title": "конный разъезд",
+   "hint": "всадники и рыцари",
+   "shares": {
+    "horseman": 0.55,
+    "knight": 0.15,
+    "archer": 0.15,
+    "militia": 0.15
+   }
+  },
+  "order": {
+   "w": 1,
+   "min_col": 9,
+   "title": "рыцарский орден",
+   "hint": "рыцари и латники",
+   "shares": {
+    "knight": 0.35,
+    "footman": 0.25,
+    "halberdier": 0.25,
+    "horseman": 0.15
+   }
+  },
+  "abbey": {
+   "w": 1,
+   "min_col": 8,
+   "title": "монастырь",
+   "hint": "священники и паломники",
+   "shares": {
+    "priest": 0.25,
+    "militia": 0.5,
+    "footman": 0.25
+   }
+  }
+ },
+ "weather": {
+  "clear": {
+   "w": 5,
+   "title": "ясно"
+  },
+  "night": {
+   "w": 2,
+   "title": "ночь",
+   "hint": "люди пугливее",
+   "courage_mul": 0.7
+  },
+  "rain": {
+   "w": 2,
+   "title": "дождь",
+   "hint": "стрелы бьют слабее",
+   "ranged_mul": 0.6
+  },
+  "fog": {
+   "w": 1,
+   "title": "туман",
+   "hint": "стреляют только вблизи",
+   "range_mul": 0.55
+  }
+ },
+ "features": {
+  "none": {
+   "w": 4
+  },
+  "chapel": {
+   "w": 1,
+   "min_col": 5,
+   "title": "часовня",
+   "hint": "святая земля жжёт нежить",
+   "r": 38,
+   "dps": 0.9
+  },
+  "graves": {
+   "w": 1,
+   "title": "кладбище",
+   "hint": "здесь встают скелеты",
+   "r": 26,
+   "every": 5.0,
+   "max": 8
+  },
+  "wagon": {
+   "w": 1,
+   "title": "обоз",
+   "hint": "доберитесь до него — золото",
+   "r": 16,
+   "gold": 30
+  }
+ },
+ "goals": {
+  "none": {
+   "w": 2
+  },
+  "captain": {
+   "w": 2,
+   "title": "убейте знаменосца",
+   "hint": "его гибель пугает людей",
+   "fear": 6.0,
+   "gold": 20
+  },
+  "fast": {
+   "w": 1,
+   "title": "победа за 30 с",
+   "time": 30.0,
+   "souls": 6
+  },
+  "few": {
+   "w": 1,
+   "title": "потерять не больше 5",
+   "max_lost": 5,
+   "gold": 25
+  }
+ },
+ "path": {
+  "_doc": "PT-16 #66, PT-17 #70, PT-20 #79 (22 regions), PT-22 #88 (the forge; PT-25: from column 8 — earlier there is no gold for it): the way to the capital is `columns` regions, all battles at first (columns before first_free and the pass are fixed); each kind of `fill` goes on a battle region of a way still short of its minimum (counts [min, max]) until every way forward meets it; `extra` more of some kinds where no way goes past a maximum (a risky way — more elites, a calm one — more events); then mix_tries random changes kept while every way stays within counts and the map gets no less varied (columns of one kind get mixed, ways differ in the `vary` kinds); cols: where a kind may go; up to `attempts` layouts — the first in bounds with every column mixed is kept; the last try is the safe `layers` layout (a column of one kind each, then extras and mixing) — the best kept; PT-27 (#119), like Slay the Spire: fights are half a way, elites few (1–3), the column before the capital all camps (camp_before_capital — the rest before the boss), see calm_run PT-32: a layout of good_enough flaws or fewer (6 each, a fork of one place among them) is kept at once; 3 attempts — a map in ~1 s, at worst ~2 s (it went past 3 s).",
+  "first_free": 2,
+  "counts": {
+   "battle": [
+    7,
+    13
+   ],
+   "elite": [
+    1,
+    3
+   ],
+   "event": [
+    2,
+    5
+   ],
+   "shop": [
+    1,
+    2
+   ],
+   "camp": [
+    1,
+    2
+   ],
+   "crypt": [
+    1,
+    3
+   ],
+   "forge": [
+    1,
+    2
+   ]
+  },
+  "cols": {
+   "elite": [
+    6,
+    21
+   ],
+   "shop": [
+    4,
+    21
+   ],
+   "camp": [
+    10,
+    20
+   ],
+   "crypt": [
+    3,
+    16
+   ],
+   "event": [
+    2,
+    21
+   ],
+   "forge": [
+    8,
+    20
+   ]
+  },
+  "calm_run": 3,
+  "fight_run": 4,
+  "halves_gap": 2,
+  "calm_run_doc": "PT-26 (#105): on every way no more than calm_run places without a battle in a row (events, shops, crypts, camps, the forge, the pass), and no event straight after an event — the layout prefers it, the mixing keeps it, _calm_mend trades a place with a battle; 100 maps: 89 keep 3, the rest 4 (was up to 12), event→event 0.18 a map (was 2.1). PT-27 (#119): also no more than fight_run fights in a row, no place of one kind twice running (an elite after an elite too), and the quiet places of the halves before and after the pass no more than halves_gap apart on any way (they piled up after the pass: 4.7 vs 7.2)",
+  "mix_tries": 300,
+  "vary": [
+   "elite",
+   "event"
+  ],
+  "fill": [
+   "camp",
+   "shop",
+   "forge",
+   "crypt",
+   "elite",
+   "event"
+  ],
+  "extra": {
+   "elite": 1,
+   "event": 1
+  },
+  "attempts": 3,
+  "good_enough": 12,
+  "layers": [
+   {
+    "type": "event",
+    "cols": [
+     3,
+     4
+    ]
+   },
+   {
+    "type": "crypt",
+    "cols": [
+     4,
+     6
+    ]
+   },
+   {
+    "type": "shop",
+    "cols": [
+     5,
+     7
+    ]
+   },
+   {
+    "type": "elite",
+    "cols": [
+     7,
+     9
+    ]
+   },
+   {
+    "type": "forge",
+    "cols": [
+     8,
+     10
+    ]
+   },
+   {
+    "type": "event",
+    "cols": [
+     9,
+     10
+    ]
+   },
+   {
+    "type": "crypt",
+    "cols": [
+     12,
+     14
+    ]
+   },
+   {
+    "type": "camp",
+    "cols": [
+     13,
+     15
+    ]
+   },
+   {
+    "type": "event",
+    "cols": [
+     15,
+     17
+    ]
+   },
+   {
+    "type": "elite",
+    "cols": [
+     17,
+     19
+    ]
+   },
+   {
+    "type": "shop",
+    "cols": [
+     18,
+     20
+    ]
+   },
+   {
+    "type": "event",
+    "cols": [
+     20,
+     21
+    ]
+   }
+  ],
+  "camp_before_capital": true
+ },
+ "generals": {
+  "gen_paladin": {
+   "w": 1,
+   "title": "Сэр Гальвин, паладин",
+   "hint": "аура: люди рядом +2 брони"
+  },
+  "gen_inquisitor": {
+   "w": 1,
+   "min_col": 8,
+   "title": "Инквизитор Мортель",
+   "hint": "святой огонь: добитые не встают"
+  },
+  "gen_captain": {
+   "w": 1,
+   "title": "Капитан Рольф",
+   "hint": "рог: конница снова бьёт с разгона"
+  },
+  "gen_archer": {
+   "w": 1,
+   "title": "Мастер-лучница Ивета",
+   "hint": "ливень стрел"
+  },
+  "gen_baron": {
+   "w": 1,
+   "min_col": 6,
+   "title": "Барон Крюгер",
+   "hint": "люди рядом не боятся и бьют сильнее"
+  },
+  "gen_sister": {
+   "w": 1,
+   "title": "Сестра Агнесса",
+   "hint": "лечит всех людей вокруг"
+  }
+ },
+ "general_gold": 25
+}
